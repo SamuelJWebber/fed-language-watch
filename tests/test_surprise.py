@@ -1,0 +1,46 @@
+from fedwatch.surprise import analyze, build_rows, pearson, spearman
+
+
+def test_pearson_perfect_and_flat():
+    assert pearson([1, 2, 3], [2, 4, 6]) == 1.0
+    assert pearson([1, 2, 3], [-2, -4, -6]) == -1.0
+    assert pearson([1, 1, 1], [1, 2, 3]) is None  # zero variance
+    assert pearson([1, 2], [1, 2]) is None  # too few points
+
+
+def test_spearman_monotone_and_ties():
+    assert spearman([1, 2, 3, 4], [10, 20, 30, 40]) == 1.0
+    # ties get mean ranks: [1,1,2] vs [5,6,7] ranks x=[1.5,1.5,3], y=[1,2,3]
+    r = spearman([1, 1, 2], [5, 6, 7])
+    assert r is not None and 0 < r < 1
+
+
+def test_build_rows_joins_and_flags_era():
+    diffs = [
+        {"from": "20260129", "to": "20260318", "similarity": 0.9, "n_change_blocks": 5},
+        {"from": "20260617", "to": "20260729", "similarity": 0.3, "n_change_blocks": 40},
+        {"from": "20260101", "to": "20260129", "similarity": 0.95, "n_change_blocks": 2},
+    ]
+    decisions = [
+        {"date": "20260318", "decision": "hold", "dgs2_change_bp": -4.0},
+        {"date": "20260729", "decision": "hold", "dgs2_change_bp": 7.5},
+        {"date": "20260129", "decision": "hike", "dgs2_change_bp": None},  # no move: excluded
+    ]
+    rows = build_rows(diffs, decisions)
+    assert len(rows) == 2
+    assert rows[0]["language_change"] == 0.1 and rows[0]["abs_move_bp"] == 4.0
+    assert rows[0]["era"] == "full_statement"
+    assert rows[1]["era"] == "decision_only"
+
+
+def test_analyze_groups():
+    rows = [
+        {"decision": "hold", "era": "full_statement", "language_change": x / 10,
+         "abs_move_bp": y, "change_blocks": 1, "date": "20260101"}
+        for x, y in [(1, 2), (2, 4), (3, 6), (4, 8)]
+    ]
+    out = analyze(rows)
+    assert out["hold|full_statement"]["n"] == 4
+    assert out["hold|full_statement"]["pearson_r"] == 1.0
+    assert out["hike|full_statement"]["n"] == 0
+    assert out["hold|decision_only"]["n"] == 0
