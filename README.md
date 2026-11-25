@@ -64,19 +64,26 @@ First reads (n=93 merged rows, corr(1-similarity, |move|) = 0.12):
 - Moves: close-to-close DGS2 on the release day; releases on non-trading days
   (Sunday 2020-03-15) use the next trading day, flagged in move_basis. Daily
   moves include all non-FOMC news of the day.
-- Structural break: from 2026-06-17 statements are decision-only. Original
-  pages for 2026-04-29/06-17/07-29 preserved in results/page_evidence/
-  BEFORE the claim was made; the low similarity score is a genuine format
-  change, not an extraction artifact.
+- Structural break: from 2026-06-17 statements switch to a compressed
+  format (decision sentence plus brief context paragraphs; the classic
+  outlook/goals/guidance/assessment/voting-detail paragraphs are gone).
+  Verified against the LIVE Fed source on 2026-11-25 (04-29 full format vs
+  06-17 compressed format), in addition to the original pages preserved in
+  results/page_evidence/ (2026-04-29/06-17/07-29, saved BEFORE the claim
+  was first made); the low similarity score is a genuine format change,
+  not an extraction artifact.
 - Exploratory correlations by decision type (language change vs |same-day 2y
   move|), now reproducible in fedwatch/surprise.py (results/surprise_analysis.json,
   supersedes earlier ad-hoc numbers - the era split and one unpaired hike
   shift them slightly): full-statement era - hold n=60 pearson=-0.149
   spearman=-0.088; hike n=20 pearson=0.213 spearman=0.44; cut n=9 pearson=-0.667
   (n too small to read). Decision-only era (2026-06-17+): hold n=3, hike n=1 -
-  too few to say anything. The holds-only line is the cleanest test (no policy
-  surprise mixed in): within holds, larger language changes do NOT track larger
-  moves in this sample. These are exploratory single-factor correlations over
+  too few to say anything. The holds-only line is a retrospective association within
+  unchanged rate decisions, NOT an isolation of the language effect: a hold
+  can itself surprise, and same-day yields also move on guidance changes,
+  press-conference remarks and non-Fed news, none of which this controls for.
+  Within holds, larger language changes do NOT track larger moves in this
+  sample. These are exploratory single-factor correlations over
   one regime each: this analysis has NOT established any predictive value of
   language change for market moves.
 
