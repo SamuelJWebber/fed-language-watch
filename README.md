@@ -69,10 +69,16 @@ First reads (n=93 merged rows, corr(1-similarity, |move|) = 0.12):
   BEFORE the claim was made; the low similarity score is a genuine format
   change, not an extraction artifact.
 - Exploratory correlations by decision type (language change vs |same-day 2y
-  move|): hike n=21 r=0.19; cut n=9 r=-0.67 (n too small to read); hold n=63
-  r=0.09. These are exploratory single-factor correlations over one regime
-  each: this analysis has NOT established any predictive value of language
-  change for market moves.
+  move|), now reproducible in fedwatch/surprise.py (results/surprise_analysis.json,
+  supersedes earlier ad-hoc numbers - the era split and one unpaired hike
+  shift them slightly): full-statement era - hold n=60 pearson=-0.149
+  spearman=-0.088; hike n=20 pearson=0.213 spearman=0.44; cut n=9 pearson=-0.667
+  (n too small to read). Decision-only era (2026-06-17+): hold n=3, hike n=1 -
+  too few to say anything. The holds-only line is the cleanest test (no policy
+  surprise mixed in): within holds, larger language changes do NOT track larger
+  moves in this sample. These are exploratory single-factor correlations over
+  one regime each: this analysis has NOT established any predictive value of
+  language change for market moves.
 
 ## Missing-data handling (verified 2026-11-24)
 
