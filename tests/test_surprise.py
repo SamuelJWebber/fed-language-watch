@@ -75,3 +75,25 @@ def test_add_jaccard_magnitude_fills_rows():
     rows = [{"date": "20250201"}]
     add_jaccard_magnitude(rows, diffs, bodies)
     assert 0.0 < rows[0]["language_change_jaccard"] < 1.0
+
+
+def test_next_trading_day_and_move():
+    from fedwatch.market import next_trading_day, close_to_close_move
+    series = {"2026-11-20": 4.0, "2026-11-23": 4.05, "2026-11-24": 4.10}
+    assert next_trading_day(series, "2026-11-21") == "2026-11-23"
+    assert next_trading_day(series, "2026-11-24") == "2026-11-24"
+    assert close_to_close_move(series, "2026-11-23") == 5.0
+    assert close_to_close_move(series, "2026-11-21") is None
+
+
+def test_add_dgs10_and_move_metric():
+    from fedwatch.surprise import add_dgs10, analyze_move_metric
+    rows = [{"date": "20250101", "decision": "hold", "era": "full_statement",
+             "language_change": 0.1, "abs_move_bp": 4.0},
+            {"date": "20250201", "decision": "hold", "era": "full_statement",
+             "language_change": 0.2, "abs_move_bp": 8.0}]
+    add_dgs10(rows, [{"date": "20250101", "dgs10_change_bp": -3.0},
+                     {"date": "20250201", "dgs10_change_bp": 6.0}])
+    assert rows[0]["abs_move_bp_dgs10"] == 3.0
+    out = analyze_move_metric(rows, "abs_move_bp_dgs10")
+    assert out["hold|full_statement"]["n"] == 2

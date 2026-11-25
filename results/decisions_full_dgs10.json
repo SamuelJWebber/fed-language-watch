@@ -1,0 +1,914 @@
+{
+ "rows": [
+  {
+   "date": "20150128",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": -4.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -10.0
+  },
+  {
+   "date": "20150318",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": -13.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -13.0
+  },
+  {
+   "date": "20150429",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 0.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 6.0
+  },
+  {
+   "date": "20150617",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": -4.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 0.0
+  },
+  {
+   "date": "20150729",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 1.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 3.0
+  },
+  {
+   "date": "20150917",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": -12.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -9.0
+  },
+  {
+   "date": "20151028",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 8.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 5.0
+  },
+  {
+   "date": "20151216",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "1/4 to 1/2",
+   "dgs2_change_bp": 4.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 2.0
+  },
+  {
+   "date": "20160127",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1/4 to 1/2",
+   "dgs2_change_bp": -1.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 1.0
+  },
+  {
+   "date": "20160316",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1/4 to 1/2",
+   "dgs2_change_bp": -11.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -3.0
+  },
+  {
+   "date": "20160427",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1/4 to 1/2",
+   "dgs2_change_bp": -3.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -7.0
+  },
+  {
+   "date": "20160615",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1/4 to 1/2",
+   "dgs2_change_bp": -5.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -2.0
+  },
+  {
+   "date": "20160727",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1/4 to 1/2",
+   "dgs2_change_bp": -2.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -5.0
+  },
+  {
+   "date": "20160921",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1/4 to 1/2",
+   "dgs2_change_bp": 0.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -3.0
+  },
+  {
+   "date": "20161102",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1/4 to 1/2",
+   "dgs2_change_bp": -2.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -2.0
+  },
+  {
+   "date": "20161214",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "1/2 to 3/4",
+   "dgs2_change_bp": 10.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 6.0
+  },
+  {
+   "date": "20170201",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1/2 to 3/4",
+   "dgs2_change_bp": 3.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 3.0
+  },
+  {
+   "date": "20170315",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "3/4 to 1",
+   "dgs2_change_bp": -7.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -9.0
+  },
+  {
+   "date": "20170503",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "3/4 to 1",
+   "dgs2_change_bp": 3.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 4.0
+  },
+  {
+   "date": "20170614",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "1 to 1-1/4",
+   "dgs2_change_bp": -3.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -6.0
+  },
+  {
+   "date": "20170726",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1 to 1-1/4",
+   "dgs2_change_bp": -4.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -4.0
+  },
+  {
+   "date": "20170920",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1 to 1-1/4",
+   "dgs2_change_bp": 5.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 4.0
+  },
+  {
+   "date": "20171101",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1 to 1-1/4",
+   "dgs2_change_bp": 1.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -1.0
+  },
+  {
+   "date": "20171213",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "1-1/4 to 1\u20111/2",
+   "dgs2_change_bp": -4.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -4.0
+  },
+  {
+   "date": "20180131",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1-1/4 to 1\u20111/2",
+   "dgs2_change_bp": 1.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -1.0
+  },
+  {
+   "date": "20180321",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "1-1/2 to 1-3/4",
+   "dgs2_change_bp": -3.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 0.0
+  },
+  {
+   "date": "20180502",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1-1/2 to 1-3/4",
+   "dgs2_change_bp": -1.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 0.0
+  },
+  {
+   "date": "20180613",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "1-3/4 to 2",
+   "dgs2_change_bp": 5.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 2.0
+  },
+  {
+   "date": "20180801",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1-3/4 to 2",
+   "dgs2_change_bp": 0.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 4.0
+  },
+  {
+   "date": "20180926",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "2 to 2-1/4",
+   "dgs2_change_bp": 0.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -4.0
+  },
+  {
+   "date": "20181108",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "2 to 2-1/4",
+   "dgs2_change_bp": 2.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 2.0
+  },
+  {
+   "date": "20181219",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "2-1/4 to 2\u20111/2",
+   "dgs2_change_bp": -2.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -5.0
+  },
+  {
+   "date": "20190130",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "2-1/4 to 2-1/2",
+   "dgs2_change_bp": -4.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -2.0
+  },
+  {
+   "date": "20190320",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "2-1/4 to 2-1/2",
+   "dgs2_change_bp": -6.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -7.0
+  },
+  {
+   "date": "20190501",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "2-1/4 to 2-1/2",
+   "dgs2_change_bp": 4.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 1.0
+  },
+  {
+   "date": "20190619",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "2-1/4 to 2-1/2",
+   "dgs2_change_bp": -12.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -3.0
+  },
+  {
+   "date": "20190731",
+   "release_type": "scheduled_statement",
+   "decision": "cut",
+   "target_range": "2 to 2-1/4",
+   "dgs2_change_bp": 4.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -4.0
+  },
+  {
+   "date": "20190918",
+   "release_type": "scheduled_statement",
+   "decision": "cut",
+   "target_range": "1-3/4 to 2",
+   "dgs2_change_bp": 5.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -1.0
+  },
+  {
+   "date": "20191011",
+   "release_type": "non_rate_announcement (balance-sheet operations notice)",
+   "decision": "unknown",
+   "target_range": null,
+   "dgs2_change_bp": 10.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 9.0
+  },
+  {
+   "date": "20191030",
+   "release_type": "scheduled_statement",
+   "decision": "cut",
+   "target_range": "1-1/2 to 1-3/4",
+   "dgs2_change_bp": -3.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -6.0
+  },
+  {
+   "date": "20191211",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1\u20111/2 to 1-3/4",
+   "dgs2_change_bp": -4.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -6.0
+  },
+  {
+   "date": "20200129",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "1\u20111/2 to 1-3/4",
+   "dgs2_change_bp": -3.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -5.0
+  },
+  {
+   "date": "20200303",
+   "release_type": "emergency_rate_action (inter-meeting 50bp cut)",
+   "decision": "cut",
+   "target_range": "to 1 to 1\u20111/4",
+   "dgs2_change_bp": -13.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -8.0
+  },
+  {
+   "date": "20200315",
+   "release_type": "emergency_rate_action (cut to 0-0.25% plus QE)",
+   "decision": "cut",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": -13.0,
+   "move_basis": "next_trading_day 2020-03-16 (release on non-trading day)",
+   "dgs10_change_bp": -21.0
+  },
+  {
+   "date": "20200323",
+   "release_type": "emergency_policy_action (QE expansion, no rate decision)",
+   "decision": "unknown",
+   "target_range": null,
+   "dgs2_change_bp": -9.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -16.0
+  },
+  {
+   "date": "20200331",
+   "release_type": "emergency_policy_action (FIMA repo facility, no rate decision)",
+   "decision": "unknown",
+   "target_range": null,
+   "dgs2_change_bp": 0.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 0.0
+  },
+  {
+   "date": "20200429",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 0.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 1.0
+  },
+  {
+   "date": "20200610",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": -3.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -9.0
+  },
+  {
+   "date": "20200729",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": -2.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -1.0
+  },
+  {
+   "date": "20200827",
+   "release_type": "framework_revision (Longer-Run Goals statement)",
+   "decision": "unknown",
+   "target_range": null,
+   "dgs2_change_bp": 0.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 5.0
+  },
+  {
+   "date": "20200916",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 0.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 1.0
+  },
+  {
+   "date": "20201105",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 0.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 1.0
+  },
+  {
+   "date": "20201216",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 2.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 0.0
+  },
+  {
+   "date": "20210127",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 1.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -1.0
+  },
+  {
+   "date": "20210317",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": -2.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 1.0
+  },
+  {
+   "date": "20210428",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 0.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 0.0
+  },
+  {
+   "date": "20210616",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 5.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 6.0
+  },
+  {
+   "date": "20210728",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 0.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 1.0
+  },
+  {
+   "date": "20210922",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 3.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -1.0
+  },
+  {
+   "date": "20211103",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 1.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 4.0
+  },
+  {
+   "date": "20211215",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 2.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 3.0
+  },
+  {
+   "date": "20220126",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "0 to 1/4",
+   "dgs2_change_bp": 11.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 7.0
+  },
+  {
+   "date": "20220316",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "1/4 to 1/2",
+   "dgs2_change_bp": 10.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 4.0
+  },
+  {
+   "date": "20220504",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "3/4 to 1",
+   "dgs2_change_bp": -12.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -4.0
+  },
+  {
+   "date": "20220615",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "1\u20111/2 to 1-3/4",
+   "dgs2_change_bp": -25.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -16.0
+  },
+  {
+   "date": "20220727",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "2-1/4 to 2-1/2",
+   "dgs2_change_bp": -6.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -3.0
+  },
+  {
+   "date": "20220921",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "3 to 3-1/4",
+   "dgs2_change_bp": 6.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -6.0
+  },
+  {
+   "date": "20221102",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "3-3/4 to 4",
+   "dgs2_change_bp": 7.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 3.0
+  },
+  {
+   "date": "20221214",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "4-1/4 to 4-1/2",
+   "dgs2_change_bp": 1.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -2.0
+  },
+  {
+   "date": "20230201",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "4-1/2 to 4-3/4",
+   "dgs2_change_bp": -12.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -13.0
+  },
+  {
+   "date": "20230322",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "4-3/4 to 5",
+   "dgs2_change_bp": -21.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -11.0
+  },
+  {
+   "date": "20230503",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "5 to 5-1/4",
+   "dgs2_change_bp": -8.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -6.0
+  },
+  {
+   "date": "20230614",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "5 to 5-1/4",
+   "dgs2_change_bp": 7.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -1.0
+  },
+  {
+   "date": "20230726",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "5-1/4 to 5-1/2",
+   "dgs2_change_bp": -3.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -5.0
+  },
+  {
+   "date": "20230920",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "5-1/4 to 5-1/2",
+   "dgs2_change_bp": 4.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -2.0
+  },
+  {
+   "date": "20231101",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "5-1/4 to 5-1/2",
+   "dgs2_change_bp": -12.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -11.0
+  },
+  {
+   "date": "20231213",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "5-1/4 to 5-1/2",
+   "dgs2_change_bp": -27.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -16.0
+  },
+  {
+   "date": "20240131",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "5-1/4 to 5-1/2",
+   "dgs2_change_bp": -9.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -7.0
+  },
+  {
+   "date": "20240320",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "5-1/4 to 5-1/2",
+   "dgs2_change_bp": -9.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -3.0
+  },
+  {
+   "date": "20240501",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "5-1/4 to 5-1/2",
+   "dgs2_change_bp": -8.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -6.0
+  },
+  {
+   "date": "20240612",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "5-1/4 to 5-1/2",
+   "dgs2_change_bp": -6.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -8.0
+  },
+  {
+   "date": "20240731",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "5-1/4 to 5-1/2",
+   "dgs2_change_bp": -6.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -6.0
+  },
+  {
+   "date": "20240918",
+   "release_type": "scheduled_statement",
+   "decision": "cut",
+   "target_range": "4-3/4 to 5",
+   "dgs2_change_bp": 2.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 5.0
+  },
+  {
+   "date": "20241107",
+   "release_type": "scheduled_statement",
+   "decision": "cut",
+   "target_range": "4-1/2 to 4-3/4",
+   "dgs2_change_bp": -6.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -11.0
+  },
+  {
+   "date": "20241218",
+   "release_type": "scheduled_statement",
+   "decision": "cut",
+   "target_range": "4-1/4 to 4-1/2",
+   "dgs2_change_bp": 10.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 10.0
+  },
+  {
+   "date": "20250129",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "4-1/4 to 4-1/2",
+   "dgs2_change_bp": 2.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 0.0
+  },
+  {
+   "date": "20250319",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "4-1/4 to 4-1/2",
+   "dgs2_change_bp": -5.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -4.0
+  },
+  {
+   "date": "20250507",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "4-1/4 to 4-1/2",
+   "dgs2_change_bp": 0.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -4.0
+  },
+  {
+   "date": "20250618",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "4-1/4 to 4-1/2",
+   "dgs2_change_bp": 0.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -1.0
+  },
+  {
+   "date": "20250730",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "4-1/4 to 4-1/2",
+   "dgs2_change_bp": 8.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 4.0
+  },
+  {
+   "date": "20250822",
+   "release_type": "framework_revision (Longer-Run Goals statement)",
+   "decision": "unknown",
+   "target_range": null,
+   "dgs2_change_bp": -11.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -7.0
+  },
+  {
+   "date": "20250917",
+   "release_type": "scheduled_statement",
+   "decision": "cut",
+   "target_range": "4 to 4\u20111/4",
+   "dgs2_change_bp": 1.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 2.0
+  },
+  {
+   "date": "20251029",
+   "release_type": "scheduled_statement",
+   "decision": "cut",
+   "target_range": "3-3/4 to 4",
+   "dgs2_change_bp": 12.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 9.0
+  },
+  {
+   "date": "20251210",
+   "release_type": "scheduled_statement",
+   "decision": "cut",
+   "target_range": "3-1/2 to 3\u20113/4",
+   "dgs2_change_bp": -7.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": -5.0
+  },
+  {
+   "date": "20260128",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "3\u20111/2 to 3\u20113/4",
+   "dgs2_change_bp": 3.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 2.0
+  },
+  {
+   "date": "20260318",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "3\u20111/2 to 3\u20113/4",
+   "dgs2_change_bp": 8.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 6.0
+  },
+  {
+   "date": "20260429",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "3\u20111/2 to 3\u20113/4",
+   "dgs2_change_bp": 8.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 6.0
+  },
+  {
+   "date": "20260617",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "3-1/2 to 3-3/4",
+   "dgs2_change_bp": 15.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 6.0
+  },
+  {
+   "date": "20260729",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "3-1/2 to 3-3/4",
+   "dgs2_change_bp": -4.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 6.0
+  },
+  {
+   "date": "20260916",
+   "release_type": "scheduled_statement",
+   "decision": "hike",
+   "target_range": "3-3/4 to 4",
+   "dgs2_change_bp": 7.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 1.0
+  },
+  {
+   "date": "20261028",
+   "release_type": "scheduled_statement",
+   "decision": "hold",
+   "target_range": "3-3/4 to 4",
+   "dgs2_change_bp": -3.0,
+   "move_basis": "release_day_close_to_close",
+   "dgs10_change_bp": 6.0
+  }
+ ],
+ "methodology": "dgs2_change_bp validated by recomputation from FRED fredgraph CSV 2026-11-25 (release day = statement day if trading else next trading day; close-to-close vs prior trading day); dgs10_change_bp added from DGS10, same rule. Close-to-close includes all non-FOMC news of the day."
+}

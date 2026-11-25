@@ -94,6 +94,15 @@ First reads (n=93 merged rows, corr(1-similarity, |move|) = 0.12):
   -0.259 on n=9), so that line is metric-fragile and should not be
   emphasized. Two correlated metrics over the same small sample - not
   independent confirmation, same retrospective-association limits.
+- Tenor robustness (results/surprise_tenor_robustness.json, 2026-11-25):
+  DGS10 moves added to all 101 decision rows
+  (results/decisions_full_dgs10.json; the stored DGS2 moves were first
+  validated by exact recomputation from FRED, 0/101 mismatches). The
+  hold-era null replicates at the 10y (pearson=-0.12, spearman=0.022),
+  but the hike-era weak positive does NOT (0.213/0.44 at 2y becomes
+  -0.05/0.005 at 10y) - the one pattern worth watching is
+  tenor-specific and therefore not robust. Tenors on the same day are
+  correlated, so this is not an independent sample either.
 
 ## Missing-data handling (verified 2026-11-24)
 

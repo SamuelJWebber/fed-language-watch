@@ -36,6 +36,7 @@
   "rows": [
     {
       "abs_move_bp": 13.0,
+      "abs_move_bp_dgs10": 13.0,
       "change_blocks": 16,
       "date": "20150318",
       "decision": "hold",
@@ -45,6 +46,7 @@
     },
     {
       "abs_move_bp": 0.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 18,
       "date": "20150429",
       "decision": "hold",
@@ -54,6 +56,7 @@
     },
     {
       "abs_move_bp": 4.0,
+      "abs_move_bp_dgs10": 0.0,
       "change_blocks": 12,
       "date": "20150617",
       "decision": "hold",
@@ -63,6 +66,7 @@
     },
     {
       "abs_move_bp": 1.0,
+      "abs_move_bp_dgs10": 3.0,
       "change_blocks": 7,
       "date": "20150729",
       "decision": "hold",
@@ -72,6 +76,7 @@
     },
     {
       "abs_move_bp": 12.0,
+      "abs_move_bp_dgs10": 9.0,
       "change_blocks": 18,
       "date": "20150917",
       "decision": "hold",
@@ -81,6 +86,7 @@
     },
     {
       "abs_move_bp": 8.0,
+      "abs_move_bp_dgs10": 5.0,
       "change_blocks": 11,
       "date": "20151028",
       "decision": "hold",
@@ -90,6 +96,7 @@
     },
     {
       "abs_move_bp": 4.0,
+      "abs_move_bp_dgs10": 2.0,
       "change_blocks": 35,
       "date": "20151216",
       "decision": "hike",
@@ -99,6 +106,7 @@
     },
     {
       "abs_move_bp": 1.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 23,
       "date": "20160127",
       "decision": "hold",
@@ -108,6 +116,7 @@
     },
     {
       "abs_move_bp": 11.0,
+      "abs_move_bp_dgs10": 3.0,
       "change_blocks": 20,
       "date": "20160316",
       "decision": "hold",
@@ -117,6 +126,7 @@
     },
     {
       "abs_move_bp": 3.0,
+      "abs_move_bp_dgs10": 7.0,
       "change_blocks": 13,
       "date": "20160427",
       "decision": "hold",
@@ -126,6 +136,7 @@
     },
     {
       "abs_move_bp": 5.0,
+      "abs_move_bp_dgs10": 2.0,
       "change_blocks": 15,
       "date": "20160615",
       "decision": "hold",
@@ -135,6 +146,7 @@
     },
     {
       "abs_move_bp": 2.0,
+      "abs_move_bp_dgs10": 5.0,
       "change_blocks": 11,
       "date": "20160727",
       "decision": "hold",
@@ -144,6 +156,7 @@
     },
     {
       "abs_move_bp": 0.0,
+      "abs_move_bp_dgs10": 3.0,
       "change_blocks": 14,
       "date": "20160921",
       "decision": "hold",
@@ -153,6 +166,7 @@
     },
     {
       "abs_move_bp": 2.0,
+      "abs_move_bp_dgs10": 2.0,
       "change_blocks": 12,
       "date": "20161102",
       "decision": "hold",
@@ -162,6 +176,7 @@
     },
     {
       "abs_move_bp": 10.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 18,
       "date": "20161214",
       "decision": "hike",
@@ -171,6 +186,7 @@
     },
     {
       "abs_move_bp": 3.0,
+      "abs_move_bp_dgs10": 3.0,
       "change_blocks": 23,
       "date": "20170201",
       "decision": "hold",
@@ -180,6 +196,7 @@
     },
     {
       "abs_move_bp": 7.0,
+      "abs_move_bp_dgs10": 9.0,
       "change_blocks": 20,
       "date": "20170315",
       "decision": "hike",
@@ -189,6 +206,7 @@
     },
     {
       "abs_move_bp": 3.0,
+      "abs_move_bp_dgs10": 4.0,
       "change_blocks": 18,
       "date": "20170503",
       "decision": "hold",
@@ -198,6 +216,7 @@
     },
     {
       "abs_move_bp": 3.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 27,
       "date": "20170614",
       "decision": "hike",
@@ -207,6 +226,7 @@
     },
     {
       "abs_move_bp": 4.0,
+      "abs_move_bp_dgs10": 4.0,
       "change_blocks": 18,
       "date": "20170726",
       "decision": "hold",
@@ -216,6 +236,7 @@
     },
     {
       "abs_move_bp": 5.0,
+      "abs_move_bp_dgs10": 4.0,
       "change_blocks": 11,
       "date": "20170920",
       "decision": "hold",
@@ -225,6 +246,7 @@
     },
     {
       "abs_move_bp": 1.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 17,
       "date": "20171101",
       "decision": "hold",
@@ -234,6 +256,7 @@
     },
     {
       "abs_move_bp": 4.0,
+      "abs_move_bp_dgs10": 4.0,
       "change_blocks": 24,
       "date": "20171213",
       "decision": "hike",
@@ -243,6 +266,7 @@
     },
     {
       "abs_move_bp": 1.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 17,
       "date": "20180131",
       "decision": "hold",
@@ -252,6 +276,7 @@
     },
     {
       "abs_move_bp": 3.0,
+      "abs_move_bp_dgs10": 0.0,
       "change_blocks": 14,
       "date": "20180321",
       "decision": "hike",
@@ -261,6 +286,7 @@
     },
     {
       "abs_move_bp": 1.0,
+      "abs_move_bp_dgs10": 0.0,
       "change_blocks": 15,
       "date": "20180502",
       "decision": "hold",
@@ -270,6 +296,7 @@
     },
     {
       "abs_move_bp": 5.0,
+      "abs_move_bp_dgs10": 2.0,
       "change_blocks": 18,
       "date": "20180613",
       "decision": "hike",
@@ -279,6 +306,7 @@
     },
     {
       "abs_move_bp": 0.0,
+      "abs_move_bp_dgs10": 4.0,
       "change_blocks": 15,
       "date": "20180801",
       "decision": "hold",
@@ -288,6 +316,7 @@
     },
     {
       "abs_move_bp": 0.0,
+      "abs_move_bp_dgs10": 4.0,
       "change_blocks": 6,
       "date": "20180926",
       "decision": "hike",
@@ -297,6 +326,7 @@
     },
     {
       "abs_move_bp": 2.0,
+      "abs_move_bp_dgs10": 2.0,
       "change_blocks": 8,
       "date": "20181108",
       "decision": "hold",
@@ -306,6 +336,7 @@
     },
     {
       "abs_move_bp": 2.0,
+      "abs_move_bp_dgs10": 5.0,
       "change_blocks": 12,
       "date": "20181219",
       "decision": "hike",
@@ -315,6 +346,7 @@
     },
     {
       "abs_move_bp": 4.0,
+      "abs_move_bp_dgs10": 2.0,
       "change_blocks": 15,
       "date": "20190130",
       "decision": "hold",
@@ -324,6 +356,7 @@
     },
     {
       "abs_move_bp": 6.0,
+      "abs_move_bp_dgs10": 7.0,
       "change_blocks": 16,
       "date": "20190320",
       "decision": "hold",
@@ -333,6 +366,7 @@
     },
     {
       "abs_move_bp": 4.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 12,
       "date": "20190501",
       "decision": "hold",
@@ -342,6 +376,7 @@
     },
     {
       "abs_move_bp": 12.0,
+      "abs_move_bp_dgs10": 3.0,
       "change_blocks": 20,
       "date": "20190619",
       "decision": "hold",
@@ -351,6 +386,7 @@
     },
     {
       "abs_move_bp": 4.0,
+      "abs_move_bp_dgs10": 4.0,
       "change_blocks": 23,
       "date": "20190731",
       "decision": "cut",
@@ -360,6 +396,7 @@
     },
     {
       "abs_move_bp": 5.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 13,
       "date": "20190918",
       "decision": "cut",
@@ -369,6 +406,7 @@
     },
     {
       "abs_move_bp": 3.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 15,
       "date": "20191030",
       "decision": "cut",
@@ -378,6 +416,7 @@
     },
     {
       "abs_move_bp": 4.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 13,
       "date": "20191211",
       "decision": "hold",
@@ -387,6 +426,7 @@
     },
     {
       "abs_move_bp": 3.0,
+      "abs_move_bp_dgs10": 5.0,
       "change_blocks": 7,
       "date": "20200129",
       "decision": "hold",
@@ -396,6 +436,7 @@
     },
     {
       "abs_move_bp": 0.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 15,
       "date": "20200429",
       "decision": "hold",
@@ -405,6 +446,7 @@
     },
     {
       "abs_move_bp": 3.0,
+      "abs_move_bp_dgs10": 9.0,
       "change_blocks": 8,
       "date": "20200610",
       "decision": "hold",
@@ -414,6 +456,7 @@
     },
     {
       "abs_move_bp": 2.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 7,
       "date": "20200729",
       "decision": "hold",
@@ -423,6 +466,7 @@
     },
     {
       "abs_move_bp": 0.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 23,
       "date": "20200916",
       "decision": "hold",
@@ -432,6 +476,7 @@
     },
     {
       "abs_move_bp": 0.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 9,
       "date": "20201105",
       "decision": "hold",
@@ -441,6 +486,7 @@
     },
     {
       "abs_move_bp": 2.0,
+      "abs_move_bp_dgs10": 0.0,
       "change_blocks": 10,
       "date": "20201216",
       "decision": "hold",
@@ -450,6 +496,7 @@
     },
     {
       "abs_move_bp": 1.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 12,
       "date": "20210127",
       "decision": "hold",
@@ -459,6 +506,7 @@
     },
     {
       "abs_move_bp": 2.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 5,
       "date": "20210317",
       "decision": "hold",
@@ -468,6 +516,7 @@
     },
     {
       "abs_move_bp": 0.0,
+      "abs_move_bp_dgs10": 0.0,
       "change_blocks": 7,
       "date": "20210428",
       "decision": "hold",
@@ -477,6 +526,7 @@
     },
     {
       "abs_move_bp": 5.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 10,
       "date": "20210616",
       "decision": "hold",
@@ -486,6 +536,7 @@
     },
     {
       "abs_move_bp": 0.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 11,
       "date": "20210728",
       "decision": "hold",
@@ -495,6 +546,7 @@
     },
     {
       "abs_move_bp": 3.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 7,
       "date": "20210922",
       "decision": "hold",
@@ -504,6 +556,7 @@
     },
     {
       "abs_move_bp": 1.0,
+      "abs_move_bp_dgs10": 4.0,
       "change_blocks": 14,
       "date": "20211103",
       "decision": "hold",
@@ -513,6 +566,7 @@
     },
     {
       "abs_move_bp": 2.0,
+      "abs_move_bp_dgs10": 3.0,
       "change_blocks": 19,
       "date": "20211215",
       "decision": "hold",
@@ -522,6 +576,7 @@
     },
     {
       "abs_move_bp": 11.0,
+      "abs_move_bp_dgs10": 7.0,
       "change_blocks": 19,
       "date": "20220126",
       "decision": "hold",
@@ -531,6 +586,7 @@
     },
     {
       "abs_move_bp": 10.0,
+      "abs_move_bp_dgs10": 4.0,
       "change_blocks": 21,
       "date": "20220316",
       "decision": "hike",
@@ -540,6 +596,7 @@
     },
     {
       "abs_move_bp": 12.0,
+      "abs_move_bp_dgs10": 4.0,
       "change_blocks": 15,
       "date": "20220504",
       "decision": "hike",
@@ -549,6 +606,7 @@
     },
     {
       "abs_move_bp": 25.0,
+      "abs_move_bp_dgs10": 16.0,
       "change_blocks": 18,
       "date": "20220615",
       "decision": "hike",
@@ -558,6 +616,7 @@
     },
     {
       "abs_move_bp": 6.0,
+      "abs_move_bp_dgs10": 3.0,
       "change_blocks": 13,
       "date": "20220727",
       "decision": "hike",
@@ -567,6 +626,7 @@
     },
     {
       "abs_move_bp": 6.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 4,
       "date": "20220921",
       "decision": "hike",
@@ -576,6 +636,7 @@
     },
     {
       "abs_move_bp": 7.0,
+      "abs_move_bp_dgs10": 3.0,
       "change_blocks": 3,
       "date": "20221102",
       "decision": "hike",
@@ -585,6 +646,7 @@
     },
     {
       "abs_move_bp": 1.0,
+      "abs_move_bp_dgs10": 2.0,
       "change_blocks": 2,
       "date": "20221214",
       "decision": "hike",
@@ -594,6 +656,7 @@
     },
     {
       "abs_move_bp": 12.0,
+      "abs_move_bp_dgs10": 13.0,
       "change_blocks": 13,
       "date": "20230201",
       "decision": "hike",
@@ -603,6 +666,7 @@
     },
     {
       "abs_move_bp": 21.0,
+      "abs_move_bp_dgs10": 11.0,
       "change_blocks": 12,
       "date": "20230322",
       "decision": "hike",
@@ -612,6 +676,7 @@
     },
     {
       "abs_move_bp": 8.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 13,
       "date": "20230503",
       "decision": "hike",
@@ -621,6 +686,7 @@
     },
     {
       "abs_move_bp": 7.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 9,
       "date": "20230614",
       "decision": "hold",
@@ -630,6 +696,7 @@
     },
     {
       "abs_move_bp": 3.0,
+      "abs_move_bp_dgs10": 5.0,
       "change_blocks": 6,
       "date": "20230726",
       "decision": "hike",
@@ -639,6 +706,7 @@
     },
     {
       "abs_move_bp": 4.0,
+      "abs_move_bp_dgs10": 2.0,
       "change_blocks": 6,
       "date": "20230920",
       "decision": "hold",
@@ -648,6 +716,7 @@
     },
     {
       "abs_move_bp": 12.0,
+      "abs_move_bp_dgs10": 11.0,
       "change_blocks": 5,
       "date": "20231101",
       "decision": "hold",
@@ -657,6 +726,7 @@
     },
     {
       "abs_move_bp": 27.0,
+      "abs_move_bp_dgs10": 16.0,
       "change_blocks": 4,
       "date": "20231213",
       "decision": "hold",
@@ -666,6 +736,7 @@
     },
     {
       "abs_move_bp": 9.0,
+      "abs_move_bp_dgs10": 7.0,
       "change_blocks": 16,
       "date": "20240131",
       "decision": "hold",
@@ -675,6 +746,7 @@
     },
     {
       "abs_move_bp": 9.0,
+      "abs_move_bp_dgs10": 3.0,
       "change_blocks": 1,
       "date": "20240320",
       "decision": "hold",
@@ -684,6 +756,7 @@
     },
     {
       "abs_move_bp": 8.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 7,
       "date": "20240501",
       "decision": "hold",
@@ -693,6 +766,7 @@
     },
     {
       "abs_move_bp": 6.0,
+      "abs_move_bp_dgs10": 8.0,
       "change_blocks": 2,
       "date": "20240612",
       "decision": "hold",
@@ -702,6 +776,7 @@
     },
     {
       "abs_move_bp": 6.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 11,
       "date": "20240731",
       "decision": "hold",
@@ -711,6 +786,7 @@
     },
     {
       "abs_move_bp": 2.0,
+      "abs_move_bp_dgs10": 5.0,
       "change_blocks": 14,
       "date": "20240918",
       "decision": "cut",
@@ -720,6 +796,7 @@
     },
     {
       "abs_move_bp": 6.0,
+      "abs_move_bp_dgs10": 11.0,
       "change_blocks": 10,
       "date": "20241107",
       "decision": "cut",
@@ -729,6 +806,7 @@
     },
     {
       "abs_move_bp": 10.0,
+      "abs_move_bp_dgs10": 10.0,
       "change_blocks": 5,
       "date": "20241218",
       "decision": "cut",
@@ -738,6 +816,7 @@
     },
     {
       "abs_move_bp": 2.0,
+      "abs_move_bp_dgs10": 0.0,
       "change_blocks": 12,
       "date": "20250129",
       "decision": "hold",
@@ -747,6 +826,7 @@
     },
     {
       "abs_move_bp": 5.0,
+      "abs_move_bp_dgs10": 4.0,
       "change_blocks": 6,
       "date": "20250319",
       "decision": "hold",
@@ -756,6 +836,7 @@
     },
     {
       "abs_move_bp": 0.0,
+      "abs_move_bp_dgs10": 4.0,
       "change_blocks": 8,
       "date": "20250507",
       "decision": "hold",
@@ -765,6 +846,7 @@
     },
     {
       "abs_move_bp": 0.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 6,
       "date": "20250618",
       "decision": "hold",
@@ -774,6 +856,7 @@
     },
     {
       "abs_move_bp": 8.0,
+      "abs_move_bp_dgs10": 4.0,
       "change_blocks": 9,
       "date": "20250730",
       "decision": "hold",
@@ -783,6 +866,7 @@
     },
     {
       "abs_move_bp": 1.0,
+      "abs_move_bp_dgs10": 2.0,
       "change_blocks": 16,
       "date": "20250917",
       "decision": "cut",
@@ -792,6 +876,7 @@
     },
     {
       "abs_move_bp": 12.0,
+      "abs_move_bp_dgs10": 9.0,
       "change_blocks": 15,
       "date": "20251029",
       "decision": "cut",
@@ -801,6 +886,7 @@
     },
     {
       "abs_move_bp": 7.0,
+      "abs_move_bp_dgs10": 5.0,
       "change_blocks": 8,
       "date": "20251210",
       "decision": "cut",
@@ -810,6 +896,7 @@
     },
     {
       "abs_move_bp": 3.0,
+      "abs_move_bp_dgs10": 2.0,
       "change_blocks": 15,
       "date": "20260128",
       "decision": "hold",
@@ -819,6 +906,7 @@
     },
     {
       "abs_move_bp": 8.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 6,
       "date": "20260318",
       "decision": "hold",
@@ -828,6 +916,7 @@
     },
     {
       "abs_move_bp": 8.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 10,
       "date": "20260429",
       "decision": "hold",
@@ -837,6 +926,7 @@
     },
     {
       "abs_move_bp": 15.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 10,
       "date": "20260617",
       "decision": "hold",
@@ -846,6 +936,7 @@
     },
     {
       "abs_move_bp": 4.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 2,
       "date": "20260729",
       "decision": "hold",
@@ -855,6 +946,7 @@
     },
     {
       "abs_move_bp": 7.0,
+      "abs_move_bp_dgs10": 1.0,
       "change_blocks": 11,
       "date": "20260916",
       "decision": "hike",
@@ -864,6 +956,7 @@
     },
     {
       "abs_move_bp": 3.0,
+      "abs_move_bp_dgs10": 6.0,
       "change_blocks": 8,
       "date": "20261028",
       "decision": "hold",

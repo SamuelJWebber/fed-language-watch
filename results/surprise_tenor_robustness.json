@@ -1,0 +1,68 @@
+{
+  "caveat": "same retrospective-association limits; 2y and 10y moves on the same day are correlated, so tenors are not independent samples",
+  "dgs10": {
+    "cut|decision_only": {
+      "n": 0,
+      "pearson_r": null,
+      "spearman_r": null
+    },
+    "cut|full_statement": {
+      "n": 9,
+      "pearson_r": -0.488,
+      "spearman_r": -0.393
+    },
+    "hike|decision_only": {
+      "n": 1,
+      "pearson_r": null,
+      "spearman_r": null
+    },
+    "hike|full_statement": {
+      "n": 20,
+      "pearson_r": -0.05,
+      "spearman_r": 0.005
+    },
+    "hold|decision_only": {
+      "n": 3,
+      "pearson_r": null,
+      "spearman_r": null
+    },
+    "hold|full_statement": {
+      "n": 60,
+      "pearson_r": -0.12,
+      "spearman_r": 0.022
+    }
+  },
+  "dgs2": {
+    "cut|decision_only": {
+      "n": 0,
+      "pearson_r": null,
+      "spearman_r": null
+    },
+    "cut|full_statement": {
+      "n": 9,
+      "pearson_r": -0.667,
+      "spearman_r": -0.717
+    },
+    "hike|decision_only": {
+      "n": 1,
+      "pearson_r": null,
+      "spearman_r": null
+    },
+    "hike|full_statement": {
+      "n": 20,
+      "pearson_r": 0.213,
+      "spearman_r": 0.44
+    },
+    "hold|decision_only": {
+      "n": 3,
+      "pearson_r": 0.98,
+      "spearman_r": 0.5
+    },
+    "hold|full_statement": {
+      "n": 60,
+      "pearson_r": -0.149,
+      "spearman_r": -0.088
+    }
+  },
+  "question": "does the tenor of the yield move (2y vs 10y) change the group patterns?"
+}

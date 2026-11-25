@@ -133,6 +133,34 @@ def add_jaccard_magnitude(rows: list[dict[str, Any]],
                                                           bodies[r["date"]])
 
 
+def add_dgs10(rows: list[dict[str, Any]],
+              decisions_dgs10: Sequence[Mapping[str, Any]]) -> None:
+    """Attach |DGS10 close-to-close move| to each row (tenor robustness)."""
+    by_date = {d["date"]: d for d in decisions_dgs10}
+    for r in rows:
+        d = by_date.get(r["date"])
+        if d and d.get("dgs10_change_bp") is not None:
+            r["abs_move_bp_dgs10"] = abs(d["dgs10_change_bp"])
+
+
+def analyze_move_metric(rows: Sequence[Mapping[str, Any]],
+                        move_key: str) -> dict[str, Any]:
+    """Group stats of language_change vs an arbitrary move column."""
+    out: dict[str, Any] = {}
+    for group in ("hold", "hike", "cut"):
+        for era in ("full_statement", "decision_only"):
+            sel = [r for r in rows if r["decision"] == group
+                   and r["era"] == era and r.get(move_key) is not None]
+            xs = [r["language_change"] for r in sel]
+            ys = [r[move_key] for r in sel]
+            out[f"{group}|{era}"] = {
+                "n": len(sel),
+                "pearson_r": pearson(xs, ys),
+                "spearman_r": spearman(xs, ys),
+            }
+    return out
+
+
 def analyze_metric(rows: Sequence[Mapping[str, Any]], key: str) -> dict[str, Any]:
     out: dict[str, Any] = {}
     for group in ("hold", "hike", "cut"):
@@ -168,6 +196,20 @@ def main() -> int:
     }
     (here / "results/surprise_robustness.json").write_text(
         json.dumps(robustness, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    dgs10_path = here / "results/decisions_full_dgs10.json"
+    if dgs10_path.exists():
+        add_dgs10(rows, json.loads(dgs10_path.read_text())["rows"])
+        tenor = {
+            "question": "does the tenor of the yield move (2y vs 10y) change "
+                        "the group patterns?",
+            "dgs2": analyze_move_metric(rows, "abs_move_bp"),
+            "dgs10": analyze_move_metric(rows, "abs_move_bp_dgs10"),
+            "caveat": "same retrospective-association limits; 2y and 10y "
+                      "moves on the same day are correlated, so tenors are "
+                      "not independent samples",
+        }
+        (here / "results/surprise_tenor_robustness.json").write_text(
+            json.dumps(tenor, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     result = {
         "method": "language_change = 1 - consecutive-scheduled-statement similarity; "
                   "abs_move_bp = |close-to-close DGS2| on release day; "
