@@ -1,0 +1,6586 @@
+[
+  {
+    "from": "20150128",
+    "to": "20150318",
+    "similarity": 0.8303,
+    "n_change_blocks": 16,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "December",
+        "new": "January"
+      },
+      {
+        "op": "replace",
+        "old": "activity",
+        "new": "growth"
+      },
+      {
+        "op": "replace",
+        "old": "been expanding at a solid pace.",
+        "new": "moderated somewhat."
+      },
+      {
+        "op": "replace",
+        "old": "On balance, a",
+        "new": "A"
+      },
+      {
+        "op": "delete",
+        "old": "recent",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "slow.",
+        "new": "slow and export growth has weakened."
+      },
+      {
+        "op": "replace",
+        "old": "Committee\u2019s",
+        "new": "Committee's"
+      },
+      {
+        "op": "replace",
+        "old": "have declined substantially in recent months;",
+        "new": "remain low;"
+      },
+      {
+        "op": "replace",
+        "old": "decline further",
+        "new": "remain near its recent low level"
+      },
+      {
+        "op": "delete",
+        "old": "lower",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "prices",
+        "new": "price declines"
+      },
+      {
+        "op": "replace",
+        "old": "Based on its current assessment,",
+        "new": "Consistent with its previous statement,"
+      },
+      {
+        "op": "replace",
+        "old": "it can be patient in beginning to normalize the stance of monetary policy. However, if incoming information indicates faster progress toward the Committee\u2019s employment and inflation objectives than the Committee now expects, then increases",
+        "new": "an increase"
+      },
+      {
+        "op": "replace",
+        "old": "are likely to occur sooner than currently anticipated. Conversely, if progress proves slower than expected, then increases in",
+        "new": "remains unlikely at the April FOMC meeting. The Committee anticipates that it will be appropriate to raise"
+      },
+      {
+        "op": "replace",
+        "old": "are likely to occur later than currently anticipated.",
+        "new": "for the federal funds rate when it has seen further improvement in the labor market and is reasonably confident that inflation will move back to its 2 percent objective over the medium term. This change in the forward guidance does not indicate that the Committee has decided on the timing of the initial increase in the target range."
+      },
+      {
+        "op": "replace",
+        "old": "Committee\u2019s",
+        "new": "Committee's"
+      }
+    ]
+  },
+  {
+    "from": "20150318",
+    "to": "20150429",
+    "similarity": 0.8386,
+    "n_change_blocks": 18,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "January",
+        "new": "March"
+      },
+      {
+        "op": "replace",
+        "old": "has moderated somewhat. Labor market conditions have improved further, with strong",
+        "new": "slowed during the winter months, in part reflecting transitory factors. The pace of"
+      },
+      {
+        "op": "replace",
+        "old": "and a lower",
+        "new": "moderated, and the"
+      },
+      {
+        "op": "replace",
+        "old": "rate.",
+        "new": "rate remained steady."
+      },
+      {
+        "op": "replace",
+        "old": "continues to diminish. Household",
+        "new": "was little changed. Growth in household"
+      },
+      {
+        "op": "replace",
+        "old": "is rising moderately;",
+        "new": "declined; households' real incomes rose strongly, partly reflecting earlier"
+      },
+      {
+        "op": "replace",
+        "old": "prices have boosted household purchasing power.",
+        "new": "prices, and consumer sentiment remains high."
+      },
+      {
+        "op": "replace",
+        "old": "is advancing, while",
+        "new": "softened,"
+      },
+      {
+        "op": "replace",
+        "old": "remains slow and export growth has weakened.",
+        "new": "remained slow, and exports declined."
+      },
+      {
+        "op": "replace",
+        "old": "has declined further",
+        "new": "continued to run"
+      },
+      {
+        "op": "replace",
+        "old": "largely",
+        "new": "partly"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "earlier"
+      },
+      {
+        "op": "replace",
+        "old": "prices.",
+        "new": "prices and decreasing prices of non-energy imports."
+      },
+      {
+        "op": "replace",
+        "old": "The Committee expects",
+        "new": "Although growth in output and employment slowed during the first quarter, the Committee continues to expect"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "declines in"
+      },
+      {
+        "op": "replace",
+        "old": "price declines and other factors",
+        "new": "and import prices"
+      },
+      {
+        "op": "delete",
+        "old": "Consistent with its previous statement, the Committee judges that an increase in the target range for the federal funds rate remains unlikely at the April FOMC meeting.",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "This change in the forward guidance does not indicate that the Committee has decided on the timing of the initial increase in the target range.",
+        "new": ""
+      }
+    ]
+  },
+  {
+    "from": "20150429",
+    "to": "20150617",
+    "similarity": 0.8992,
+    "n_change_blocks": 12,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "March",
+        "new": "April"
+      },
+      {
+        "op": "replace",
+        "old": "growth slowed",
+        "new": "activity has been expanding moderately after having changed little"
+      },
+      {
+        "op": "replace",
+        "old": "winter months, in part reflecting transitory factors.",
+        "new": "first quarter."
+      },
+      {
+        "op": "replace",
+        "old": "moderated, and",
+        "new": "picked up while"
+      },
+      {
+        "op": "replace",
+        "old": "A",
+        "new": "On balance, a"
+      },
+      {
+        "op": "replace",
+        "old": "was little changed.",
+        "new": "diminished somewhat."
+      },
+      {
+        "op": "replace",
+        "old": "declined; households' real incomes rose strongly, partly reflecting earlier declines in energy prices, and consumer sentiment remains high. Business",
+        "new": "has been moderate and the housing sector has shown some improvement; however, business"
+      },
+      {
+        "op": "replace",
+        "old": "softened, the recovery in the housing sector remained slow, and",
+        "new": "and net"
+      },
+      {
+        "op": "replace",
+        "old": "declined.",
+        "new": "stayed soft."
+      },
+      {
+        "op": "replace",
+        "old": "imports.",
+        "new": "imports; energy prices appear to have stabilized."
+      },
+      {
+        "op": "replace",
+        "old": "Although growth in output and employment slowed during the first quarter, the Committee continues to expect",
+        "new": "The Committee expects"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "earlier"
+      }
+    ]
+  },
+  {
+    "from": "20150617",
+    "to": "20150729",
+    "similarity": 0.9167,
+    "n_change_blocks": 7,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "April suggests",
+        "new": "June indicates"
+      },
+      {
+        "op": "replace",
+        "old": "after having changed little during the first quarter. The pace of job gains picked up while the unemployment rate remained steady. On balance, a range of labor market indicators suggests that underutilization of labor resources diminished somewhat.",
+        "new": "in recent months."
+      },
+      {
+        "op": "replace",
+        "old": "some",
+        "new": "additional"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "The labor market continued to improve, with solid job gains and declining unemployment. On balance, a range of labor market indicators suggests that underutilization of labor resources has diminished since early this year."
+      },
+      {
+        "op": "replace",
+        "old": "imports; energy prices appear to have stabilized.",
+        "new": "imports."
+      },
+      {
+        "op": "replace",
+        "old": "survey-based",
+        "new": "survey\u2011based"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "some"
+      }
+    ]
+  },
+  {
+    "from": "20150729",
+    "to": "20150917",
+    "similarity": 0.8869,
+    "n_change_blocks": 18,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "June indicates",
+        "new": "July suggests"
+      },
+      {
+        "op": "replace",
+        "old": "has",
+        "new": "is expanding at a moderate pace. Household spending and business fixed investment have"
+      },
+      {
+        "op": "replace",
+        "old": "expanding moderately in recent months. Growth in household spending has been moderate",
+        "new": "increasing moderately,"
+      },
+      {
+        "op": "replace",
+        "old": "shown additional improvement;",
+        "new": "improved further;"
+      },
+      {
+        "op": "delete",
+        "old": "business fixed investment and",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "stayed",
+        "new": "have been"
+      },
+      {
+        "op": "delete",
+        "old": "a range of",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "suggests",
+        "new": "show"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "has"
+      },
+      {
+        "op": "delete",
+        "old": "earlier",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "decreasing",
+        "new": "in"
+      },
+      {
+        "op": "replace",
+        "old": "remain low; survey\u2011based",
+        "new": "moved lower; survey-based"
+      },
+      {
+        "op": "replace",
+        "old": "The",
+        "new": "Recent global economic and financial developments may restrain economic activity somewhat and are likely to put further downward pressure on inflation in the near term. Nonetheless, the"
+      },
+      {
+        "op": "replace",
+        "old": "balanced.",
+        "new": "balanced but is monitoring developments abroad."
+      },
+      {
+        "op": "replace",
+        "old": "term,",
+        "new": "term"
+      },
+      {
+        "op": "delete",
+        "old": "earlier",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Jeffrey M. Lacker;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against the action was Jeffrey M. Lacker, who preferred to raise the target range for the federal funds rate by 25 basis points at this meeting."
+      }
+    ]
+  },
+  {
+    "from": "20150917",
+    "to": "20151028",
+    "similarity": 0.9183,
+    "n_change_blocks": 11,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "July",
+        "new": "September"
+      },
+      {
+        "op": "replace",
+        "old": "is",
+        "new": "has been"
+      },
+      {
+        "op": "replace",
+        "old": "moderately,",
+        "new": "at solid rates in recent months,"
+      },
+      {
+        "op": "replace",
+        "old": "labor market continued to improve, with solid",
+        "new": "pace of"
+      },
+      {
+        "op": "replace",
+        "old": "and declining unemployment. On",
+        "new": "slowed and the unemployment rate held steady. Nonetheless, labor market indicators, on"
+      },
+      {
+        "op": "delete",
+        "old": "labor market indicators",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "slightly"
+      },
+      {
+        "op": "replace",
+        "old": "Recent global economic and financial developments may restrain economic activity somewhat and are likely to put further downward pressure on inflation in the near term. Nonetheless, the",
+        "new": "The"
+      },
+      {
+        "op": "replace",
+        "old": "developments abroad.",
+        "new": "global economic and financial developments."
+      },
+      {
+        "op": "replace",
+        "old": "how long to maintain this",
+        "new": "whether it will be appropriate to raise the"
+      },
+      {
+        "op": "replace",
+        "old": "range,",
+        "new": "range at its next meeting,"
+      }
+    ]
+  },
+  {
+    "from": "20151028",
+    "to": "20151216",
+    "similarity": 0.5541,
+    "n_change_blocks": 35,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "September",
+        "new": "October"
+      },
+      {
+        "op": "replace",
+        "old": "The pace of",
+        "new": "A range of recent labor market indicators, including ongoing"
+      },
+      {
+        "op": "replace",
+        "old": "slowed and the unemployment rate held steady. Nonetheless, labor market indicators, on balance, show",
+        "new": "and declining unemployment, shows further improvement and confirms"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "appreciably"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "2 percent"
+      },
+      {
+        "op": "replace",
+        "old": "moved slightly lower;",
+        "new": "remain low; some"
+      },
+      {
+        "op": "replace",
+        "old": "remained stable.",
+        "new": "edged down."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "currently"
+      },
+      {
+        "op": "replace",
+        "old": "appropriate policy accommodation,",
+        "new": "gradual adjustments in the stance of monetary policy,"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "continue to"
+      },
+      {
+        "op": "replace",
+        "old": "pace, with",
+        "new": "pace and"
+      },
+      {
+        "op": "replace",
+        "old": "continuing to move toward levels the Committee judges consistent with its dual mandate. The Committee continues to see",
+        "new": "will continue to strengthen. Overall, taking into account domestic and international developments, the Committee sees"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "both"
+      },
+      {
+        "op": "replace",
+        "old": "nearly balanced but is monitoring global economic and financial developments.",
+        "new": "balanced."
+      },
+      {
+        "op": "replace",
+        "old": "anticipated to remain near its recent low level in the near term but the Committee expects inflation",
+        "new": "expected"
+      },
+      {
+        "op": "replace",
+        "old": "gradually toward",
+        "new": "to"
+      },
+      {
+        "op": "delete",
+        "old": "labor market improves further and the",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "dissipate.",
+        "new": "dissipate and the labor market strengthens further."
+      },
+      {
+        "op": "replace",
+        "old": "To support continued progress toward maximum employment and price stability, the Committee today reaffirmed",
+        "new": "The Committee judges that there has been considerable improvement in labor market conditions this year, and it is reasonably confident that inflation will rise, over the medium term, to"
+      },
+      {
+        "op": "replace",
+        "old": "view that the current 0 to 1/4",
+        "new": "2"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "objective. Given the economic outlook, and recognizing the time it takes for policy actions to affect future economic outcomes, the Committee decided to raise the"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to 1/4 to 1/2 percent. The stance of monetary policy"
+      },
+      {
+        "op": "replace",
+        "old": "appropriate.",
+        "new": "accommodative after this increase, thereby supporting further improvement in labor market conditions and a return to 2 percent inflation."
+      },
+      {
+        "op": "replace",
+        "old": "whether it will be appropriate to raise",
+        "new": "the timing and size of future adjustments to"
+      },
+      {
+        "op": "replace",
+        "old": "at its next meeting,",
+        "new": "for the federal funds rate,"
+      },
+      {
+        "op": "delete",
+        "old": "progress--both",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "expected--toward",
+        "new": "expected economic conditions relative to"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "In light of the current shortfall of inflation from 2 percent, the Committee will carefully monitor actual and expected progress toward its inflation goal."
+      },
+      {
+        "op": "replace",
+        "old": "anticipates that it will be appropriate to raise the target range for",
+        "new": "expects that economic conditions will evolve in a manner that will warrant only gradual increases in the federal funds rate;"
+      },
+      {
+        "op": "replace",
+        "old": "when it has seen",
+        "new": "is likely to remain, for"
+      },
+      {
+        "op": "replace",
+        "old": "further improvement in the labor market and is reasonably confident that inflation will move back to its 2 percent objective over the medium term.",
+        "new": "time, below levels that are expected to prevail in the longer run. However, the actual path of the federal funds rate will depend on the economic outlook as informed by incoming data."
+      },
+      {
+        "op": "replace",
+        "old": "auction.",
+        "new": "auction, and it anticipates doing so until normalization of the level of the federal funds rate is well under way."
+      },
+      {
+        "op": "delete",
+        "old": "When the Committee decides to begin to remove policy accommodation, it will take a balanced approach consistent with its longer-run goals of maximum employment and inflation of 2 percent. The Committee currently anticipates that, even after employment and inflation are near mandate-consistent levels, economic conditions may, for some time, warrant keeping the target federal funds rate below levels the Committee views as normal in the longer run.",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Jeffrey M. Lacker;"
+      },
+      {
+        "op": "delete",
+        "old": "Voting against the action was Jeffrey M. Lacker, who preferred to raise the target range for the federal funds rate by 25 basis points at this meeting.",
+        "new": ""
+      }
+    ]
+  },
+  {
+    "from": "20151216",
+    "to": "20160127",
+    "similarity": 0.7931,
+    "n_change_blocks": 23,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "October",
+        "new": "December"
+      },
+      {
+        "op": "replace",
+        "old": "economic activity has been expanding at a moderate pace.",
+        "new": "labor market conditions improved further even as economic growth slowed late last year."
+      },
+      {
+        "op": "replace",
+        "old": "solid",
+        "new": "moderate"
+      },
+      {
+        "op": "replace",
+        "old": "soft.",
+        "new": "soft and inventory investment slowed."
+      },
+      {
+        "op": "replace",
+        "old": "ongoing",
+        "new": "strong"
+      },
+      {
+        "op": "replace",
+        "old": "gains and declining unemployment, shows further improvement and confirms that",
+        "new": "gains, points to some additional decline in"
+      },
+      {
+        "op": "replace",
+        "old": "resources has diminished appreciably since early this year.",
+        "new": "resources."
+      },
+      {
+        "op": "replace",
+        "old": "remain low; some",
+        "new": "declined further;"
+      },
+      {
+        "op": "replace",
+        "old": "have edged down.",
+        "new": "are little changed, on balance, in recent months."
+      },
+      {
+        "op": "delete",
+        "old": "continue to",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Overall, taking into account domestic and international developments, the Committee sees the risks to the outlook for both economic activity and the labor market as balanced.",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "remain low in the near term, in part because of the further declines in energy prices, but to"
+      },
+      {
+        "op": "replace",
+        "old": "continues to monitor inflation",
+        "new": "is closely monitoring global economic and financial"
+      },
+      {
+        "op": "replace",
+        "old": "closely. The Committee judges that there has been considerable improvement in labor market conditions this year, and it",
+        "new": "and"
+      },
+      {
+        "op": "replace",
+        "old": "reasonably confident that inflation will rise, over the medium term, to its 2 percent objective.",
+        "new": "assessing their implications for the labor market and inflation, and for the balance of risks to the outlook."
+      },
+      {
+        "op": "delete",
+        "old": "and recognizing the time it takes for policy actions to affect future economic outcomes,",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "raise",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "to",
+        "new": "at"
+      },
+      {
+        "op": "replace",
+        "old": "accommodative after this increase,",
+        "new": "accommodative,"
+      },
+      {
+        "op": "replace",
+        "old": "Charles L. Evans;",
+        "new": "James Bullard;"
+      },
+      {
+        "op": "replace",
+        "old": "Jeffrey M. Lacker; Dennis P. Lockhart;",
+        "new": "Esther L. George; Loretta J. Mester;"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Eric Rosengren; and"
+      },
+      {
+        "op": "replace",
+        "old": "Tarullo; and John C. Williams.",
+        "new": "Tarullo. Implementation Note issued January 27, 2016"
+      }
+    ]
+  },
+  {
+    "from": "20160127",
+    "to": "20160316",
+    "similarity": 0.8536,
+    "n_change_blocks": 20,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "December",
+        "new": "January"
+      },
+      {
+        "op": "replace",
+        "old": "labor market conditions improved further even as economic growth slowed late last year.",
+        "new": "economic activity has been expanding at a moderate pace despite the global economic and financial developments of recent months."
+      },
+      {
+        "op": "replace",
+        "old": "and business fixed investment have",
+        "new": "has"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "a"
+      },
+      {
+        "op": "replace",
+        "old": "rates in recent months,",
+        "new": "rate,"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "business fixed investment and"
+      },
+      {
+        "op": "replace",
+        "old": "soft and inventory investment slowed.",
+        "new": "soft."
+      },
+      {
+        "op": "delete",
+        "old": "labor market",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "some",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "decline in underutilization of",
+        "new": "strengthening of the"
+      },
+      {
+        "op": "replace",
+        "old": "resources.",
+        "new": "market."
+      },
+      {
+        "op": "replace",
+        "old": "has",
+        "new": "picked up in recent months; however, it"
+      },
+      {
+        "op": "replace",
+        "old": "declined further;",
+        "new": "remain low;"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "However, global economic and financial developments continue to pose risks."
+      },
+      {
+        "op": "replace",
+        "old": "the further",
+        "new": "earlier"
+      },
+      {
+        "op": "replace",
+        "old": "is closely monitoring global economic and financial",
+        "new": "continues to monitor inflation"
+      },
+      {
+        "op": "replace",
+        "old": "and is assessing their implications for the labor market and inflation, and for the balance of risks to the outlook. Given the economic outlook,",
+        "new": "closely. Against this backdrop,"
+      },
+      {
+        "op": "delete",
+        "old": "Esther L. George;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against the action was Esther L. George, who preferred at this meeting to raise the target range for the federal funds rate to 1/2 to 3/4 percent."
+      },
+      {
+        "op": "replace",
+        "old": "January 27,",
+        "new": "March 16,"
+      }
+    ]
+  },
+  {
+    "from": "20160316",
+    "to": "20160427",
+    "similarity": 0.9094,
+    "n_change_blocks": 13,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "January suggests",
+        "new": "March indicates"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "labor market conditions have improved further even as growth in"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "appears to have slowed. Growth in household spending"
+      },
+      {
+        "op": "replace",
+        "old": "been expanding",
+        "new": "moderated, although households' real income has risen"
+      },
+      {
+        "op": "replace",
+        "old": "moderate pace despite the global economic and financial developments of recent months. Household spending has been increasing at a moderate rate, and",
+        "new": "solid rate and consumer sentiment remains high. Since the beginning of the year,"
+      },
+      {
+        "op": "replace",
+        "old": "further; however,",
+        "new": "further but"
+      },
+      {
+        "op": "replace",
+        "old": "picked up in recent months; however, it",
+        "new": "has"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "earlier"
+      },
+      {
+        "op": "replace",
+        "old": "in",
+        "new": "falling"
+      },
+      {
+        "op": "delete",
+        "old": "However, global economic and financial developments continue to pose risks.",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "closely"
+      },
+      {
+        "op": "replace",
+        "old": "developments closely.",
+        "new": "indicators and global economic and financial developments."
+      },
+      {
+        "op": "replace",
+        "old": "March 16,",
+        "new": "April 27,"
+      }
+    ]
+  },
+  {
+    "from": "20160427",
+    "to": "20160615",
+    "similarity": 0.8865,
+    "n_change_blocks": 15,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "March",
+        "new": "April"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "the pace of improvement in the"
+      },
+      {
+        "op": "replace",
+        "old": "conditions have improved further even as",
+        "new": "has slowed while"
+      },
+      {
+        "op": "replace",
+        "old": "slowed.",
+        "new": "picked up. Although the unemployment rate has declined, job gains have diminished."
+      },
+      {
+        "op": "replace",
+        "old": "moderated, although households' real income has risen at a solid rate and consumer sentiment remains high.",
+        "new": "strengthened."
+      },
+      {
+        "op": "replace",
+        "old": "improved further",
+        "new": "continued to improve and the drag from net exports appears to have lessened,"
+      },
+      {
+        "op": "replace",
+        "old": "and net exports have",
+        "new": "has"
+      },
+      {
+        "op": "delete",
+        "old": "A range of recent indicators, including strong job gains, points to additional strengthening of the labor market.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "falling",
+        "new": "in"
+      },
+      {
+        "op": "replace",
+        "old": "remain low;",
+        "new": "declined; most"
+      },
+      {
+        "op": "delete",
+        "old": "continue to",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "past"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Esther L. George;"
+      },
+      {
+        "op": "delete",
+        "old": "Voting against the action was Esther L. George, who preferred at this meeting to raise the target range for the federal funds rate to 1/2 to 3/4 percent.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "April 27,",
+        "new": "June 15,"
+      }
+    ]
+  },
+  {
+    "from": "20160615",
+    "to": "20160727",
+    "similarity": 0.8738,
+    "n_change_blocks": 11,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "April",
+        "new": "June"
+      },
+      {
+        "op": "delete",
+        "old": "pace of improvement in the",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "strengthened and that economic activity"
+      },
+      {
+        "op": "replace",
+        "old": "slowed while",
+        "new": "been expanding at a moderate rate. Job gains were strong in June following weak"
+      },
+      {
+        "op": "replace",
+        "old": "economic activity appears to have picked up. Although the unemployment rate has declined, job gains have diminished. Growth in household",
+        "new": "May. On balance, payrolls and other labor market indicators point to some increase in labor utilization in recent months. Household"
+      },
+      {
+        "op": "replace",
+        "old": "strengthened. Since the beginning of the year, the housing sector has continued to improve and the drag from net exports appears to have lessened,",
+        "new": "been growing strongly"
+      },
+      {
+        "op": "replace",
+        "old": "declined;",
+        "new": "remain low;"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Near-term risks to the economic outlook have diminished."
+      },
+      {
+        "op": "delete",
+        "old": "Esther L. George;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against the action was Esther L. George, who preferred at this meeting to raise the target range for the federal funds rate to 1/2 to 3/4 percent."
+      },
+      {
+        "op": "replace",
+        "old": "June 15,",
+        "new": "July 27,"
+      }
+    ]
+  },
+  {
+    "from": "20160727",
+    "to": "20160921",
+    "similarity": 0.8763,
+    "n_change_blocks": 14,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "June",
+        "new": "July"
+      },
+      {
+        "op": "replace",
+        "old": "strengthened and that",
+        "new": "has continued to strengthen and growth of"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "picked up from the modest pace seen in the first half of this year. Although the unemployment rate is little changed in recent months, job gains have"
+      },
+      {
+        "op": "replace",
+        "old": "expanding at a moderate rate. Job gains were strong in June following weak growth in May. On balance, payrolls and other labor market indicators point to some increase in labor utilization in recent months.",
+        "new": "solid, on average."
+      },
+      {
+        "op": "replace",
+        "old": "been",
+        "new": "remained"
+      },
+      {
+        "op": "delete",
+        "old": "currently",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "indicators will strengthen.",
+        "new": "conditions will strengthen somewhat further."
+      },
+      {
+        "op": "replace",
+        "old": "have diminished.",
+        "new": "appear roughly balanced."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "The Committee judges that the case for an increase in the federal funds rate has strengthened but decided, for the time being, to wait for further evidence of continued progress toward its objectives."
+      },
+      {
+        "op": "delete",
+        "old": "Loretta J. Mester;",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Eric Rosengren;",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "was",
+        "new": "were:"
+      },
+      {
+        "op": "replace",
+        "old": "who",
+        "new": "Loretta J. Mester, and Eric Rosengren, each of whom"
+      },
+      {
+        "op": "replace",
+        "old": "July 27,",
+        "new": "September 21,"
+      }
+    ]
+  },
+  {
+    "from": "20160921",
+    "to": "20161102",
+    "similarity": 0.9505,
+    "n_change_blocks": 12,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "July",
+        "new": "September"
+      },
+      {
+        "op": "replace",
+        "old": "solid, on average.",
+        "new": "solid."
+      },
+      {
+        "op": "replace",
+        "old": "growing strongly",
+        "new": "rising moderately"
+      },
+      {
+        "op": "replace",
+        "old": "continued to run",
+        "new": "increased somewhat since earlier this year but is still"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "have moved up but"
+      },
+      {
+        "op": "delete",
+        "old": "remain low in the near term, in part because of earlier declines in energy prices, but to",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "strengthened",
+        "new": "continued to strengthen"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "some"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Eric Rosengren;"
+      },
+      {
+        "op": "replace",
+        "old": "George,",
+        "new": "George and"
+      },
+      {
+        "op": "delete",
+        "old": "and Eric Rosengren,",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "September 21,",
+        "new": "November 2,"
+      }
+    ]
+  },
+  {
+    "from": "20161102",
+    "to": "20161214",
+    "similarity": 0.8636,
+    "n_change_blocks": 18,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "September",
+        "new": "November"
+      },
+      {
+        "op": "replace",
+        "old": "growth of",
+        "new": "that"
+      },
+      {
+        "op": "replace",
+        "old": "picked up from the modest",
+        "new": "been expanding at a moderate"
+      },
+      {
+        "op": "replace",
+        "old": "seen in the first half of this year. Although the unemployment rate is little changed in recent months, job",
+        "new": "since mid-year. Job"
+      },
+      {
+        "op": "replace",
+        "old": "solid.",
+        "new": "solid in recent months and the unemployment rate has declined."
+      },
+      {
+        "op": "delete",
+        "old": "somewhat",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "considerably"
+      },
+      {
+        "op": "replace",
+        "old": "remain",
+        "new": "still are"
+      },
+      {
+        "op": "replace",
+        "old": "Against this backdrop,",
+        "new": "In view of realized and expected labor market conditions and inflation,"
+      },
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "raise"
+      },
+      {
+        "op": "delete",
+        "old": "at 1/4",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to 3/4"
+      },
+      {
+        "op": "delete",
+        "old": "The Committee judges that the case for an increase in the federal funds rate has continued to strengthen but decided, for the time being, to wait for some further evidence of continued progress toward its objectives.",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "some"
+      },
+      {
+        "op": "replace",
+        "old": "improvement",
+        "new": "strengthening"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Esther L. George; Loretta J. Mester;"
+      },
+      {
+        "op": "delete",
+        "old": "Voting against the action were: Esther L. George and Loretta J. Mester, each of whom preferred at this meeting to raise the target range for the federal funds rate to 1/2 to 3/4 percent.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "November 2,",
+        "new": "December 14,"
+      }
+    ]
+  },
+  {
+    "from": "20161214",
+    "to": "20170201",
+    "similarity": 0.8662,
+    "n_change_blocks": 23,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "November",
+        "new": "December"
+      },
+      {
+        "op": "replace",
+        "old": "been expanding",
+        "new": "continued to expand"
+      },
+      {
+        "op": "replace",
+        "old": "pace since mid-year.",
+        "new": "pace."
+      },
+      {
+        "op": "replace",
+        "old": "have been",
+        "new": "remained"
+      },
+      {
+        "op": "delete",
+        "old": "in recent months",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "has declined.",
+        "new": "stayed near its recent low."
+      },
+      {
+        "op": "replace",
+        "old": "been rising",
+        "new": "continued to rise"
+      },
+      {
+        "op": "replace",
+        "old": "but",
+        "new": "while"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Measures of consumer and business sentiment have improved of late."
+      },
+      {
+        "op": "delete",
+        "old": "has",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "since earlier this year",
+        "new": "in recent quarters"
+      },
+      {
+        "op": "replace",
+        "old": "objective, partly reflecting earlier declines in energy prices and in prices of non-energy imports.",
+        "new": "objective."
+      },
+      {
+        "op": "replace",
+        "old": "have moved up considerably but still are",
+        "new": "remain"
+      },
+      {
+        "op": "replace",
+        "old": "balance, in recent months.",
+        "new": "balance."
+      },
+      {
+        "op": "replace",
+        "old": "pace and",
+        "new": "pace,"
+      },
+      {
+        "op": "replace",
+        "old": "further. Inflation is expected to",
+        "new": "further, and inflation will"
+      },
+      {
+        "op": "replace",
+        "old": "term as the transitory effects of past declines in energy and import prices dissipate and the labor market strengthens further.",
+        "new": "term."
+      },
+      {
+        "op": "replace",
+        "old": "raise",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "to",
+        "new": "at"
+      },
+      {
+        "op": "replace",
+        "old": "James Bullard;",
+        "new": "Charles L. Evans;"
+      },
+      {
+        "op": "replace",
+        "old": "Esther L. George; Loretta J. Mester;",
+        "new": "Patrick Harker; Robert S. Kaplan; Neel Kashkari;"
+      },
+      {
+        "op": "delete",
+        "old": "Eric Rosengren;",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "December 14, 2016",
+        "new": "February 1, 2017"
+      }
+    ]
+  },
+  {
+    "from": "20170201",
+    "to": "20170315",
+    "similarity": 0.8837,
+    "n_change_blocks": 20,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "December",
+        "new": "February"
+      },
+      {
+        "op": "replace",
+        "old": "stayed near its",
+        "new": "was little changed in"
+      },
+      {
+        "op": "replace",
+        "old": "low.",
+        "new": "months."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "appears to have firmed somewhat. Inflation"
+      },
+      {
+        "op": "delete",
+        "old": "remained soft. Measures of consumer and business sentiment have improved of late. Inflation",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "quarters but is still below",
+        "new": "quarters, moving close to"
+      },
+      {
+        "op": "replace",
+        "old": "objective.",
+        "new": "objective; excluding energy and food prices, inflation was little changed and continued to run somewhat below 2 percent."
+      },
+      {
+        "op": "delete",
+        "old": "most",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "rise to",
+        "new": "stabilize around"
+      },
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "raise"
+      },
+      {
+        "op": "delete",
+        "old": "at 1/2",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to 1"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "sustained"
+      },
+      {
+        "op": "replace",
+        "old": "In light of the current shortfall of inflation from 2 percent, the",
+        "new": "The"
+      },
+      {
+        "op": "replace",
+        "old": "progress toward",
+        "new": "inflation developments relative to"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "symmetric"
+      },
+      {
+        "op": "delete",
+        "old": "only",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Neel Kashkari;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against the action was Neel Kashkari, who preferred at this meeting to maintain the existing target range for the federal funds rate."
+      },
+      {
+        "op": "replace",
+        "old": "February 1,",
+        "new": "March 15,"
+      }
+    ]
+  },
+  {
+    "from": "20170315",
+    "to": "20170503",
+    "similarity": 0.8571,
+    "n_change_blocks": 18,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "February",
+        "new": "March"
+      },
+      {
+        "op": "replace",
+        "old": "and that",
+        "new": "even as growth in"
+      },
+      {
+        "op": "replace",
+        "old": "has continued to expand at a moderate pace.",
+        "new": "slowed."
+      },
+      {
+        "op": "replace",
+        "old": "remained solid",
+        "new": "were solid, on average, in recent months,"
+      },
+      {
+        "op": "replace",
+        "old": "was little changed in recent months.",
+        "new": "declined."
+      },
+      {
+        "op": "replace",
+        "old": "has",
+        "new": "rose only modestly, but the fundamentals underpinning the"
+      },
+      {
+        "op": "replace",
+        "old": "to rise moderately while business",
+        "new": "growth of consumption remained solid. Business"
+      },
+      {
+        "op": "replace",
+        "old": "appears to have firmed somewhat.",
+        "new": "firmed."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "measured on a 12-month basis recently"
+      },
+      {
+        "op": "replace",
+        "old": "increased in recent quarters, moving",
+        "new": "been running"
+      },
+      {
+        "op": "replace",
+        "old": "objective; excluding",
+        "new": "objective. Excluding"
+      },
+      {
+        "op": "replace",
+        "old": "food prices, inflation was little changed and",
+        "new": "food, consumer prices declined in March and inflation"
+      },
+      {
+        "op": "replace",
+        "old": "expects",
+        "new": "views the slowing in growth during the first quarter as likely to be transitory and continues to expect"
+      },
+      {
+        "op": "replace",
+        "old": "raise",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "to",
+        "new": "at"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Neel Kashkari; and"
+      },
+      {
+        "op": "replace",
+        "old": "Powell; and Daniel K. Tarullo. Voting against the action was Neel Kashkari, who preferred at this meeting to maintain the existing target range for the federal funds rate.",
+        "new": "Powell."
+      },
+      {
+        "op": "replace",
+        "old": "March 15,",
+        "new": "May 3,"
+      }
+    ]
+  },
+  {
+    "from": "20170503",
+    "to": "20170614",
+    "similarity": 0.7278,
+    "n_change_blocks": 27,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "March",
+        "new": "May"
+      },
+      {
+        "op": "replace",
+        "old": "even as growth in",
+        "new": "and that"
+      },
+      {
+        "op": "replace",
+        "old": "slowed.",
+        "new": "has been rising moderately so far this year."
+      },
+      {
+        "op": "replace",
+        "old": "were",
+        "new": "have moderated but have been"
+      },
+      {
+        "op": "replace",
+        "old": "in recent months,",
+        "new": "since the beginning of the year,"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "has"
+      },
+      {
+        "op": "replace",
+        "old": "rose only modestly, but the fundamentals underpinning the continued growth of consumption remained solid. Business",
+        "new": "has picked up in recent months, and business"
+      },
+      {
+        "op": "replace",
+        "old": "firmed. Inflation measured on",
+        "new": "has continued to expand. On"
+      },
+      {
+        "op": "replace",
+        "old": "basis",
+        "new": "basis, inflation has declined"
+      },
+      {
+        "op": "replace",
+        "old": "has been",
+        "new": "and, like the measure excluding food and energy prices, is"
+      },
+      {
+        "op": "delete",
+        "old": "close to the Committee's 2 percent longer-run objective. Excluding energy and food, consumer prices declined in March and inflation continued to run",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "views the slowing in growth during the first quarter as likely to be transitory and",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "and"
+      },
+      {
+        "op": "replace",
+        "old": "further, and inflation will",
+        "new": "further. Inflation on a 12-month basis is expected to remain somewhat below 2 percent in the near term but to"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "the Committee's"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "objective"
+      },
+      {
+        "op": "replace",
+        "old": "balanced. The Committee continues to closely monitor inflation indicators and global economic and financial developments.",
+        "new": "balanced, but the Committee is monitoring inflation developments closely."
+      },
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "raise"
+      },
+      {
+        "op": "delete",
+        "old": "at 3/4",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to 1-1/4"
+      },
+      {
+        "op": "replace",
+        "old": "auction, and it anticipates doing so until",
+        "new": "auction. The Committee currently expects to begin implementing a balance sheet"
+      },
+      {
+        "op": "replace",
+        "old": "of the level of the federal funds rate",
+        "new": "program this year, provided that the economy evolves broadly as anticipated. This program, which would gradually reduce the Federal Reserve's securities holdings by decreasing reinvestment of principal payments from those securities,"
+      },
+      {
+        "op": "replace",
+        "old": "well under way. This policy, by keeping",
+        "new": "described in the accompanying addendum to"
+      },
+      {
+        "op": "replace",
+        "old": "holdings of longer-term securities at sizable levels, should help maintain accommodative financial conditions.",
+        "new": "Policy Normalization Principles and Plans."
+      },
+      {
+        "op": "delete",
+        "old": "Neel Kashkari;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against the action was Neel Kashkari, who preferred at this meeting to maintain the existing target range for the federal funds rate."
+      },
+      {
+        "op": "replace",
+        "old": "May 3,",
+        "new": "June 14,"
+      }
+    ]
+  },
+  {
+    "from": "20170614",
+    "to": "20170726",
+    "similarity": 0.9018,
+    "n_change_blocks": 18,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "May",
+        "new": "June"
+      },
+      {
+        "op": "delete",
+        "old": "moderated but have",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "has picked up in recent months,",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "has",
+        "new": "have"
+      },
+      {
+        "op": "replace",
+        "old": "inflation has declined recently and, like",
+        "new": "overall inflation and"
+      },
+      {
+        "op": "replace",
+        "old": "prices, is",
+        "new": "prices have declined and are"
+      },
+      {
+        "op": "delete",
+        "old": "somewhat",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "raise",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "to",
+        "new": "at"
+      },
+      {
+        "op": "replace",
+        "old": "The",
+        "new": "For the time being, the"
+      },
+      {
+        "op": "delete",
+        "old": "currently",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "a",
+        "new": "its"
+      },
+      {
+        "op": "replace",
+        "old": "this year,",
+        "new": "relatively soon,"
+      },
+      {
+        "op": "replace",
+        "old": "anticipated. This program, which would gradually reduce the Federal Reserve's securities holdings by decreasing reinvestment of principal payments from those securities,",
+        "new": "anticipated; this program"
+      },
+      {
+        "op": "replace",
+        "old": "accompanying addendum",
+        "new": "June 2017 Addendum"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Neel Kashkari;"
+      },
+      {
+        "op": "delete",
+        "old": "Voting against the action was Neel Kashkari, who preferred at this meeting to maintain the existing target range for the federal funds rate.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "June 14,",
+        "new": "July 26,"
+      }
+    ]
+  },
+  {
+    "from": "20170726",
+    "to": "20170920",
+    "similarity": 0.8232,
+    "n_change_blocks": 11,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "June",
+        "new": "July"
+      },
+      {
+        "op": "replace",
+        "old": "been solid, on average, since the beginning of the year,",
+        "new": "remained solid in recent months,"
+      },
+      {
+        "op": "replace",
+        "old": "declined.",
+        "new": "stayed low."
+      },
+      {
+        "op": "replace",
+        "old": "and",
+        "new": "has been expanding at a moderate rate, and growth in"
+      },
+      {
+        "op": "replace",
+        "old": "have continued to expand.",
+        "new": "has picked up in recent quarters."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "this year"
+      },
+      {
+        "op": "replace",
+        "old": "The",
+        "new": "Hurricanes Harvey, Irma, and Maria have devastated many communities, inflicting severe hardship. Storm-related disruptions and rebuilding will affect economic activity in the near term, but past experience suggests that the storms are unlikely to materially alter the course of the national economy over the medium term. Consequently, the"
+      },
+      {
+        "op": "replace",
+        "old": "Inflation",
+        "new": "Higher prices for gasoline and some other items in the aftermath of the hurricanes will likely boost inflation temporarily; apart from that effect, inflation"
+      },
+      {
+        "op": "replace",
+        "old": "For the time being, the Committee is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction. The Committee expects to begin implementing its",
+        "new": "In October, the Committee will initiate the"
+      },
+      {
+        "op": "delete",
+        "old": "relatively soon, provided that the economy evolves broadly as anticipated; this program is",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "July 26,",
+        "new": "September 20,"
+      }
+    ]
+  },
+  {
+    "from": "20170920",
+    "to": "20171101",
+    "similarity": 0.8488,
+    "n_change_blocks": 17,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "July",
+        "new": "September"
+      },
+      {
+        "op": "replace",
+        "old": "moderately so far this year. Job gains have remained",
+        "new": "at a"
+      },
+      {
+        "op": "replace",
+        "old": "in recent months, and",
+        "new": "rate despite hurricane-related disruptions. Although the hurricanes caused a drop in payroll employment in September,"
+      },
+      {
+        "op": "replace",
+        "old": "has stayed low.",
+        "new": "declined further."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Gasoline prices rose in the aftermath of the hurricanes, boosting overall inflation in September; however, inflation for items other than food and energy remained soft."
+      },
+      {
+        "op": "replace",
+        "old": "overall inflation and the measure excluding food and energy prices",
+        "new": "both inflation measures"
+      },
+      {
+        "op": "replace",
+        "old": "Hurricanes Harvey, Irma, and Maria have devastated many communities, inflicting severe hardship. Storm-related",
+        "new": "Hurricane-related"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "continue to"
+      },
+      {
+        "op": "replace",
+        "old": "activity",
+        "new": "activity, employment, and inflation"
+      },
+      {
+        "op": "replace",
+        "old": "Higher prices for gasoline and some other items in the aftermath of the hurricanes will likely boost inflation temporarily; apart from that effect, inflation",
+        "new": "Inflation"
+      },
+      {
+        "op": "replace",
+        "old": "In October, the Committee will initiate the",
+        "new": "The"
+      },
+      {
+        "op": "replace",
+        "old": "described in the June",
+        "new": "initiated in October"
+      },
+      {
+        "op": "replace",
+        "old": "Addendum to the Committee's Policy Normalization Principles and Plans.",
+        "new": "is proceeding."
+      },
+      {
+        "op": "delete",
+        "old": "Stanley Fischer;",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "and",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "Powell.",
+        "new": "Powell; and Randal K. Quarles."
+      },
+      {
+        "op": "replace",
+        "old": "September 20,",
+        "new": "November 1,"
+      }
+    ]
+  },
+  {
+    "from": "20171101",
+    "to": "20171213",
+    "similarity": 0.8424,
+    "n_change_blocks": 24,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "September",
+        "new": "November"
+      },
+      {
+        "op": "replace",
+        "old": "rate despite",
+        "new": "rate. Averaging through"
+      },
+      {
+        "op": "replace",
+        "old": "disruptions. Although the hurricanes caused a drop in payroll employment in September,",
+        "new": "fluctuations, job gains have been solid, and"
+      },
+      {
+        "op": "replace",
+        "old": "Gasoline prices rose in the aftermath of the hurricanes, boosting",
+        "new": "On a 12-month basis, both"
+      },
+      {
+        "op": "replace",
+        "old": "in September; however,",
+        "new": "and"
+      },
+      {
+        "op": "delete",
+        "old": "remained soft. On a 12-month basis, both inflation measures",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "will continue to affect",
+        "new": "have affected"
+      },
+      {
+        "op": "replace",
+        "old": "the near term,",
+        "new": "recent months"
+      },
+      {
+        "op": "replace",
+        "old": "past experience suggests that the storms are unlikely to",
+        "new": "have not"
+      },
+      {
+        "op": "replace",
+        "old": "alter the course of",
+        "new": "altered the outlook for"
+      },
+      {
+        "op": "replace",
+        "old": "economy over the medium term.",
+        "new": "economy."
+      },
+      {
+        "op": "replace",
+        "old": "pace,",
+        "new": "pace"
+      },
+      {
+        "op": "replace",
+        "old": "strengthen somewhat further.",
+        "new": "remain strong."
+      },
+      {
+        "op": "replace",
+        "old": "12-month",
+        "new": "12\u2011month"
+      },
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "raise"
+      },
+      {
+        "op": "delete",
+        "old": "at 1",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to 1\u20111/2"
+      },
+      {
+        "op": "replace",
+        "old": "some further strengthening in",
+        "new": "strong"
+      },
+      {
+        "op": "delete",
+        "old": "The balance sheet normalization program initiated in October 2017 is proceeding.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "were:",
+        "new": "were"
+      },
+      {
+        "op": "delete",
+        "old": "Charles L. Evans;",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Neel Kashkari;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against the action were Charles L. Evans and Neel Kashkari, who preferred at this meeting to maintain the existing target range for the federal funds rate."
+      },
+      {
+        "op": "replace",
+        "old": "November 1,",
+        "new": "December 13,"
+      }
+    ]
+  },
+  {
+    "from": "20171213",
+    "to": "20180131",
+    "similarity": 0.8201,
+    "n_change_blocks": 17,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "November",
+        "new": "December"
+      },
+      {
+        "op": "replace",
+        "old": "Averaging through hurricane-related fluctuations, job gains",
+        "new": "Gains in employment, household spending, and business fixed investment"
+      },
+      {
+        "op": "delete",
+        "old": "declined further. Household spending",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "been expanding at a moderate rate, and growth in business fixed investment has picked up in recent quarters.",
+        "new": "stayed low."
+      },
+      {
+        "op": "replace",
+        "old": "declined this year and are running",
+        "new": "continued to run"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "have increased in recent months but"
+      },
+      {
+        "op": "replace",
+        "old": "Hurricane-related disruptions and rebuilding have affected economic activity, employment, and inflation in recent months but have not materially altered the outlook for the national economy. Consequently, the Committee continues to expect",
+        "new": "The Committee expects"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "further"
+      },
+      {
+        "op": "replace",
+        "old": "remain somewhat below 2 percent in the near term but",
+        "new": "move up this year and"
+      },
+      {
+        "op": "replace",
+        "old": "raise",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "to",
+        "new": "at"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "further"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Thomas I. Barkin; Raphael W. Bostic;"
+      },
+      {
+        "op": "replace",
+        "old": "Patrick Harker; Robert S. Kaplan;",
+        "new": "Loretta J. Mester;"
+      },
+      {
+        "op": "delete",
+        "old": "and",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "Quarles. Voting against the action were Charles L. Evans and Neel Kashkari, who preferred at this meeting to maintain the existing target range for the federal funds rate.",
+        "new": "Quarles; and John C. Williams."
+      },
+      {
+        "op": "replace",
+        "old": "December 13, 2017",
+        "new": "January 31, 2018"
+      }
+    ]
+  },
+  {
+    "from": "20180131",
+    "to": "20180321",
+    "similarity": 0.9043,
+    "n_change_blocks": 14,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "December",
+        "new": "January"
+      },
+      {
+        "op": "replace",
+        "old": "solid",
+        "new": "moderate"
+      },
+      {
+        "op": "replace",
+        "old": "Gains in employment, household spending, and business fixed investment",
+        "new": "Job gains"
+      },
+      {
+        "op": "replace",
+        "old": "solid,",
+        "new": "strong in recent months,"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Recent data suggest that growth rates of household spending and business fixed investment have moderated from their strong fourth-quarter readings."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "economic outlook has strengthened in recent months. The"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "in the medium term"
+      },
+      {
+        "op": "replace",
+        "old": "12\u2011month",
+        "new": "12-month"
+      },
+      {
+        "op": "replace",
+        "old": "this year",
+        "new": "in coming months"
+      },
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "raise"
+      },
+      {
+        "op": "replace",
+        "old": "at 1-1/4 to 1\u20111/2",
+        "new": "to 1-1/2 to 1-3/4"
+      },
+      {
+        "op": "replace",
+        "old": "Janet L. Yellen, Chair;",
+        "new": "Jerome H. Powell, Chairman;"
+      },
+      {
+        "op": "delete",
+        "old": "Jerome H. Powell;",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "January 31,",
+        "new": "March 21,"
+      }
+    ]
+  },
+  {
+    "from": "20180321",
+    "to": "20180502",
+    "similarity": 0.9089,
+    "n_change_blocks": 15,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "January",
+        "new": "March"
+      },
+      {
+        "op": "replace",
+        "old": "strong",
+        "new": "strong, on average,"
+      },
+      {
+        "op": "delete",
+        "old": "rates",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "and",
+        "new": "moderated from its strong fourth-quarter pace, while"
+      },
+      {
+        "op": "replace",
+        "old": "have moderated from their strong fourth-quarter readings.",
+        "new": "continued to grow strongly."
+      },
+      {
+        "op": "replace",
+        "old": "continued to run below",
+        "new": "moved close to"
+      },
+      {
+        "op": "delete",
+        "old": "have increased in recent months but",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "economic outlook has strengthened in recent months. The",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "move up in coming months and to stabilize around",
+        "new": "run near"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "symmetric"
+      },
+      {
+        "op": "replace",
+        "old": "Near-term risks",
+        "new": "Risks"
+      },
+      {
+        "op": "replace",
+        "old": "balanced, but the Committee is monitoring inflation developments closely.",
+        "new": "balanced."
+      },
+      {
+        "op": "replace",
+        "old": "raise",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "to",
+        "new": "at"
+      },
+      {
+        "op": "replace",
+        "old": "March 21,",
+        "new": "May 2,"
+      }
+    ]
+  },
+  {
+    "from": "20180502",
+    "to": "20180613",
+    "similarity": 0.7553,
+    "n_change_blocks": 18,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "March",
+        "new": "May"
+      },
+      {
+        "op": "replace",
+        "old": "moderate",
+        "new": "solid"
+      },
+      {
+        "op": "replace",
+        "old": "stayed low.",
+        "new": "declined."
+      },
+      {
+        "op": "replace",
+        "old": "moderated from its strong fourth-quarter pace,",
+        "new": "has picked up,"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "has"
+      },
+      {
+        "op": "replace",
+        "old": "Market-based measures of inflation compensation remain low; survey-based measures",
+        "new": "Indicators"
+      },
+      {
+        "op": "replace",
+        "old": "that, with",
+        "new": "that"
+      },
+      {
+        "op": "replace",
+        "old": "adjustments",
+        "new": "increases"
+      },
+      {
+        "op": "replace",
+        "old": "stance of monetary policy,",
+        "new": "target range for the federal funds rate will be consistent with sustained expansion of"
+      },
+      {
+        "op": "replace",
+        "old": "activity will expand at a moderate pace in the medium term and labor market conditions will remain strong. Inflation on a 12-month basis is expected to run",
+        "new": "activity, strong labor market conditions, and inflation"
+      },
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "raise"
+      },
+      {
+        "op": "delete",
+        "old": "at 1-1/2",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to 2"
+      },
+      {
+        "op": "delete",
+        "old": "objectives of",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "and",
+        "new": "objective and its symmetric"
+      },
+      {
+        "op": "replace",
+        "old": "inflation.",
+        "new": "inflation objective."
+      },
+      {
+        "op": "delete",
+        "old": "The Committee will carefully monitor actual and expected inflation developments relative to its symmetric inflation goal. The Committee expects that economic conditions will evolve in a manner that will warrant further gradual increases in the federal funds rate; the federal funds rate is likely to remain, for some time, below levels that are expected to prevail in the longer run. However, the actual path of the federal funds rate will depend on the economic outlook as informed by incoming data.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "May 2,",
+        "new": "June 13,"
+      }
+    ]
+  },
+  {
+    "from": "20180613",
+    "to": "20180801",
+    "similarity": 0.9125,
+    "n_change_blocks": 15,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "May",
+        "new": "June"
+      },
+      {
+        "op": "replace",
+        "old": "solid",
+        "new": "strong"
+      },
+      {
+        "op": "replace",
+        "old": "declined. Recent data suggest that growth of household",
+        "new": "stayed low. Household"
+      },
+      {
+        "op": "replace",
+        "old": "has picked up, while",
+        "new": "and"
+      },
+      {
+        "op": "replace",
+        "old": "has continued to grow",
+        "new": "have grown"
+      },
+      {
+        "op": "replace",
+        "old": "have moved close to",
+        "new": "remain near"
+      },
+      {
+        "op": "replace",
+        "old": "raise",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "to",
+        "new": "at"
+      },
+      {
+        "op": "replace",
+        "old": "were",
+        "new": "were:"
+      },
+      {
+        "op": "replace",
+        "old": "William",
+        "new": "John"
+      },
+      {
+        "op": "replace",
+        "old": "Dudley,",
+        "new": "Williams,"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Esther L. George;"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "and"
+      },
+      {
+        "op": "replace",
+        "old": "Quarles; and John C. Williams.",
+        "new": "Quarles."
+      },
+      {
+        "op": "replace",
+        "old": "June 13,",
+        "new": "August 1,"
+      }
+    ]
+  },
+  {
+    "from": "20180801",
+    "to": "20180926",
+    "similarity": 0.9344,
+    "n_change_blocks": 6,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "June",
+        "new": "August"
+      },
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "raise"
+      },
+      {
+        "op": "replace",
+        "old": "at 1-3/4 to 2",
+        "new": "to 2 to 2-1/4"
+      },
+      {
+        "op": "delete",
+        "old": "The stance of monetary policy remains accommodative, thereby supporting strong labor market conditions and a sustained return to 2 percent inflation.",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Richard H. Clarida;"
+      },
+      {
+        "op": "replace",
+        "old": "August 1,",
+        "new": "September 26,"
+      }
+    ]
+  },
+  {
+    "from": "20180926",
+    "to": "20181108",
+    "similarity": 0.9322,
+    "n_change_blocks": 8,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "August",
+        "new": "September"
+      },
+      {
+        "op": "replace",
+        "old": "stayed low.",
+        "new": "declined."
+      },
+      {
+        "op": "replace",
+        "old": "and",
+        "new": "has continued to grow strongly, while growth of"
+      },
+      {
+        "op": "replace",
+        "old": "have grown strongly.",
+        "new": "has moderated from its rapid pace earlier in the year."
+      },
+      {
+        "op": "replace",
+        "old": "raise",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "to",
+        "new": "at"
+      },
+      {
+        "op": "replace",
+        "old": "Esther L. George;",
+        "new": "Mary C. Daly;"
+      },
+      {
+        "op": "replace",
+        "old": "September 26,",
+        "new": "November 8,"
+      }
+    ]
+  },
+  {
+    "from": "20181108",
+    "to": "20181219",
+    "similarity": 0.924,
+    "n_change_blocks": 12,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "September",
+        "new": "November"
+      },
+      {
+        "op": "replace",
+        "old": "declined.",
+        "new": "remained low."
+      },
+      {
+        "op": "replace",
+        "old": "expects",
+        "new": "judges"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "some"
+      },
+      {
+        "op": "replace",
+        "old": "Risks",
+        "new": "The Committee judges that risks"
+      },
+      {
+        "op": "replace",
+        "old": "appear",
+        "new": "are"
+      },
+      {
+        "op": "replace",
+        "old": "balanced.",
+        "new": "balanced, but will continue to monitor global economic and financial developments and assess their implications for the economic outlook."
+      },
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "raise"
+      },
+      {
+        "op": "delete",
+        "old": "at 2",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to 2\u20111/2"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Michelle W. Bowman;"
+      },
+      {
+        "op": "replace",
+        "old": "November 8,",
+        "new": "December 19,"
+      }
+    ]
+  },
+  {
+    "from": "20181219",
+    "to": "20190130",
+    "similarity": 0.7444,
+    "n_change_blocks": 15,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "November",
+        "new": "December"
+      },
+      {
+        "op": "replace",
+        "old": "strong",
+        "new": "solid"
+      },
+      {
+        "op": "replace",
+        "old": "in the",
+        "new": "last"
+      },
+      {
+        "op": "replace",
+        "old": "Indicators",
+        "new": "Although market-based measures of inflation compensation have moved lower in recent months, survey-based measures"
+      },
+      {
+        "op": "replace",
+        "old": "changed, on balance.",
+        "new": "changed."
+      },
+      {
+        "op": "replace",
+        "old": "The Committee judges that some further gradual increases in",
+        "new": "In support of these goals, the Committee decided to maintain"
+      },
+      {
+        "op": "replace",
+        "old": "will be consistent with",
+        "new": "at 2-1/4 to 2-1/2 percent. The Committee continues to view"
+      },
+      {
+        "op": "replace",
+        "old": "over the medium term. The Committee judges that risks to the economic outlook are roughly balanced, but will continue to monitor",
+        "new": "as the most likely outcomes. In light of"
+      },
+      {
+        "op": "replace",
+        "old": "assess their implications for the economic outlook. In view of realized and expected labor market conditions and inflation, the Committee decided to raise",
+        "new": "muted inflation pressures, the Committee will be patient as it determines what future adjustments to"
+      },
+      {
+        "op": "replace",
+        "old": "to 2-1/4 to 2\u20111/2 percent.",
+        "new": "may be appropriate to support these outcomes."
+      },
+      {
+        "op": "delete",
+        "old": "Thomas I. Barkin; Raphael W. Bostic;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "James Bullard;"
+      },
+      {
+        "op": "replace",
+        "old": "Mary C. Daly; Loretta J. Mester; and",
+        "new": "Charles L. Evans; Esther L. George;"
+      },
+      {
+        "op": "replace",
+        "old": "Quarles.",
+        "new": "Quarles; and Eric S. Rosengren."
+      },
+      {
+        "op": "replace",
+        "old": "December 19, 2018",
+        "new": "January 30, 2019"
+      }
+    ]
+  },
+  {
+    "from": "20190130",
+    "to": "20190320",
+    "similarity": 0.8622,
+    "n_change_blocks": 16,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "December",
+        "new": "January"
+      },
+      {
+        "op": "replace",
+        "old": "has continued to strengthen and",
+        "new": "remains strong but"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "growth of"
+      },
+      {
+        "op": "replace",
+        "old": "been rising at a",
+        "new": "slowed from its"
+      },
+      {
+        "op": "replace",
+        "old": "rate. Job",
+        "new": "rate in the fourth quarter. Payroll employment was little changed in February, but job"
+      },
+      {
+        "op": "replace",
+        "old": "strong,",
+        "new": "solid,"
+      },
+      {
+        "op": "replace",
+        "old": "Household",
+        "new": "Recent indicators point to slower growth of household"
+      },
+      {
+        "op": "replace",
+        "old": "has continued to grow strongly, while growth of",
+        "new": "and"
+      },
+      {
+        "op": "replace",
+        "old": "has moderated from its rapid pace earlier last year.",
+        "new": "in the first quarter."
+      },
+      {
+        "op": "delete",
+        "old": "both",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "and",
+        "new": "has declined, largely as a result of lower energy prices;"
+      },
+      {
+        "op": "replace",
+        "old": "remain",
+        "new": "remains"
+      },
+      {
+        "op": "replace",
+        "old": "Although",
+        "new": "On balance,"
+      },
+      {
+        "op": "replace",
+        "old": "moved lower",
+        "new": "remained low"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "and"
+      },
+      {
+        "op": "replace",
+        "old": "January 30,",
+        "new": "March 20,"
+      }
+    ]
+  },
+  {
+    "from": "20190320",
+    "to": "20190501",
+    "similarity": 0.905,
+    "n_change_blocks": 12,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "January",
+        "new": "March"
+      },
+      {
+        "op": "replace",
+        "old": "but",
+        "new": "and"
+      },
+      {
+        "op": "delete",
+        "old": "growth of",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "has slowed from its",
+        "new": "rose at a"
+      },
+      {
+        "op": "replace",
+        "old": "rate in the fourth quarter. Payroll employment was little changed in February, but job",
+        "new": "rate. Job"
+      },
+      {
+        "op": "replace",
+        "old": "Recent indicators point to slower growth",
+        "new": "Growth"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "slowed"
+      },
+      {
+        "op": "replace",
+        "old": "has declined, largely as a result of lower energy prices;",
+        "new": "and"
+      },
+      {
+        "op": "replace",
+        "old": "remains near",
+        "new": "have declined and are running below"
+      },
+      {
+        "op": "replace",
+        "old": "Chairman;",
+        "new": "Chair;"
+      },
+      {
+        "op": "replace",
+        "old": "Chairman;",
+        "new": "Chair;"
+      },
+      {
+        "op": "replace",
+        "old": "March 20,",
+        "new": "May 1,"
+      }
+    ]
+  },
+  {
+    "from": "20190501",
+    "to": "20190619",
+    "similarity": 0.7715,
+    "n_change_blocks": 20,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "March",
+        "new": "May"
+      },
+      {
+        "op": "replace",
+        "old": "rose",
+        "new": "is rising"
+      },
+      {
+        "op": "replace",
+        "old": "solid",
+        "new": "moderate"
+      },
+      {
+        "op": "replace",
+        "old": "Growth",
+        "new": "Although growth"
+      },
+      {
+        "op": "replace",
+        "old": "and",
+        "new": "appears to have picked up from earlier in the year, indicators of"
+      },
+      {
+        "op": "replace",
+        "old": "slowed in the first quarter.",
+        "new": "have been soft."
+      },
+      {
+        "op": "delete",
+        "old": "have declined and",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "On balance, market-based",
+        "new": "Market-based"
+      },
+      {
+        "op": "replace",
+        "old": "remained low in recent months, and",
+        "new": "declined;"
+      },
+      {
+        "op": "replace",
+        "old": "outcomes.",
+        "new": "outcomes, but uncertainties about this outlook have increased."
+      },
+      {
+        "op": "replace",
+        "old": "global",
+        "new": "these uncertainties and muted inflation pressures, the Committee will closely monitor the implications of incoming information for the"
+      },
+      {
+        "op": "replace",
+        "old": "and financial developments and muted inflation pressures, the Committee",
+        "new": "outlook and"
+      },
+      {
+        "op": "replace",
+        "old": "be patient",
+        "new": "act"
+      },
+      {
+        "op": "delete",
+        "old": "it determines what future adjustments to the target range for the federal funds rate may be",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "support these outcomes.",
+        "new": "sustain the expansion, with a strong labor market and inflation near its symmetric 2 percent objective."
+      },
+      {
+        "op": "delete",
+        "old": "FOMC",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "were:",
+        "new": "were"
+      },
+      {
+        "op": "delete",
+        "old": "James Bullard;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against the action was James Bullard, who preferred at this meeting to lower the target range for the federal funds rate by 25 basis points."
+      },
+      {
+        "op": "replace",
+        "old": "May 1,",
+        "new": "June 19,"
+      }
+    ]
+  },
+  {
+    "from": "20190619",
+    "to": "20190731",
+    "similarity": 0.7964,
+    "n_change_blocks": 23,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "May",
+        "new": "June"
+      },
+      {
+        "op": "replace",
+        "old": "is",
+        "new": "has been"
+      },
+      {
+        "op": "replace",
+        "old": "appears to have",
+        "new": "has"
+      },
+      {
+        "op": "replace",
+        "old": "indicators",
+        "new": "growth"
+      },
+      {
+        "op": "replace",
+        "old": "have",
+        "new": "has"
+      },
+      {
+        "op": "replace",
+        "old": "have declined;",
+        "new": "remain low;"
+      },
+      {
+        "op": "replace",
+        "old": "support of these goals,",
+        "new": "light of the implications of global developments for the economic outlook as well as muted inflation pressures,"
+      },
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "lower"
+      },
+      {
+        "op": "replace",
+        "old": "at",
+        "new": "to 2 to"
+      },
+      {
+        "op": "delete",
+        "old": "to 2-1/2",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "The Committee continues to",
+        "new": "This action supports the Committee's"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "that"
+      },
+      {
+        "op": "replace",
+        "old": "as",
+        "new": "are"
+      },
+      {
+        "op": "replace",
+        "old": "have increased. In light of these uncertainties and muted inflation pressures, the Committee",
+        "new": "remain. As the Committee contemplates the future path of the target range for the federal funds rate, it"
+      },
+      {
+        "op": "replace",
+        "old": "closely",
+        "new": "continue to"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "The Committee will conclude the reduction of its aggregate securities holdings in the System Open Market Account in August, two months earlier than previously indicated."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "James Bullard;"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "and Randal K. Quarles. Voting against the action were"
+      },
+      {
+        "op": "replace",
+        "old": "George; Randal K. Quarles;",
+        "new": "George"
+      },
+      {
+        "op": "replace",
+        "old": "Rosengren. Voting against the action was James Bullard,",
+        "new": "Rosengren,"
+      },
+      {
+        "op": "replace",
+        "old": "lower",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "by 25 basis points.",
+        "new": "at 2-1/4 to 2-1/2 percent."
+      },
+      {
+        "op": "replace",
+        "old": "June 19,",
+        "new": "July 31,"
+      }
+    ]
+  },
+  {
+    "from": "20190731",
+    "to": "20190918",
+    "similarity": 0.8618,
+    "n_change_blocks": 13,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "June",
+        "new": "July"
+      },
+      {
+        "op": "delete",
+        "old": "growth of",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "picked up from earlier in the year, growth of",
+        "new": "been rising at a strong pace,"
+      },
+      {
+        "op": "replace",
+        "old": "has been soft.",
+        "new": "and exports have weakened."
+      },
+      {
+        "op": "replace",
+        "old": "2 to 2-1/4",
+        "new": "1-3/4 to 2"
+      },
+      {
+        "op": "delete",
+        "old": "The Committee will conclude the reduction of its aggregate securities holdings in the System Open Market Account in August, two months earlier than previously indicated.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "Chair;",
+        "new": "Chair,"
+      },
+      {
+        "op": "delete",
+        "old": "James Bullard;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "James Bullard, who preferred at this meeting to lower the target range for the federal funds rate to 1-1/2 to 1-3/4 percent; and"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to maintain the target range"
+      },
+      {
+        "op": "replace",
+        "old": "this meeting to maintain the target range for the federal funds rate at",
+        "new": "2 percent to"
+      },
+      {
+        "op": "delete",
+        "old": "to 2-1/2",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "July 31,",
+        "new": "September 18,"
+      }
+    ]
+  },
+  {
+    "from": "20190918",
+    "to": "20191030",
+    "similarity": 0.8289,
+    "n_change_blocks": 15,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "July",
+        "new": "September"
+      },
+      {
+        "op": "replace",
+        "old": "have weakened.",
+        "new": "remain weak."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "1-1/2 to"
+      },
+      {
+        "op": "delete",
+        "old": "to 2",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "As the Committee contemplates the future",
+        "new": "The Committee will continue to monitor the implications of incoming information for the economic outlook as it assesses the appropriate"
+      },
+      {
+        "op": "replace",
+        "old": "rate, it will continue to monitor the implications of incoming information for the economic outlook and will act as appropriate to sustain the expansion, with a strong labor market and inflation near its symmetric 2 percent objective.",
+        "new": "rate."
+      },
+      {
+        "op": "replace",
+        "old": "Chair,",
+        "new": "Chair;"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "James Bullard;"
+      },
+      {
+        "op": "replace",
+        "old": "the",
+        "new": "this"
+      },
+      {
+        "op": "replace",
+        "old": "were James Bullard,",
+        "new": "were: Esther L. George and Eric S. Rosengren,"
+      },
+      {
+        "op": "replace",
+        "old": "lower",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "for the federal funds rate to 1-1/2 to",
+        "new": "at"
+      },
+      {
+        "op": "replace",
+        "old": "percent; and Esther L. George and Eric S. Rosengren, who preferred to maintain the target range at",
+        "new": "percent to"
+      },
+      {
+        "op": "delete",
+        "old": "percent to 2-1/4",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "September 18,",
+        "new": "October 30,"
+      }
+    ]
+  },
+  {
+    "from": "20191030",
+    "to": "20191211",
+    "similarity": 0.8405,
+    "n_change_blocks": 13,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "September",
+        "new": "October"
+      },
+      {
+        "op": "replace",
+        "old": "12-month",
+        "new": "12\u2011month"
+      },
+      {
+        "op": "replace",
+        "old": "In light of the implications of global developments for the economic outlook as well as muted inflation pressures, the",
+        "new": "The"
+      },
+      {
+        "op": "replace",
+        "old": "lower",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "to 1-1/2",
+        "new": "at 1\u20111/2"
+      },
+      {
+        "op": "replace",
+        "old": "This action supports the Committee's view",
+        "new": "The Committee judges"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "the current stance of monetary policy is appropriate to support"
+      },
+      {
+        "op": "replace",
+        "old": "objective are the most likely outcomes, but uncertainties about this outlook remain.",
+        "new": "objective."
+      },
+      {
+        "op": "replace",
+        "old": "outlook",
+        "new": "outlook, including global developments and muted inflation pressures,"
+      },
+      {
+        "op": "replace",
+        "old": "and",
+        "new": "Esther L. George;"
+      },
+      {
+        "op": "replace",
+        "old": "Quarles. Voting against this action were: Esther L. George",
+        "new": "Quarles;"
+      },
+      {
+        "op": "replace",
+        "old": "Rosengren, who preferred at this meeting to maintain the target range at 1-3/4 percent to 2 percent.",
+        "new": "Rosengren."
+      },
+      {
+        "op": "replace",
+        "old": "October 30,",
+        "new": "December 11,"
+      }
+    ]
+  },
+  {
+    "from": "20191211",
+    "to": "20200129",
+    "similarity": 0.9401,
+    "n_change_blocks": 7,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "October",
+        "new": "December"
+      },
+      {
+        "op": "replace",
+        "old": "strong",
+        "new": "moderate"
+      },
+      {
+        "op": "replace",
+        "old": "near",
+        "new": "returning to"
+      },
+      {
+        "op": "delete",
+        "old": "James Bullard;",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "Charles L. Evans; Esther L. George;",
+        "new": "Patrick Harker; Robert S. Kaplan; Neel Kashkari; Loretta J. Mester; and"
+      },
+      {
+        "op": "replace",
+        "old": "Quarles; and Eric S. Rosengren.",
+        "new": "Quarles."
+      },
+      {
+        "op": "replace",
+        "old": "December 11, 2019",
+        "new": "January 29, 2020"
+      }
+    ]
+  },
+  {
+    "from": "20200129",
+    "to": "20200429",
+    "similarity": 0.4188,
+    "n_change_blocks": 15,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Information received since the",
+        "new": "The"
+      },
+      {
+        "op": "replace",
+        "old": "Open Market Committee met",
+        "new": "Reserve is committed to using its full range of tools to support the U.S. economy"
+      },
+      {
+        "op": "replace",
+        "old": "December indicates that the labor market remains strong and that economic activity has been rising at a moderate rate. Job gains have been solid, on average, in recent months, and the unemployment rate has remained low. Although household spending has been rising at a moderate pace, business fixed investment and exports remain weak. On a 12\u2011month basis, overall inflation and inflation for items other than food and energy are running below 2 percent. Market-based measures of inflation compensation remain low; survey-based measures of longer-term inflation expectations are little changed. Consistent with its statutory mandate, the Committee seeks to foster",
+        "new": "this challenging time, thereby promoting its"
+      },
+      {
+        "op": "replace",
+        "old": "stability. The",
+        "new": "stability goals. The coronavirus outbreak is causing tremendous human and economic hardship across the United States and around the world. The virus and the measures taken to protect public health are inducing sharp declines in economic activity and a surge in job losses. Weaker demand and significantly lower oil prices are holding down consumer price inflation. The disruptions to economic activity here and abroad have significantly affected financial conditions and have impaired the flow of credit to U.S. households and businesses. The ongoing public health crisis will weigh heavily on economic activity, employment, and inflation in the near term, and poses considerable risks to the economic outlook over the medium term. In light of these developments, the"
+      },
+      {
+        "op": "replace",
+        "old": "1\u20111/2 to 1-3/4",
+        "new": "0 to 1/4"
+      },
+      {
+        "op": "replace",
+        "old": "judges",
+        "new": "expects to maintain this target range until it is confident"
+      },
+      {
+        "op": "replace",
+        "old": "current stance of monetary policy",
+        "new": "economy has weathered recent events and"
+      },
+      {
+        "op": "replace",
+        "old": "appropriate to support sustained expansion of economic activity, strong labor market conditions, and inflation returning to the Committee's symmetric 2 percent objective.",
+        "new": "on track to achieve its maximum employment and price stability goals."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "information related to public health, as well as"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "and will use its tools and act"
+      },
+      {
+        "op": "delete",
+        "old": "it assesses the",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "path of the target range for the federal funds rate.",
+        "new": "to support the economy."
+      },
+      {
+        "op": "replace",
+        "old": "target range for the federal funds rate,",
+        "new": "stance of monetary policy,"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "To support the flow of credit to households and businesses, the Federal Reserve will continue to purchase Treasury securities and agency residential and commercial mortgage-backed securities in the amounts needed to support smooth market functioning, thereby fostering effective transmission of monetary policy to broader financial conditions. In addition, the Open Market Desk will continue to offer large-scale overnight and term repurchase agreement operations. The Committee will closely monitor market conditions and is prepared to adjust its plans as appropriate."
+      },
+      {
+        "op": "replace",
+        "old": "January",
+        "new": "April"
+      }
+    ]
+  },
+  {
+    "from": "20200429",
+    "to": "20200610",
+    "similarity": 0.9267,
+    "n_change_blocks": 8,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "are inducing",
+        "new": "have induced"
+      },
+      {
+        "op": "replace",
+        "old": "The disruptions to economic activity here and abroad",
+        "new": "Financial conditions"
+      },
+      {
+        "op": "replace",
+        "old": "significantly affected financial conditions and have impaired",
+        "new": "improved, in part reflecting policy measures to support the economy and"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "over coming months"
+      },
+      {
+        "op": "replace",
+        "old": "continue to purchase",
+        "new": "increase its holdings of"
+      },
+      {
+        "op": "replace",
+        "old": "in the amounts needed to support",
+        "new": "at least at the current pace to sustain"
+      },
+      {
+        "op": "replace",
+        "old": "market conditions",
+        "new": "developments"
+      },
+      {
+        "op": "replace",
+        "old": "April 29,",
+        "new": "June 10,"
+      }
+    ]
+  },
+  {
+    "from": "20200610",
+    "to": "20200729",
+    "similarity": 0.9196,
+    "n_change_blocks": 7,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "The virus and the measures taken to protect public health",
+        "new": "Following sharp declines, economic activity and employment"
+      },
+      {
+        "op": "replace",
+        "old": "induced sharp declines",
+        "new": "picked up somewhat"
+      },
+      {
+        "op": "replace",
+        "old": "economic activity and a surge in job losses.",
+        "new": "recent months but remain well below their levels at the beginning of the year."
+      },
+      {
+        "op": "replace",
+        "old": "Financial",
+        "new": "Overall financial"
+      },
+      {
+        "op": "replace",
+        "old": "improved,",
+        "new": "improved in recent months,"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "The path of the economy will depend significantly on the course of the virus."
+      },
+      {
+        "op": "replace",
+        "old": "June 10,",
+        "new": "July 29,"
+      }
+    ]
+  },
+  {
+    "from": "20200729",
+    "to": "20200916",
+    "similarity": 0.5075,
+    "n_change_blocks": 23,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "coronavirus outbreak",
+        "new": "COVID-19 pandemic"
+      },
+      {
+        "op": "replace",
+        "old": "Following sharp declines, economic",
+        "new": "Economic"
+      },
+      {
+        "op": "delete",
+        "old": "somewhat",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "continue to"
+      },
+      {
+        "op": "delete",
+        "old": "heavily",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "In light of",
+        "new": "The Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. With inflation running persistently below this longer-run goal, the Committee will aim to achieve inflation moderately above 2 percent for some time so that inflation averages 2 percent over time and longer-term inflation expectations remain well anchored at 2 percent. The Committee expects to maintain an accommodative stance of monetary policy until"
+      },
+      {
+        "op": "replace",
+        "old": "developments, the",
+        "new": "outcomes are achieved. The"
+      },
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "keep"
+      },
+      {
+        "op": "replace",
+        "old": "percent. The Committee",
+        "new": "percent and"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "it will be appropriate"
+      },
+      {
+        "op": "replace",
+        "old": "it is confident that the economy",
+        "new": "labor market conditions have reached levels consistent with the Committee's assessments of maximum employment and inflation"
+      },
+      {
+        "op": "replace",
+        "old": "weathered recent events",
+        "new": "risen to 2 percent"
+      },
+      {
+        "op": "replace",
+        "old": "achieve",
+        "new": "moderately exceed 2 percent for some time. In addition, over coming months the Federal Reserve will increase"
+      },
+      {
+        "op": "replace",
+        "old": "maximum employment and price stability goals. The",
+        "new": "holdings of Treasury securities and agency mortgage-backed securities at least at the current pace to sustain smooth market functioning and help foster accommodative financial conditions, thereby supporting the flow of credit to households and businesses. In assessing the appropriate stance of monetary policy, the"
+      },
+      {
+        "op": "replace",
+        "old": "outlook, including information related to public health, as well as global developments and muted inflation pressures, and will use its tools and act",
+        "new": "outlook. The Committee would be prepared to adjust the stance of monetary policy"
+      },
+      {
+        "op": "replace",
+        "old": "to support the economy. In determining the timing and size of future adjustments to the stance of monetary policy, the Committee will assess realized and expected economic conditions relative to its maximum employment objective and its symmetric 2 percent inflation objective. This assessment",
+        "new": "if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments"
+      },
+      {
+        "op": "replace",
+        "old": "measures of",
+        "new": "readings on public health,"
+      },
+      {
+        "op": "delete",
+        "old": "indicators of",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "readings on",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "To support the flow of credit to households and businesses, over coming months the Federal Reserve will increase its holdings of Treasury securities and agency residential and commercial mortgage-backed securities at least at the current pace to sustain smooth market functioning, thereby fostering effective transmission of monetary policy to broader financial conditions. In addition, the Open Market Desk will continue to offer large-scale overnight and term repurchase agreement operations. The Committee will closely monitor developments and is prepared to adjust its plans as appropriate.",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Robert S. Kaplan; Neel Kashkari;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against the action were Robert S. Kaplan, who expects that it will be appropriate to maintain the current target range until the Committee is confident that the economy has weathered recent events and is on track to achieve its maximum employment and price stability goals as articulated in its new policy strategy statement, but prefers that the Committee retain greater policy rate flexibility beyond that point; and Neel Kashkari, who prefers that the Committee indicate that it expects to maintain the current target range until core inflation has reached 2 percent on a sustained basis."
+      },
+      {
+        "op": "replace",
+        "old": "July 29,",
+        "new": "September 16,"
+      }
+    ]
+  },
+  {
+    "from": "20200916",
+    "to": "20201105",
+    "similarity": 0.8661,
+    "n_change_blocks": 9,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "picked up in recent months",
+        "new": "continued to recover"
+      },
+      {
+        "op": "replace",
+        "old": "significantly lower",
+        "new": "earlier declines in"
+      },
+      {
+        "op": "replace",
+        "old": "are",
+        "new": "have been"
+      },
+      {
+        "op": "replace",
+        "old": "have improved in recent months,",
+        "new": "remain accommodative,"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Mary C. Daly;"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Robert S. Kaplan;"
+      },
+      {
+        "op": "replace",
+        "old": "Voting against the action were Robert S. Kaplan, who expects that it will be appropriate to maintain the current target range until the Committee is confident that the economy has weathered recent events and is on track to achieve its maximum employment and price stability goals",
+        "new": "Ms. Daly voted"
+      },
+      {
+        "op": "replace",
+        "old": "articulated in its new policy strategy statement, but prefers that the Committee retain greater policy rate flexibility beyond that point; and Neel Kashkari, who prefers that the Committee indicate that it expects to maintain the current target range until core inflation has reached 2 percent on a sustained basis.",
+        "new": "an alternate member at this meeting."
+      },
+      {
+        "op": "replace",
+        "old": "September 16,",
+        "new": "November 5,"
+      }
+    ]
+  },
+  {
+    "from": "20201105",
+    "to": "20201216",
+    "similarity": 0.9287,
+    "n_change_blocks": 10,
+    "changes": [
+      {
+        "op": "delete",
+        "old": "over coming months",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "continue to"
+      },
+      {
+        "op": "replace",
+        "old": "and",
+        "new": "by at least $80 billion per month and of"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "by"
+      },
+      {
+        "op": "replace",
+        "old": "at the current pace to sustain",
+        "new": "$40 billion per month until substantial further progress has been made toward the Committee's maximum employment and price stability goals. These asset purchases help foster"
+      },
+      {
+        "op": "delete",
+        "old": "help foster",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Mary C. Daly;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Neel Kashkari;"
+      },
+      {
+        "op": "delete",
+        "old": "Ms. Daly voted as an alternate member at this meeting.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "November 5,",
+        "new": "December 16,"
+      }
+    ]
+  },
+  {
+    "from": "20201216",
+    "to": "20210127",
+    "similarity": 0.8964,
+    "n_change_blocks": 12,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Economic",
+        "new": "The pace of the recovery in economic"
+      },
+      {
+        "op": "replace",
+        "old": "have continued to recover but remain well below their levels at the beginning of the year.",
+        "new": "has moderated in recent months, with weakness concentrated in the sectors most adversely affected by the pandemic."
+      },
+      {
+        "op": "replace",
+        "old": "virus.",
+        "new": "virus, including progress on vaccinations."
+      },
+      {
+        "op": "replace",
+        "old": "will continue",
+        "new": "continues"
+      },
+      {
+        "op": "replace",
+        "old": "inflation in the near term,",
+        "new": "inflation,"
+      },
+      {
+        "op": "replace",
+        "old": "outlook over the medium term.",
+        "new": "outlook."
+      },
+      {
+        "op": "replace",
+        "old": "longer-term",
+        "new": "longer\u2011term"
+      },
+      {
+        "op": "replace",
+        "old": "mortgage-backed",
+        "new": "mortgage\u2011backed"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Thomas I. Barkin; Raphael W. Bostic;"
+      },
+      {
+        "op": "replace",
+        "old": "Patrick Harker; Robert S. Kaplan; Neel Kashkari; Loretta J. Mester; and",
+        "new": "Mary C. Daly; Charles L. Evans;"
+      },
+      {
+        "op": "replace",
+        "old": "Quarles.",
+        "new": "Quarles; and Christopher J. Waller."
+      },
+      {
+        "op": "replace",
+        "old": "December 16, 2020",
+        "new": "January 27, 2021"
+      }
+    ]
+  },
+  {
+    "from": "20210127",
+    "to": "20210317",
+    "similarity": 0.9437,
+    "n_change_blocks": 5,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "The",
+        "new": "Following a moderation in the"
+      },
+      {
+        "op": "replace",
+        "old": "recovery in",
+        "new": "recovery, indicators of"
+      },
+      {
+        "op": "replace",
+        "old": "has moderated in recent months, with weakness concentrated in",
+        "new": "have turned up recently, although"
+      },
+      {
+        "op": "replace",
+        "old": "pandemic. Weaker demand and earlier declines in oil prices have been holding down consumer price inflation.",
+        "new": "pandemic remain weak. Inflation continues to run below 2 percent."
+      },
+      {
+        "op": "replace",
+        "old": "January 27,",
+        "new": "March 17,"
+      }
+    ]
+  },
+  {
+    "from": "20210317",
+    "to": "20210428",
+    "similarity": 0.9318,
+    "n_change_blocks": 7,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Following a moderation in the pace of the recovery,",
+        "new": "Amid progress on vaccinations and strong policy support,"
+      },
+      {
+        "op": "replace",
+        "old": "turned up recently, although the",
+        "new": "strengthened. The"
+      },
+      {
+        "op": "replace",
+        "old": "weak.",
+        "new": "weak but have shown improvement."
+      },
+      {
+        "op": "replace",
+        "old": "continues to run below 2 percent.",
+        "new": "has risen, largely reflecting transitory factors."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "the economy, and risks to the"
+      },
+      {
+        "op": "replace",
+        "old": "activity, employment, and inflation, and poses considerable risks to the economic outlook.",
+        "new": "outlook remain."
+      },
+      {
+        "op": "replace",
+        "old": "March 17,",
+        "new": "April 28,"
+      }
+    ]
+  },
+  {
+    "from": "20210428",
+    "to": "20210616",
+    "similarity": 0.9376,
+    "n_change_blocks": 10,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "The",
+        "new": "Progress on vaccinations has reduced the spread of"
+      },
+      {
+        "op": "replace",
+        "old": "pandemic is causing tremendous human and economic hardship across",
+        "new": "in"
+      },
+      {
+        "op": "replace",
+        "old": "States and around the world.",
+        "new": "States."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "this"
+      },
+      {
+        "op": "delete",
+        "old": "on vaccinations",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "virus, including progress on vaccinations. The ongoing",
+        "new": "virus. Progress on vaccinations will likely continue to reduce the effects of the"
+      },
+      {
+        "op": "delete",
+        "old": "continues to weigh",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "and",
+        "new": "but"
+      },
+      {
+        "op": "replace",
+        "old": "running",
+        "new": "having run"
+      },
+      {
+        "op": "replace",
+        "old": "April 28,",
+        "new": "June 16,"
+      }
+    ]
+  },
+  {
+    "from": "20210616",
+    "to": "20210728",
+    "similarity": 0.922,
+    "n_change_blocks": 11,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Progress",
+        "new": "With progress"
+      },
+      {
+        "op": "delete",
+        "old": "has reduced the spread of COVID-19 in the United States. Amid this progress",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "strengthened.",
+        "new": "continued to strengthen."
+      },
+      {
+        "op": "replace",
+        "old": "remain weak",
+        "new": "have shown improvement"
+      },
+      {
+        "op": "replace",
+        "old": "shown improvement.",
+        "new": "not fully recovered."
+      },
+      {
+        "op": "replace",
+        "old": "will",
+        "new": "continues to"
+      },
+      {
+        "op": "delete",
+        "old": "significantly",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "In addition, the Federal Reserve will",
+        "new": "Last December, the Committee indicated that it would"
+      },
+      {
+        "op": "replace",
+        "old": "the Committee's",
+        "new": "its"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Since then, the economy has made progress toward these goals, and the Committee will continue to assess progress in coming meetings."
+      },
+      {
+        "op": "replace",
+        "old": "June 16,",
+        "new": "July 28,"
+      }
+    ]
+  },
+  {
+    "from": "20210728",
+    "to": "20210922",
+    "similarity": 0.9423,
+    "n_change_blocks": 7,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "shown improvement",
+        "new": "improved in recent months,"
+      },
+      {
+        "op": "replace",
+        "old": "have not fully recovered.",
+        "new": "the rise in COVID-19 cases has slowed their recovery."
+      },
+      {
+        "op": "replace",
+        "old": "has risen,",
+        "new": "is elevated,"
+      },
+      {
+        "op": "replace",
+        "old": "goals, and the Committee will continue to assess",
+        "new": "goals. If"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "continues broadly as expected, the Committee judges that a moderation"
+      },
+      {
+        "op": "replace",
+        "old": "coming meetings.",
+        "new": "the pace of asset purchases may soon be warranted."
+      },
+      {
+        "op": "replace",
+        "old": "July 28,",
+        "new": "September 22,"
+      }
+    ]
+  },
+  {
+    "from": "20210922",
+    "to": "20211103",
+    "similarity": 0.7809,
+    "n_change_blocks": 14,
+    "changes": [
+      {
+        "op": "insert",
+        "old": "",
+        "new": "summer's"
+      },
+      {
+        "op": "replace",
+        "old": "transitory factors.",
+        "new": "factors that are expected to be transitory. Supply and demand imbalances related to the pandemic and the reopening of the economy have contributed to sizable price increases in some sectors."
+      },
+      {
+        "op": "replace",
+        "old": "will likely continue to reduce the effects of the public health crisis on the economy, but risks",
+        "new": "and an easing of supply constraints are expected to support continued gains in economic activity and employment as well as a reduction in inflation. Risks"
+      },
+      {
+        "op": "replace",
+        "old": "Last",
+        "new": "In light of the substantial further progress the economy has made toward the Committee's goals since last"
+      },
+      {
+        "op": "replace",
+        "old": "indicated that it would continue to",
+        "new": "decided to begin reducing the monthly pace of its net asset purchases by $10 billion for Treasury securities and $5 billion for agency mortgage-backed securities. Beginning later this month, the Committee will"
+      },
+      {
+        "op": "replace",
+        "old": "$80",
+        "new": "$70"
+      },
+      {
+        "op": "replace",
+        "old": "$40",
+        "new": "$35 billion per month. Beginning in December, the Committee will increase its holdings of Treasury securities by at least $60"
+      },
+      {
+        "op": "replace",
+        "old": "until substantial further progress has been made toward its maximum employment and price stability goals. Since then, the economy has made progress toward these goals. If progress continues broadly as expected, the",
+        "new": "and of agency mortgage-backed securities by at least $30 billion per month. The"
+      },
+      {
+        "op": "replace",
+        "old": "a moderation",
+        "new": "similar reductions"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "net"
+      },
+      {
+        "op": "replace",
+        "old": "may soon",
+        "new": "will likely"
+      },
+      {
+        "op": "replace",
+        "old": "warranted. These asset",
+        "new": "appropriate each month, but it is prepared to adjust the pace of"
+      },
+      {
+        "op": "replace",
+        "old": "help",
+        "new": "if warranted by changes in the economic outlook. The Federal Reserve's ongoing purchases and holdings of securities will continue to"
+      },
+      {
+        "op": "replace",
+        "old": "September 22,",
+        "new": "November 3,"
+      }
+    ]
+  },
+  {
+    "from": "20211103",
+    "to": "20211215",
+    "similarity": 0.7934,
+    "n_change_blocks": 19,
+    "changes": [
+      {
+        "op": "insert",
+        "old": "",
+        "new": "months but continue to be affected by COVID-19. Job gains have been solid in recent"
+      },
+      {
+        "op": "replace",
+        "old": "but the summer's rise in COVID-19 cases",
+        "new": "and the unemployment rate"
+      },
+      {
+        "op": "replace",
+        "old": "slowed their recovery. Inflation is elevated, largely reflecting factors that are expected to be transitory.",
+        "new": "declined substantially."
+      },
+      {
+        "op": "replace",
+        "old": "contributed to sizable price increases in some sectors.",
+        "new": "continued to contribute to elevated levels of inflation."
+      },
+      {
+        "op": "replace",
+        "old": "remain.",
+        "new": "remain, including from new variants of the virus."
+      },
+      {
+        "op": "replace",
+        "old": "With inflation having run persistently below this longer-run goal, the Committee will aim to achieve inflation moderately above 2 percent for some time so that inflation averages 2 percent over time and longer\u2011term inflation expectations remain well anchored at 2 percent. The Committee expects to maintain an accommodative stance of monetary policy until",
+        "new": "In support of"
+      },
+      {
+        "op": "replace",
+        "old": "outcomes are achieved. The",
+        "new": "goals, the"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "percent. With inflation having exceeded 2"
+      },
+      {
+        "op": "replace",
+        "old": "and",
+        "new": "for some time, the Committee"
+      },
+      {
+        "op": "replace",
+        "old": "employment and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time.",
+        "new": "employment."
+      },
+      {
+        "op": "replace",
+        "old": "the substantial",
+        "new": "inflation developments and the"
+      },
+      {
+        "op": "replace",
+        "old": "progress the economy has made toward the Committee's goals since last December,",
+        "new": "improvement in the labor market,"
+      },
+      {
+        "op": "replace",
+        "old": "begin reducing",
+        "new": "reduce"
+      },
+      {
+        "op": "replace",
+        "old": "$10",
+        "new": "$20"
+      },
+      {
+        "op": "replace",
+        "old": "$5",
+        "new": "$10"
+      },
+      {
+        "op": "replace",
+        "old": "later this month,",
+        "new": "in January,"
+      },
+      {
+        "op": "replace",
+        "old": "$70",
+        "new": "$40"
+      },
+      {
+        "op": "replace",
+        "old": "$35 billion per month. Beginning in December, the Committee will increase its holdings of Treasury securities by at least $60 billion per month and of agency mortgage-backed securities by at least $30",
+        "new": "$20"
+      },
+      {
+        "op": "replace",
+        "old": "November 3,",
+        "new": "December 15,"
+      }
+    ]
+  },
+  {
+    "from": "20211215",
+    "to": "20220126",
+    "similarity": 0.756,
+    "n_change_blocks": 19,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "The Federal Reserve is committed to using its full range of tools to support the U.S. economy in this challenging time, thereby promoting its maximum employment and price stability goals. With progress on vaccinations and strong policy support, indicators",
+        "new": "Indicators"
+      },
+      {
+        "op": "replace",
+        "old": "continue to be",
+        "new": "are being"
+      },
+      {
+        "op": "replace",
+        "old": "COVID-19.",
+        "new": "the recent sharp rise in COVID-19 cases."
+      },
+      {
+        "op": "replace",
+        "old": "having exceeded",
+        "new": "well above"
+      },
+      {
+        "op": "replace",
+        "old": "for some time,",
+        "new": "and a strong labor market,"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "soon"
+      },
+      {
+        "op": "replace",
+        "old": "maintain this",
+        "new": "raise the"
+      },
+      {
+        "op": "replace",
+        "old": "until labor market conditions have reached levels consistent with the Committee's assessments of maximum employment. In light of inflation developments and the further improvement in the labor market, the",
+        "new": "for the federal funds rate. The"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to continue"
+      },
+      {
+        "op": "replace",
+        "old": "purchases by $20 billion for Treasury securities and $10 billion for agency mortgage-backed securities.",
+        "new": "purchases, bringing them to an end in early March."
+      },
+      {
+        "op": "replace",
+        "old": "January,",
+        "new": "February,"
+      },
+      {
+        "op": "delete",
+        "old": "securities by at least $40 billion per month and of agency mortgage\u2011backed",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "month and of agency mortgage\u2011backed securities by at least $10 billion per"
+      },
+      {
+        "op": "delete",
+        "old": "The Committee judges that similar reductions in the pace of net asset purchases will likely be appropriate each month, but it is prepared to adjust the pace of purchases if warranted by changes in the economic outlook.",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Thomas I. Barkin; Raphael W. Bostic;",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "Richard H. Clarida; Mary C. Daly; Charles",
+        "new": "James Bullard; Esther"
+      },
+      {
+        "op": "replace",
+        "old": "Evans; Randal K. Quarles;",
+        "new": "George; Patrick Harker; Loretta J. Mester;"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Patrick Harker voted as an alternate member at this meeting."
+      },
+      {
+        "op": "replace",
+        "old": "December 15, 2021",
+        "new": "January 26, 2022"
+      }
+    ]
+  },
+  {
+    "from": "20220126",
+    "to": "20220316",
+    "similarity": 0.5342,
+    "n_change_blocks": 21,
+    "changes": [
+      {
+        "op": "delete",
+        "old": "The sectors most adversely affected by the pandemic have improved in recent months but are being affected by the recent sharp rise in COVID-19 cases.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "solid",
+        "new": "strong"
+      },
+      {
+        "op": "replace",
+        "old": "Supply",
+        "new": "Inflation remains elevated, reflecting supply"
+      },
+      {
+        "op": "replace",
+        "old": "pandemic and the reopening of the",
+        "new": "pandemic, higher energy prices, and broader price pressures. The invasion of Ukraine by Russia is causing tremendous human and economic hardship. The implications for the U.S."
+      },
+      {
+        "op": "replace",
+        "old": "have continued to contribute to elevated levels of inflation. Overall financial conditions remain accommodative,",
+        "new": "are highly uncertain, but"
+      },
+      {
+        "op": "replace",
+        "old": "part reflecting policy measures to support the economy and the flow of credit to U.S. households and businesses. The path of the economy continues to depend",
+        "new": "the near term the invasion and related events are likely to create additional upward pressure"
+      },
+      {
+        "op": "replace",
+        "old": "the course of the virus. Progress",
+        "new": "inflation and weigh"
+      },
+      {
+        "op": "delete",
+        "old": "vaccinations and an easing of supply constraints are expected to support continued gains in",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "activity and employment as well as a reduction in inflation. Risks to the economic outlook remain, including from new variants of the virus.",
+        "new": "activity."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "With appropriate firming in the stance of monetary policy, the Committee expects inflation to return to its 2 percent objective and the labor market to remain strong."
+      },
+      {
+        "op": "replace",
+        "old": "keep",
+        "new": "raise"
+      },
+      {
+        "op": "delete",
+        "old": "at 0",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "percent. With inflation well above 2",
+        "new": "to 1/2"
+      },
+      {
+        "op": "replace",
+        "old": "a strong labor market, the Committee expects it will soon be appropriate to raise",
+        "new": "anticipates that ongoing increases in"
+      },
+      {
+        "op": "delete",
+        "old": "for the federal funds rate. The Committee decided to continue to reduce the monthly pace of its net asset purchases, bringing them to an end in early March. Beginning in February, the Committee",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "increase",
+        "new": "be appropriate. In addition, the Committee expects to begin reducing"
+      },
+      {
+        "op": "replace",
+        "old": "by",
+        "new": "and agency debt and agency mortgage-backed securities"
+      },
+      {
+        "op": "replace",
+        "old": "least $20 billion per month and of agency mortgage\u2011backed securities by at least $10 billion per month. The Federal Reserve's ongoing purchases and holdings of securities will continue to foster smooth market functioning and accommodative financial conditions, thereby supporting the flow of credit to households and businesses.",
+        "new": "a coming meeting."
+      },
+      {
+        "op": "delete",
+        "old": "James Bullard;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against this action was James Bullard, who preferred at this meeting to raise the target range for the federal funds rate by 0.5 percentage point to 1/2 to 3/4 percent."
+      },
+      {
+        "op": "replace",
+        "old": "January 26,",
+        "new": "March 16,"
+      }
+    ]
+  },
+  {
+    "from": "20220316",
+    "to": "20220504",
+    "similarity": 0.793,
+    "n_change_blocks": 15,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Indicators of",
+        "new": "Although overall"
+      },
+      {
+        "op": "replace",
+        "old": "and employment have continued to strengthen.",
+        "new": "edged down in the first quarter, household spending and business fixed investment remained strong."
+      },
+      {
+        "op": "replace",
+        "old": "strong",
+        "new": "robust"
+      },
+      {
+        "op": "replace",
+        "old": "uncertain, but in the near term the",
+        "new": "uncertain. The"
+      },
+      {
+        "op": "replace",
+        "old": "likely to create",
+        "new": "creating"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "are likely to"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "In addition, COVID-related lockdowns in China are likely to exacerbate supply chain disruptions. The Committee is highly attentive to inflation risks."
+      },
+      {
+        "op": "replace",
+        "old": "1/4 to 1/2",
+        "new": "3/4 to 1"
+      },
+      {
+        "op": "replace",
+        "old": "expects",
+        "new": "decided"
+      },
+      {
+        "op": "replace",
+        "old": "at a coming meeting.",
+        "new": "on June 1, as described in the Plans for Reducing the Size of the Federal Reserve's Balance Sheet that were issued in conjunction with this statement."
+      },
+      {
+        "op": "replace",
+        "old": "Committee's",
+        "new": "Committee\u2019s"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "James Bullard;"
+      },
+      {
+        "op": "delete",
+        "old": "Voting against this action was James Bullard, who preferred at this meeting to raise the target range for the federal funds rate by 0.5 percentage point to 1/2 to 3/4 percent.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "March 16,",
+        "new": "May 4,"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Related Information Plans for Reducing the Size of the Federal Reserve's Balance Sheet"
+      }
+    ]
+  },
+  {
+    "from": "20220504",
+    "to": "20220615",
+    "similarity": 0.7879,
+    "n_change_blocks": 18,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Although overall",
+        "new": "Overall"
+      },
+      {
+        "op": "replace",
+        "old": "edged",
+        "new": "appears to have picked up after edging"
+      },
+      {
+        "op": "replace",
+        "old": "quarter, household spending and business fixed investment remained strong.",
+        "new": "quarter."
+      },
+      {
+        "op": "replace",
+        "old": "declined substantially.",
+        "new": "remained low."
+      },
+      {
+        "op": "delete",
+        "old": "The implications for the U.S. economy are highly uncertain.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "likely to weigh",
+        "new": "weighing"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "global"
+      },
+      {
+        "op": "delete",
+        "old": "With appropriate firming in the stance of monetary policy, the Committee expects inflation to return to its 2 percent objective and the labor market to remain strong.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "3/4 to 1",
+        "new": "1\u20111/2 to 1-3/4"
+      },
+      {
+        "op": "replace",
+        "old": "decided to begin",
+        "new": "will continue"
+      },
+      {
+        "op": "replace",
+        "old": "securities on June 1,",
+        "new": "securities,"
+      },
+      {
+        "op": "replace",
+        "old": "conjunction with this statement.",
+        "new": "May. The Committee is strongly committed to returning inflation to its 2 percent objective."
+      },
+      {
+        "op": "replace",
+        "old": "Committee\u2019s",
+        "new": "Committee's"
+      },
+      {
+        "op": "replace",
+        "old": "Esther L. George;",
+        "new": "Lisa D. Cook;"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Philip N. Jefferson;"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against this action was Esther L. George, who preferred at this meeting to raise the target range for the federal funds rate by 0.5 percentage point to 1-1/4 percent to 1-1/2 percent."
+      },
+      {
+        "op": "replace",
+        "old": "May 4,",
+        "new": "June 15,"
+      },
+      {
+        "op": "delete",
+        "old": "Related Information Plans for Reducing the Size of the Federal Reserve's Balance Sheet",
+        "new": ""
+      }
+    ]
+  },
+  {
+    "from": "20220615",
+    "to": "20220727",
+    "similarity": 0.8369,
+    "n_change_blocks": 13,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Overall economic activity appears to",
+        "new": "Recent indicators of spending and production"
+      },
+      {
+        "op": "replace",
+        "old": "picked up after edging down in the first quarter. Job",
+        "new": "softened. Nonetheless, job"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "food and"
+      },
+      {
+        "op": "replace",
+        "old": "The invasion of",
+        "new": "Russia's war against"
+      },
+      {
+        "op": "delete",
+        "old": "by Russia",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "invasion",
+        "new": "war"
+      },
+      {
+        "op": "delete",
+        "old": "In addition, COVID-related lockdowns in China are likely to exacerbate supply chain disruptions.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "1\u20111/2 to 1-3/4",
+        "new": "2-1/4 to 2-1/2"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Michael S. Barr;"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Susan M. Collins;"
+      },
+      {
+        "op": "replace",
+        "old": "Patrick Harker;",
+        "new": "Esther L. George;"
+      },
+      {
+        "op": "delete",
+        "old": "Voting against this action was Esther L. George, who preferred at this meeting to raise the target range for the federal funds rate by 0.5 percentage point to 1-1/4 percent to 1-1/2 percent. Patrick Harker voted as an alternate member at this meeting.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "June 15,",
+        "new": "July 27,"
+      }
+    ]
+  },
+  {
+    "from": "20220727",
+    "to": "20220921",
+    "similarity": 0.964,
+    "n_change_blocks": 4,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "of",
+        "new": "point to modest growth in"
+      },
+      {
+        "op": "replace",
+        "old": "production have softened. Nonetheless, job",
+        "new": "production. Job"
+      },
+      {
+        "op": "replace",
+        "old": "2-1/4 to 2-1/2",
+        "new": "3 to 3-1/4"
+      },
+      {
+        "op": "replace",
+        "old": "July 27,",
+        "new": "September 21,"
+      }
+    ]
+  },
+  {
+    "from": "20220921",
+    "to": "20221102",
+    "similarity": 0.8863,
+    "n_change_blocks": 3,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "3 to 3-1/4 percent and",
+        "new": "3-3/4 to 4 percent. The Committee"
+      },
+      {
+        "op": "replace",
+        "old": "appropriate.",
+        "new": "appropriate in order to attain a stance of monetary policy that is sufficiently restrictive to return inflation to 2 percent over time. In determining the pace of future increases in the target range, the Committee will take into account the cumulative tightening of monetary policy, the lags with which monetary policy affects economic activity and inflation, and economic and financial developments."
+      },
+      {
+        "op": "delete",
+        "old": "Implementation Note issued September 21, 2022",
+        "new": ""
+      }
+    ]
+  },
+  {
+    "from": "20221102",
+    "to": "20221214",
+    "similarity": 0.9867,
+    "n_change_blocks": 2,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "creating additional",
+        "new": "contributing to"
+      },
+      {
+        "op": "replace",
+        "old": "3-3/4 to 4",
+        "new": "4-1/4 to 4-1/2"
+      }
+    ]
+  },
+  {
+    "from": "20221214",
+    "to": "20230201",
+    "similarity": 0.8644,
+    "n_change_blocks": 13,
+    "changes": [
+      {
+        "op": "insert",
+        "old": "",
+        "new": "has eased somewhat but"
+      },
+      {
+        "op": "replace",
+        "old": "elevated, reflecting supply and demand imbalances related to the pandemic, higher food and energy prices, and broader price pressures.",
+        "new": "elevated."
+      },
+      {
+        "op": "replace",
+        "old": "hardship. The war and related events are",
+        "new": "hardship and is"
+      },
+      {
+        "op": "replace",
+        "old": "upward pressure on inflation and are weighing on",
+        "new": "elevated"
+      },
+      {
+        "op": "replace",
+        "old": "economic activity.",
+        "new": "uncertainty."
+      },
+      {
+        "op": "delete",
+        "old": "4-1/4 to",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to 4-3/4"
+      },
+      {
+        "op": "replace",
+        "old": "pace",
+        "new": "extent"
+      },
+      {
+        "op": "replace",
+        "old": "the Plans for Reducing the Size of the Federal Reserve's Balance Sheet that were issued in May.",
+        "new": "its previously announced plans."
+      },
+      {
+        "op": "delete",
+        "old": "public health,",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "James Bullard; Susan M. Collins;",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "Esther L. George;",
+        "new": "Austan D. Goolsbee; Patrick Harker;"
+      },
+      {
+        "op": "replace",
+        "old": "Loretta J. Mester;",
+        "new": "Neel Kashkari; Lorie K. Logan;"
+      }
+    ]
+  },
+  {
+    "from": "20230201",
+    "to": "20230322",
+    "similarity": 0.8453,
+    "n_change_blocks": 12,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "been",
+        "new": "picked up in recent months and are running at a"
+      },
+      {
+        "op": "replace",
+        "old": "in recent months, and",
+        "new": "pace;"
+      },
+      {
+        "op": "delete",
+        "old": "has eased somewhat but",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "Russia's war against Ukraine",
+        "new": "The U.S. banking system"
+      },
+      {
+        "op": "replace",
+        "old": "causing tremendous human and",
+        "new": "sound and resilient. Recent developments are likely to result in tighter credit conditions for households and businesses and to weigh on"
+      },
+      {
+        "op": "replace",
+        "old": "hardship and",
+        "new": "activity, hiring, and inflation. The extent of these effects"
+      },
+      {
+        "op": "replace",
+        "old": "contributing to elevated global uncertainty. The Committee is",
+        "new": "uncertain. The Committee remains"
+      },
+      {
+        "op": "delete",
+        "old": "4-1/2 to",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to 5"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "The Committee will closely monitor incoming information and assess the implications for monetary policy."
+      },
+      {
+        "op": "replace",
+        "old": "ongoing increases in the target range will",
+        "new": "some additional policy firming may"
+      },
+      {
+        "op": "delete",
+        "old": "Lael Brainard;",
+        "new": ""
+      }
+    ]
+  },
+  {
+    "from": "20230322",
+    "to": "20230503",
+    "similarity": 0.8649,
+    "n_change_blocks": 13,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Recent indicators point to",
+        "new": "Economic activity expanded at a"
+      },
+      {
+        "op": "replace",
+        "old": "growth",
+        "new": "pace"
+      },
+      {
+        "op": "replace",
+        "old": "spending and production.",
+        "new": "the first quarter."
+      },
+      {
+        "op": "replace",
+        "old": "picked up",
+        "new": "been robust"
+      },
+      {
+        "op": "replace",
+        "old": "months and are running at a robust pace;",
+        "new": "months, and"
+      },
+      {
+        "op": "replace",
+        "old": "Recent developments",
+        "new": "Tighter credit conditions for households and businesses"
+      },
+      {
+        "op": "delete",
+        "old": "to result in tighter credit conditions for households and businesses and",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "is",
+        "new": "remains"
+      },
+      {
+        "op": "delete",
+        "old": "4-3/4 to",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to 5-1/4"
+      },
+      {
+        "op": "replace",
+        "old": "The Committee anticipates that some",
+        "new": "In determining the extent to which"
+      },
+      {
+        "op": "delete",
+        "old": "in order to attain a stance of monetary policy that is sufficiently restrictive",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "time. In determining the extent of future increases in the target range,",
+        "new": "time,"
+      }
+    ]
+  },
+  {
+    "from": "20230503",
+    "to": "20230614",
+    "similarity": 0.9286,
+    "n_change_blocks": 9,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Economic",
+        "new": "Recent indicators suggest that economic"
+      },
+      {
+        "op": "replace",
+        "old": "expanded",
+        "new": "has continued to expand"
+      },
+      {
+        "op": "replace",
+        "old": "pace in the first quarter.",
+        "new": "pace."
+      },
+      {
+        "op": "replace",
+        "old": "raise",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "to",
+        "new": "at"
+      },
+      {
+        "op": "replace",
+        "old": "The Committee will closely monitor incoming",
+        "new": "Holding the target range steady at this meeting allows the Committee to assess additional"
+      },
+      {
+        "op": "replace",
+        "old": "assess the",
+        "new": "its"
+      },
+      {
+        "op": "replace",
+        "old": "to which",
+        "new": "of"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "that"
+      }
+    ]
+  },
+  {
+    "from": "20230614",
+    "to": "20230726",
+    "similarity": 0.9585,
+    "n_change_blocks": 6,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "continued to expand",
+        "new": "been expanding"
+      },
+      {
+        "op": "replace",
+        "old": "modest",
+        "new": "moderate"
+      },
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "raise"
+      },
+      {
+        "op": "delete",
+        "old": "at 5",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to 5-1/2"
+      },
+      {
+        "op": "replace",
+        "old": "Holding the target range steady at this meeting allows the Committee",
+        "new": "The Committee will continue"
+      }
+    ]
+  },
+  {
+    "from": "20230726",
+    "to": "20230920",
+    "similarity": 0.9747,
+    "n_change_blocks": 6,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "moderate",
+        "new": "solid"
+      },
+      {
+        "op": "replace",
+        "old": "been robust",
+        "new": "slowed"
+      },
+      {
+        "op": "replace",
+        "old": "months,",
+        "new": "months but remain strong,"
+      },
+      {
+        "op": "replace",
+        "old": "raise",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "to",
+        "new": "at"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Adriana D. Kugler;"
+      }
+    ]
+  },
+  {
+    "from": "20230920",
+    "to": "20231101",
+    "similarity": 0.9677,
+    "n_change_blocks": 5,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "has been expanding",
+        "new": "expanded"
+      },
+      {
+        "op": "replace",
+        "old": "solid pace.",
+        "new": "strong pace in the third quarter."
+      },
+      {
+        "op": "replace",
+        "old": "slowed",
+        "new": "moderated since earlier"
+      },
+      {
+        "op": "replace",
+        "old": "recent months",
+        "new": "the year"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "financial and"
+      }
+    ]
+  },
+  {
+    "from": "20231101",
+    "to": "20231213",
+    "similarity": 0.9757,
+    "n_change_blocks": 4,
+    "changes": [
+      {
+        "op": "insert",
+        "old": "",
+        "new": "growth of"
+      },
+      {
+        "op": "replace",
+        "old": "expanded at a",
+        "new": "has slowed from its"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "has eased over the past year but"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "any"
+      }
+    ]
+  },
+  {
+    "from": "20231213",
+    "to": "20240131",
+    "similarity": 0.6386,
+    "n_change_blocks": 16,
+    "changes": [
+      {
+        "op": "delete",
+        "old": "growth of",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "slowed from its strong pace in the third quarter.",
+        "new": "been expanding at a solid pace."
+      },
+      {
+        "op": "replace",
+        "old": "earlier in the",
+        "new": "early last"
+      },
+      {
+        "op": "replace",
+        "old": "U.S. banking system",
+        "new": "Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. The Committee judges that the risks to achieving its employment and inflation goals are moving into better balance. The economic outlook"
+      },
+      {
+        "op": "replace",
+        "old": "sound and resilient. Tighter financial and credit conditions for households and businesses are likely to weigh on economic activity, hiring, and inflation. The extent of these effects remains uncertain. The",
+        "new": "uncertain, and the"
+      },
+      {
+        "op": "delete",
+        "old": "The Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run.",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "these",
+        "new": "its"
+      },
+      {
+        "op": "replace",
+        "old": "The Committee will continue to",
+        "new": "In considering any adjustments to the target range for the federal funds rate, the Committee will carefully"
+      },
+      {
+        "op": "replace",
+        "old": "additional information and its implications for monetary policy. In determining the extent of any additional policy firming that may",
+        "new": "incoming data, the evolving outlook, and the balance of risks. The Committee does not expect it will"
+      },
+      {
+        "op": "replace",
+        "old": "return inflation to",
+        "new": "reduce the target range until it has gained greater confidence that inflation is moving sustainably toward"
+      },
+      {
+        "op": "replace",
+        "old": "percent over time, the Committee will take into account the cumulative tightening of monetary policy, the lags with which monetary policy affects economic activity and inflation, and economic and financial developments.",
+        "new": "percent."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Thomas I. Barkin;"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Raphael W. Bostic;"
+      },
+      {
+        "op": "replace",
+        "old": "Austan D. Goolsbee; Patrick Harker;",
+        "new": "Mary C. Daly;"
+      },
+      {
+        "op": "delete",
+        "old": "Neel Kashkari;",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "Lorie K. Logan;",
+        "new": "Loretta J. Mester;"
+      }
+    ]
+  },
+  {
+    "from": "20240131",
+    "to": "20240320",
+    "similarity": 0.9879,
+    "n_change_blocks": 1,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "moderated since early last year but remain",
+        "new": "remained"
+      }
+    ]
+  },
+  {
+    "from": "20240320",
+    "to": "20240501",
+    "similarity": 0.8583,
+    "n_change_blocks": 7,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "been expanding",
+        "new": "continued to expand"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "In recent months, there has been a lack of further progress toward the Committee's 2 percent inflation objective."
+      },
+      {
+        "op": "replace",
+        "old": "are moving into",
+        "new": "have moved toward"
+      },
+      {
+        "op": "replace",
+        "old": "balance.",
+        "new": "balance over the past year."
+      },
+      {
+        "op": "replace",
+        "old": "mortgage-backed securities, as described",
+        "new": "mortgage\u2011backed securities. Beginning"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "June, the Committee will slow the pace of decline of"
+      },
+      {
+        "op": "replace",
+        "old": "previously announced plans.",
+        "new": "securities holdings by reducing the monthly redemption cap on Treasury securities from $60 billion to $25 billion. The Committee will maintain the monthly redemption cap on agency debt and agency mortgage\u2011backed securities at $35 billion and will reinvest any principal payments in excess of this cap into Treasury securities."
+      }
+    ]
+  },
+  {
+    "from": "20240501",
+    "to": "20240612",
+    "similarity": 0.9118,
+    "n_change_blocks": 2,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "a lack of",
+        "new": "modest"
+      },
+      {
+        "op": "delete",
+        "old": "securities. Beginning in June, the Committee will slow the pace of decline of its securities holdings by reducing the monthly redemption cap on Treasury securities from $60 billion to $25 billion. The Committee will maintain the monthly redemption cap on agency debt and agency mortgage\u2011backed securities at $35 billion and will reinvest any principal payments in excess of this cap into Treasury",
+        "new": ""
+      }
+    ]
+  },
+  {
+    "from": "20240612",
+    "to": "20240731",
+    "similarity": 0.9215,
+    "n_change_blocks": 11,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "remained strong,",
+        "new": "moderated,"
+      },
+      {
+        "op": "replace",
+        "old": "remained",
+        "new": "moved up but remains"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "somewhat"
+      },
+      {
+        "op": "replace",
+        "old": "modest",
+        "new": "some"
+      },
+      {
+        "op": "replace",
+        "old": "have moved toward",
+        "new": "continue to move into"
+      },
+      {
+        "op": "replace",
+        "old": "balance over the past year.",
+        "new": "balance."
+      },
+      {
+        "op": "replace",
+        "old": "remains highly",
+        "new": "is"
+      },
+      {
+        "op": "replace",
+        "old": "inflation risks.",
+        "new": "the risks to both sides of its dual mandate."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Austan D. Goolsbee;"
+      },
+      {
+        "op": "delete",
+        "old": "Loretta J. Mester;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Austan D. Goolsbee voted as an alternate member at this meeting."
+      }
+    ]
+  },
+  {
+    "from": "20240731",
+    "to": "20240918",
+    "similarity": 0.7776,
+    "n_change_blocks": 14,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "moderated,",
+        "new": "slowed,"
+      },
+      {
+        "op": "replace",
+        "old": "eased over the past year",
+        "new": "made further progress toward the Committee's 2 percent objective"
+      },
+      {
+        "op": "delete",
+        "old": "In recent months, there has been some further progress toward the Committee's 2 percent inflation objective.",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "has gained greater confidence that inflation is moving sustainably toward 2 percent, and"
+      },
+      {
+        "op": "replace",
+        "old": "continue to move into better",
+        "new": "are roughly in"
+      },
+      {
+        "op": "replace",
+        "old": "support of its goals,",
+        "new": "light of the progress on inflation and the balance of risks,"
+      },
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "lower"
+      },
+      {
+        "op": "replace",
+        "old": "at 5-1/4 to 5-1/2",
+        "new": "by 1/2 percentage point to 4-3/4 to 5"
+      },
+      {
+        "op": "replace",
+        "old": "any",
+        "new": "additional"
+      },
+      {
+        "op": "delete",
+        "old": "does not expect it will be appropriate to reduce the target range until it has gained greater confidence that inflation is moving sustainably toward 2 percent. In addition, the Committee",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "supporting maximum employment and"
+      },
+      {
+        "op": "delete",
+        "old": "Michelle W. Bowman;",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "Austan D. Goolsbee;",
+        "new": "Beth M. Hammack;"
+      },
+      {
+        "op": "replace",
+        "old": "Austan D. Goolsbee voted as an alternate member",
+        "new": "Voting against this action was Michelle W. Bowman, who preferred to lower the target range for the federal funds rate by 1/4 percentage point"
+      }
+    ]
+  },
+  {
+    "from": "20240918",
+    "to": "20241107",
+    "similarity": 0.8843,
+    "n_change_blocks": 10,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Job gains",
+        "new": "Since earlier in the year, labor market conditions"
+      },
+      {
+        "op": "replace",
+        "old": "slowed,",
+        "new": "generally eased,"
+      },
+      {
+        "op": "delete",
+        "old": "further",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "has gained greater confidence that inflation is moving sustainably toward 2 percent, and",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "light of the progress on inflation and the balance of risks,",
+        "new": "support of its goals,"
+      },
+      {
+        "op": "replace",
+        "old": "1/2",
+        "new": "1/4"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "4-1/2 to"
+      },
+      {
+        "op": "delete",
+        "old": "to 5",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Michelle W. Bowman;"
+      },
+      {
+        "op": "delete",
+        "old": "Voting against this action was Michelle W. Bowman, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting.",
+        "new": ""
+      }
+    ]
+  },
+  {
+    "from": "20241107",
+    "to": "20241218",
+    "similarity": 0.9442,
+    "n_change_blocks": 5,
+    "changes": [
+      {
+        "op": "insert",
+        "old": "",
+        "new": "4-1/4 to"
+      },
+      {
+        "op": "delete",
+        "old": "to 4-3/4",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "the extent and timing of"
+      },
+      {
+        "op": "delete",
+        "old": "Beth M. Hammack;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against the action was Beth M. Hammack, who preferred to maintain the target range for the federal funds rate at 4-1/2 to 4-3/4 percent."
+      }
+    ]
+  },
+  {
+    "from": "20241218",
+    "to": "20250129",
+    "similarity": 0.8541,
+    "n_change_blocks": 12,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Since earlier",
+        "new": "The unemployment rate has stabilized at a low level"
+      },
+      {
+        "op": "replace",
+        "old": "the year,",
+        "new": "recent months, and"
+      },
+      {
+        "op": "replace",
+        "old": "have generally eased, and the unemployment rate has moved up but remains low.",
+        "new": "remain solid."
+      },
+      {
+        "op": "delete",
+        "old": "has made progress toward the Committee's 2 percent objective but",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "lower",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "by 1/4 percentage point to",
+        "new": "at"
+      },
+      {
+        "op": "delete",
+        "old": "Thomas I. Barkin;",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Raphael W. Bostic;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Susan M. Collins;"
+      },
+      {
+        "op": "replace",
+        "old": "Mary C. Daly;",
+        "new": "Austan D. Goolsbee;"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Alberto G. Musalem; Jeffrey R. Schmid;"
+      },
+      {
+        "op": "delete",
+        "old": "Voting against the action was Beth M. Hammack, who preferred to maintain the target range for the federal funds rate at 4-1/2 to 4-3/4 percent.",
+        "new": ""
+      }
+    ]
+  },
+  {
+    "from": "20250129",
+    "to": "20250319",
+    "similarity": 0.8376,
+    "n_change_blocks": 6,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "The Committee judges that the risks to achieving its employment and inflation goals are roughly in balance. The",
+        "new": "Uncertainty around the"
+      },
+      {
+        "op": "replace",
+        "old": "is uncertain, and the",
+        "new": "has increased. The"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Beginning in April, the Committee will slow the pace of decline of its securities holdings by reducing the monthly redemption cap on Treasury securities from $25 billion to $5 billion. The Committee will maintain the monthly redemption cap on agency debt and agency mortgage-backed securities at $35 billion."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "and"
+      },
+      {
+        "op": "replace",
+        "old": "Schmid; and",
+        "new": "Schmid. Voting against this action was"
+      },
+      {
+        "op": "replace",
+        "old": "Waller.",
+        "new": "Waller, who supported no change for the federal funds target range but preferred to continue the current pace of decline in securities holdings."
+      }
+    ]
+  },
+  {
+    "from": "20250319",
+    "to": "20250507",
+    "similarity": 0.821,
+    "n_change_blocks": 8,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Recent",
+        "new": "Although swings in net exports have affected the data, recent"
+      },
+      {
+        "op": "replace",
+        "old": "around",
+        "new": "about"
+      },
+      {
+        "op": "replace",
+        "old": "increased.",
+        "new": "increased further."
+      },
+      {
+        "op": "replace",
+        "old": "mandate.",
+        "new": "mandate and judges that the risks of higher unemployment and higher inflation have risen."
+      },
+      {
+        "op": "delete",
+        "old": "Beginning in April, the Committee will slow the pace of decline of its securities holdings by reducing the monthly redemption cap on Treasury securities from $25 billion to $5 billion. The Committee will maintain the monthly redemption cap on agency debt and agency mortgage-backed securities at $35 billion.",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Neel Kashkari;"
+      },
+      {
+        "op": "delete",
+        "old": "Jeffrey R. Schmid. Voting against this action was",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "Waller, who supported no change for the federal funds target range but preferred to continue the current pace of decline in securities holdings.",
+        "new": "Waller. Neel Kashkari voted as an alternate member at this meeting."
+      }
+    ]
+  },
+  {
+    "from": "20250507",
+    "to": "20250618",
+    "similarity": 0.9238,
+    "n_change_blocks": 6,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "has stabilized at a low level in recent months,",
+        "new": "remains low,"
+      },
+      {
+        "op": "replace",
+        "old": "increased further.",
+        "new": "diminished but remains elevated."
+      },
+      {
+        "op": "replace",
+        "old": "mandate and judges that the risks of higher unemployment and higher inflation have risen.",
+        "new": "mandate."
+      },
+      {
+        "op": "delete",
+        "old": "Neel Kashkari;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Jeffrey R. Schmid;"
+      },
+      {
+        "op": "delete",
+        "old": "Neel Kashkari voted as an alternate member at this meeting.",
+        "new": ""
+      }
+    ]
+  },
+  {
+    "from": "20250618",
+    "to": "20250730",
+    "similarity": 0.8839,
+    "n_change_blocks": 9,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "have affected",
+        "new": "continue to affect"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "growth of"
+      },
+      {
+        "op": "replace",
+        "old": "has continued to expand at a solid pace.",
+        "new": "moderated in the first half of the year."
+      },
+      {
+        "op": "delete",
+        "old": "has diminished but",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Michelle W. Bowman;",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Adriana D. Kugler;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "and"
+      },
+      {
+        "op": "replace",
+        "old": "Schmid;",
+        "new": "Schmid. Voting against this action were Michelle W. Bowman"
+      },
+      {
+        "op": "replace",
+        "old": "Waller.",
+        "new": "Waller, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting. Absent and not voting was Adriana D. Kugler."
+      }
+    ]
+  },
+  {
+    "from": "20250730",
+    "to": "20250917",
+    "similarity": 0.8333,
+    "n_change_blocks": 16,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Although swings in net exports continue to affect the data, recent",
+        "new": "Recent"
+      },
+      {
+        "op": "replace",
+        "old": "The",
+        "new": "Job gains have slowed, and the"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "has edged up but"
+      },
+      {
+        "op": "replace",
+        "old": "low, and labor market conditions remain solid.",
+        "new": "low."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "has moved up and"
+      },
+      {
+        "op": "replace",
+        "old": "mandate.",
+        "new": "mandate and judges that downside risks to employment have risen."
+      },
+      {
+        "op": "replace",
+        "old": "goals,",
+        "new": "goals and in light of the shift in the balance of risks,"
+      },
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "lower"
+      },
+      {
+        "op": "replace",
+        "old": "at 4-1/4 to 4-1/2",
+        "new": "by 1/4 percentage point to 4 to 4\u20111/4"
+      },
+      {
+        "op": "delete",
+        "old": "the extent and timing of",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Michelle W. Bowman;"
+      },
+      {
+        "op": "delete",
+        "old": "and",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "Schmid.",
+        "new": "Schmid; and Christopher J. Waller."
+      },
+      {
+        "op": "replace",
+        "old": "were Michelle W. Bowman and Christopher J. Waller,",
+        "new": "was Stephen I. Miran,"
+      },
+      {
+        "op": "replace",
+        "old": "1/4",
+        "new": "1/2"
+      },
+      {
+        "op": "delete",
+        "old": "Absent and not voting was Adriana D. Kugler.",
+        "new": ""
+      }
+    ]
+  },
+  {
+    "from": "20250917",
+    "to": "20251029",
+    "similarity": 0.8559,
+    "n_change_blocks": 15,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Recent",
+        "new": "Available"
+      },
+      {
+        "op": "delete",
+        "old": "growth of",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "moderated in the first half of the year.",
+        "new": "has been expanding at a moderate pace."
+      },
+      {
+        "op": "replace",
+        "old": "slowed,",
+        "new": "slowed this year,"
+      },
+      {
+        "op": "replace",
+        "old": "remains low.",
+        "new": "remained low through August; more recent indicators are consistent with these developments."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "since earlier in the year"
+      },
+      {
+        "op": "replace",
+        "old": "have risen.",
+        "new": "rose in recent months."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "3-3/4 to"
+      },
+      {
+        "op": "delete",
+        "old": "to 4\u20111/4",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "will continue reducing",
+        "new": "decided to conclude the reduction of"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "aggregate securities"
+      },
+      {
+        "op": "replace",
+        "old": "of Treasury securities and agency debt and agency mortgage\u2011backed securities.",
+        "new": "on December 1."
+      },
+      {
+        "op": "delete",
+        "old": "Jeffrey R. Schmid;",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "was",
+        "new": "were"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "meeting, and Jeffrey R. Schmid, who preferred no change to the target range for the federal funds rate at this"
+      }
+    ]
+  },
+  {
+    "from": "20251029",
+    "to": "20251210",
+    "similarity": 0.9016,
+    "n_change_blocks": 8,
+    "changes": [
+      {
+        "op": "delete",
+        "old": "but remained low",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "August; more",
+        "new": "September. More"
+      },
+      {
+        "op": "replace",
+        "old": "3-3/4 to 4",
+        "new": "3-1/2 to 3\u20113/4"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "the extent and timing of"
+      },
+      {
+        "op": "delete",
+        "old": "The Committee decided to conclude the reduction of its aggregate securities holdings on December 1.",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "The Committee judges that reserve balances have declined to ample levels and will initiate purchases of shorter-term Treasury securities as needed to maintain an ample supply of reserves on an ongoing basis."
+      },
+      {
+        "op": "delete",
+        "old": "Austan D. Goolsbee;",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "meeting,",
+        "new": "meeting; and Austan D. Goolsbee"
+      }
+    ]
+  },
+  {
+    "from": "20251210",
+    "to": "20260128",
+    "similarity": 0.7729,
+    "n_change_blocks": 15,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "moderate",
+        "new": "solid"
+      },
+      {
+        "op": "replace",
+        "old": "slowed this year,",
+        "new": "remained low,"
+      },
+      {
+        "op": "replace",
+        "old": "edged up through September. More recent indicators are consistent with these developments.",
+        "new": "shown some signs of stabilization."
+      },
+      {
+        "op": "delete",
+        "old": "has moved up since earlier in the year and",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "mandate and judges that downside risks to employment rose in recent months.",
+        "new": "mandate."
+      },
+      {
+        "op": "replace",
+        "old": "goals and in light of the shift in the balance of risks,",
+        "new": "goals,"
+      },
+      {
+        "op": "replace",
+        "old": "lower",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "by 1/4 percentage point to 3-1/2",
+        "new": "at 3\u20111/2"
+      },
+      {
+        "op": "delete",
+        "old": "The Committee judges that reserve balances have declined to ample levels and will initiate purchases of shorter-term Treasury securities as needed to maintain an ample supply of reserves on an ongoing basis.",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Susan M. Collins;",
+        "new": ""
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Beth M. Hammack;"
+      },
+      {
+        "op": "replace",
+        "old": "Alberto G. Musalem; and Christopher J. Waller.",
+        "new": "Neel Kashkari; Lorie K. Logan; and Anna Paulson."
+      },
+      {
+        "op": "replace",
+        "old": "Miran,",
+        "new": "Miran and Christopher J. Waller,"
+      },
+      {
+        "op": "replace",
+        "old": "1/2",
+        "new": "1/4"
+      },
+      {
+        "op": "delete",
+        "old": "meeting; and Austan D. Goolsbee and Jeffrey R. Schmid, who preferred no change to the target range for the federal funds rate at this",
+        "new": ""
+      }
+    ]
+  },
+  {
+    "from": "20260128",
+    "to": "20260318",
+    "similarity": 0.9331,
+    "n_change_blocks": 6,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "shown some signs of stabilization.",
+        "new": "been little changed in recent months."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "The implications of developments in the Middle East for the U.S. economy are uncertain."
+      },
+      {
+        "op": "delete",
+        "old": "and",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "Paulson.",
+        "new": "Paulson; and Christopher J. Waller."
+      },
+      {
+        "op": "replace",
+        "old": "were",
+        "new": "was"
+      },
+      {
+        "op": "replace",
+        "old": "Miran and Christopher J. Waller,",
+        "new": "Miran,"
+      }
+    ]
+  },
+  {
+    "from": "20260318",
+    "to": "20260429",
+    "similarity": 0.8532,
+    "n_change_blocks": 10,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "Available",
+        "new": "Recent"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "on average,"
+      },
+      {
+        "op": "replace",
+        "old": "remains somewhat elevated.",
+        "new": "is elevated, in part reflecting the recent increase in global energy prices."
+      },
+      {
+        "op": "replace",
+        "old": "Uncertainty about the economic outlook remains elevated. The implications of developments",
+        "new": "Developments"
+      },
+      {
+        "op": "delete",
+        "old": "for the U.S. economy",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "uncertain.",
+        "new": "contributing to a high level of uncertainty about the economic outlook."
+      },
+      {
+        "op": "delete",
+        "old": "Beth M. Hammack;",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Neel Kashkari; Lorie K. Logan;",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "was",
+        "new": "were"
+      },
+      {
+        "op": "replace",
+        "old": "meeting.",
+        "new": "meeting; and Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time."
+      }
+    ]
+  },
+  {
+    "from": "20260429",
+    "to": "20260617",
+    "similarity": 0.1011,
+    "n_change_blocks": 10,
+    "changes": [
+      {
+        "op": "delete",
+        "old": "Recent indicators suggest that economic activity has been expanding at a solid pace. Job gains have remained low, on average, and the unemployment rate has been little changed in recent months. Inflation is elevated, in part reflecting the recent increase in global energy prices.",
+        "new": ""
+      },
+      {
+        "op": "delete",
+        "old": "Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. Developments in the Middle East are contributing to a high level of uncertainty about the economic outlook. The Committee is attentive to the risks to both sides of its dual mandate. In support of its goals, the",
+        "new": ""
+      },
+      {
+        "op": "replace",
+        "old": "3\u20111/2",
+        "new": "3-1/2"
+      },
+      {
+        "op": "replace",
+        "old": "3\u20113/4 percent. In considering",
+        "new": "3-3/4 percent, in support of"
+      },
+      {
+        "op": "replace",
+        "old": "extent and timing",
+        "new": "Federal Reserve's dual mandate. The Committee reaffirmed its policy"
+      },
+      {
+        "op": "replace",
+        "old": "additional adjustments",
+        "new": "maintaining ample reserves in the banking system. Economic activity is expanding at a solid pace despite elevated uncertainty that owes, in part,"
+      },
+      {
+        "op": "replace",
+        "old": "target range for",
+        "new": "conflict in"
+      },
+      {
+        "op": "replace",
+        "old": "federal funds rate,",
+        "new": "Middle East. Productivity growth and capital investment are strong. Job gains have kept pace with"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "workforce, and the unemployment rate has changed little. Inflation remains elevated relative to the Committee's 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy. The"
+      },
+      {
+        "op": "replace",
+        "old": "carefully assess incoming data, the evolving outlook, and the balance of risks. The Committee is strongly committed to supporting maximum employment and returning inflation to its 2 percent objective. In assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on labor market conditions, inflation pressures and inflation expectations, and financial and international developments. Voting for the monetary policy action were Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Lisa D. Cook; Philip N. Jefferson; Anna Paulson; and Christopher J. Waller. Voting against this action were Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting; and Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time.",
+        "new": "deliver price stability."
+      }
+    ]
+  },
+  {
+    "from": "20260617",
+    "to": "20260729",
+    "similarity": 0.8561,
+    "n_change_blocks": 2,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "reaffirmed",
+        "new": "is continuing"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      }
+    ]
+  },
+  {
+    "from": "20260729",
+    "to": "20260916",
+    "similarity": 0.6136,
+    "n_change_blocks": 11,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "raise"
+      },
+      {
+        "op": "replace",
+        "old": "at 3-1/2",
+        "new": "by 1/4 percentage point"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to 4"
+      },
+      {
+        "op": "replace",
+        "old": "pace despite",
+        "new": "pace. While uncertainty remains"
+      },
+      {
+        "op": "replace",
+        "old": "uncertainty that owes,",
+        "new": "owing,"
+      },
+      {
+        "op": "replace",
+        "old": "the conflict in the Middle East.",
+        "new": "geopolitical developments, domestic spending has been resilient."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "is strong,"
+      },
+      {
+        "op": "replace",
+        "old": "are strong.",
+        "new": "is robust."
+      },
+      {
+        "op": "replace",
+        "old": "elevated relative",
+        "new": "elevated. Today's policy action will support a timelier return"
+      },
+      {
+        "op": "replace",
+        "old": "goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy.",
+        "new": "goal."
+      },
+      {
+        "op": "delete",
+        "old": "Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.",
+        "new": ""
+      }
+    ]
+  },
+  {
+    "from": "20260916",
+    "to": "20261028",
+    "similarity": 0.7556,
+    "n_change_blocks": 8,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "raise",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "by 1/4 percentage point to",
+        "new": "at"
+      },
+      {
+        "op": "replace",
+        "old": "solid",
+        "new": "strong"
+      },
+      {
+        "op": "replace",
+        "old": "Today's",
+        "new": "The accumulation of more information will help the Committee determine the"
+      },
+      {
+        "op": "replace",
+        "old": "action will support",
+        "new": "stance appropriate to ensure"
+      },
+      {
+        "op": "replace",
+        "old": "timelier",
+        "new": "timely"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "of inflation"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against the monetary policy action were Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      }
+    ]
+  }
+]

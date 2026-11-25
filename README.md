@@ -1,0 +1,82 @@
+# fed-language-watch
+
+Tracks what the FOMC *says*, not just what it does: fetches each statement,
+diffs it word-for-word against the previous one, and (next step) scores the
+changes on a hawk/dove lexicon and tests them against real 2-year Treasury
+yield moves (FRED DGS2, keyless CSV).
+
+Proven on live data 2026-11-24: Sep 16 -> Oct 28, 2026 diff recovered the rate
+change (raise 1/4pt -> maintain), the growth upgrade (solid -> strong) and two
+new hawkish dissents. See results/statement_diffs.json after a live run.
+
+    PYTHONPATH=. python -m fedwatch.statements --live --n-recent 4
+    PYTHONPATH=. python -m pytest tests/   # offline, fixture-based
+
+## Market merge (added 2026-11-24)
+
+DGS2 close-to-close on statement days (2pm ET release; caveat: includes all
+non-FOMC news of the day, 3-meeting sample):
+
+| meeting | action | DGS2 move |
+|---|---|---|
+| 2026-07-29 | maintain 3.50-3.75%, 3 hawkish dissents | -4.0 bp |
+| 2026-09-16 | unanimous +25bp to 3.75-4.00% | +7.0 bp |
+| 2026-10-28 | maintain, 2 hawkish dissents (Cook, Hammack) | -3.0 bp |
+
+Reads as a sanity check, not a result: the unanimous hike sold off 2s (+7bp),
+while the two hold-meetings with hawkish dissents saw small rallies.
+
+## Full history (added 2026-11-24, second run)
+
+`python3 -m fedwatch.statements --live --history-from 2015` now diffs every
+consecutive FOMC statement pair since 2015 (94 pairs, results/statement_diffs_full.json).
+Body extraction covers five statement eras via START_ANCHORS; six non-rate
+releases are excluded by design (2019-10-11 balance-sheet notice, 2020-03-03/23/31
+emergency actions, 2020-08-27 and 2025-08-22 framework revisions).
+results/history_merged.json joins each statement date with its close-to-close
+DGS2 move (same caveat as before: daily move includes all non-FOMC news).
+
+First reads (n=93 merged rows, corr(1-similarity, |move|) = 0.12):
+- Biggest single-day moves: 2023-12-13 -27bp (pivot hint, sim 0.976),
+  2022-06-15 -25bp (75bp hike day), 2023-03-22 -21bp (SVB week).
+- Structural break found by the differ: from 2026-06-17 the FOMC switched to
+  short decision-only statements (~750-1000 chars vs ~2150 before). The June
+  2026 similarity of 0.10 is a real format change, not an extraction artifact
+  (verified by reading the page). That day moved +15bp.
+
+## Methodology (updated 2026-11-24, third run)
+
+- Inclusion: all 101 FOMC press releases since 2015-01-01 with extractable
+  bodies; zero skipped. Distinct counts: 101 unique release dates
+  (94 scheduled statements + 7 non-scheduled releases), 93 consecutive
+  scheduled-statement diff pairs, 101 decision rows, 101 market-move
+  observations (one per release, weekend releases mapped to next trading
+  day). The 7 non-scheduled releases (listed in
+  statements.NON_SCHEDULED with per-release labels) are INCLUDED in
+  decision/move analysis - an emergency cut is still a rate action - and
+  excluded only from the consecutive-statement language diff chain, which
+  compares the 94 scheduled statements (93 pairs), because mixing release formats would
+  distort language metrics.
+- Decisions (fedwatch/decisions.py): parsed from the decision sentence across
+  all era phrasings (decided to maintain/raise/lower/keep, "decided today",
+  by-X-percentage-point, 2015-era reaffirmed-range). Result: 64 holds,
+  21 hikes, 11 cuts, 5 unknown (exactly the 5 non-rate releases).
+- Moves: close-to-close DGS2 on the release day; releases on non-trading days
+  (Sunday 2020-03-15) use the next trading day, flagged in move_basis. Daily
+  moves include all non-FOMC news of the day.
+- Structural break: from 2026-06-17 statements are decision-only. Original
+  pages for 2026-04-29/06-17/07-29 preserved in results/page_evidence/
+  BEFORE the claim was made; the low similarity score is a genuine format
+  change, not an extraction artifact.
+- Exploratory correlations by decision type (language change vs |same-day 2y
+  move|): hike n=21 r=0.19; cut n=9 r=-0.67 (n too small to read); hold n=63
+  r=0.09. These are exploratory single-factor correlations over one regime
+  each: this analysis has NOT established any predictive value of language
+  change for market moves.
+
+## Missing-data handling (verified 2026-11-24)
+
+All 101 decision rows carry a DGS2 close-to-close move; zero are missing.
+Releases falling on non-trading days are mapped to the next trading day and
+flagged in move_basis rather than dropped. There is no imputation: any row
+without a verifiable move would be listed explicitly here (none exist).

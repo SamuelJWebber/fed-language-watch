@@ -1,0 +1,113 @@
+[
+  {
+    "from": "20260729",
+    "to": "20260916",
+    "similarity": 0.6136,
+    "n_change_blocks": 11,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "maintain",
+        "new": "raise"
+      },
+      {
+        "op": "replace",
+        "old": "at 3-1/2",
+        "new": "by 1/4 percentage point"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "to 4"
+      },
+      {
+        "op": "replace",
+        "old": "pace despite",
+        "new": "pace. While uncertainty remains"
+      },
+      {
+        "op": "replace",
+        "old": "uncertainty that owes,",
+        "new": "owing,"
+      },
+      {
+        "op": "replace",
+        "old": "the conflict in the Middle East.",
+        "new": "geopolitical developments, domestic spending has been resilient."
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "is strong,"
+      },
+      {
+        "op": "replace",
+        "old": "are strong.",
+        "new": "is robust."
+      },
+      {
+        "op": "replace",
+        "old": "elevated relative",
+        "new": "elevated. Today's policy action will support a timelier return"
+      },
+      {
+        "op": "replace",
+        "old": "goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy.",
+        "new": "goal."
+      },
+      {
+        "op": "delete",
+        "old": "Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.",
+        "new": ""
+      }
+    ]
+  },
+  {
+    "from": "20260916",
+    "to": "20261028",
+    "similarity": 0.7556,
+    "n_change_blocks": 8,
+    "changes": [
+      {
+        "op": "replace",
+        "old": "raise",
+        "new": "maintain"
+      },
+      {
+        "op": "replace",
+        "old": "by 1/4 percentage point to",
+        "new": "at"
+      },
+      {
+        "op": "replace",
+        "old": "solid",
+        "new": "strong"
+      },
+      {
+        "op": "replace",
+        "old": "Today's",
+        "new": "The accumulation of more information will help the Committee determine the"
+      },
+      {
+        "op": "replace",
+        "old": "action will support",
+        "new": "stance appropriate to ensure"
+      },
+      {
+        "op": "replace",
+        "old": "timelier",
+        "new": "timely"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "of inflation"
+      },
+      {
+        "op": "insert",
+        "old": "",
+        "new": "Voting against the monetary policy action were Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      }
+    ]
+  }
+]
