@@ -61,6 +61,31 @@ def spearman(xs: Sequence[float], ys: Sequence[float]) -> float | None:
     return pearson(_ranks(xs), _ranks(ys))
 
 
+_STOPWORDS = frozenset(
+    "the a an and or of to in for on at by with from as is are was were be "
+    "been it its this that these those".split())
+
+
+def word_set(text: str) -> frozenset[str]:
+    """Lowercased alphabetic content words (stopwords removed)."""
+    return frozenset(
+        w for w in ("".join(c if c.isalpha() else " " for c in text.lower())).split()
+        if w not in _STOPWORDS)
+
+
+def jaccard(a: frozenset[str], b: frozenset[str]) -> float:
+    """Set-overlap similarity in [0, 1]; 1.0 when both are empty."""
+    if not a and not b:
+        return 1.0
+    union = a | b
+    return len(a & b) / len(union) if union else 1.0
+
+
+def jaccard_change(old_body: str, new_body: str) -> float:
+    """Alternative language magnitude: 1 - word-set Jaccard similarity."""
+    return round(1.0 - jaccard(word_set(old_body), word_set(new_body)), 4)
+
+
 def build_rows(diffs: Sequence[Mapping[str, Any]],
                decisions: Sequence[Mapping[str, Any]]) -> list[dict[str, Any]]:
     """Join diff pairs (language magnitude at 'to' date) with decision rows."""
@@ -96,11 +121,53 @@ def analyze(rows: Sequence[Mapping[str, Any]]) -> dict[str, Any]:
     return out
 
 
+def add_jaccard_magnitude(rows: list[dict[str, Any]],
+                          diffs: Sequence[Mapping[str, Any]],
+                          bodies: Mapping[str, str]) -> None:
+    """Attach the word-set Jaccard magnitude to each row (robustness check)."""
+    prev_by_to = {d["to"]: d["from"] for d in diffs}
+    for r in rows:
+        prev = prev_by_to.get(r["date"])
+        if prev and prev in bodies and r["date"] in bodies:
+            r["language_change_jaccard"] = jaccard_change(bodies[prev],
+                                                          bodies[r["date"]])
+
+
+def analyze_metric(rows: Sequence[Mapping[str, Any]], key: str) -> dict[str, Any]:
+    out: dict[str, Any] = {}
+    for group in ("hold", "hike", "cut"):
+        for era in ("full_statement", "decision_only"):
+            sel = [r for r in rows if r["decision"] == group
+                   and r["era"] == era and r.get(key) is not None]
+            xs = [r[key] for r in sel]
+            ys = [r["abs_move_bp"] for r in sel]
+            out[f"{group}|{era}"] = {
+                "n": len(sel),
+                "pearson_r": pearson(xs, ys),
+                "spearman_r": spearman(xs, ys),
+            }
+    return out
+
+
 def main() -> int:
     here = Path(__file__).resolve().parent.parent
     diffs = json.loads((here / "results/statement_diffs_full.json").read_text())
     decisions = json.loads((here / "results/decisions_full.json").read_text())["rows"]
     rows = build_rows(diffs, decisions)
+    bodies = json.loads((here / "results/statement_bodies_full.json").read_text())
+    add_jaccard_magnitude(rows, diffs, bodies)
+    robustness = {
+        "question": "do the group patterns replicate under a different "
+                    "language-magnitude metric (word-set Jaccard vs "
+                    "SequenceMatcher ratio)?",
+        "metric_sequence_matcher": analyze_metric(rows, "language_change"),
+        "metric_word_jaccard": analyze_metric(rows, "language_change_jaccard"),
+        "caveat": "same retrospective-association limits as the primary "
+                  "analysis; two correlated metrics over the same small "
+                  "sample, not independent confirmation",
+    }
+    (here / "results/surprise_robustness.json").write_text(
+        json.dumps(robustness, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     result = {
         "method": "language_change = 1 - consecutive-scheduled-statement similarity; "
                   "abs_move_bp = |close-to-close DGS2| on release day; "

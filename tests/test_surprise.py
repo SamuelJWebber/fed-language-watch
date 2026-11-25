@@ -44,3 +44,34 @@ def test_analyze_groups():
     assert out["hold|full_statement"]["pearson_r"] == 1.0
     assert out["hike|full_statement"]["n"] == 0
     assert out["hold|decision_only"]["n"] == 0
+
+
+def test_word_set_strips_stopwords_and_case():
+    from fedwatch.surprise import word_set
+    assert word_set("The Committee AND the Committee") == frozenset({"committee"})
+
+
+def test_jaccard_bounds_and_identity():
+    from fedwatch.surprise import jaccard, word_set
+    a = word_set("inflation remains elevated")
+    assert jaccard(a, a) == 1.0
+    assert jaccard(a, frozenset()) == 0.0
+    assert jaccard(frozenset(), frozenset()) == 1.0
+
+
+def test_jaccard_change_direction():
+    from fedwatch.surprise import jaccard_change
+    same = jaccard_change("policy stance remains appropriate",
+                          "policy stance remains appropriate")
+    diff = jaccard_change("policy stance remains appropriate",
+                          "labor market cooled sharply")
+    assert same == 0.0 and diff > same
+
+
+def test_add_jaccard_magnitude_fills_rows():
+    from fedwatch.surprise import add_jaccard_magnitude
+    diffs = [{"from": "20250101", "to": "20250201"}]
+    bodies = {"20250101": "alpha beta gamma", "20250201": "alpha beta delta"}
+    rows = [{"date": "20250201"}]
+    add_jaccard_magnitude(rows, diffs, bodies)
+    assert 0.0 < rows[0]["language_change_jaccard"] < 1.0

@@ -86,6 +86,14 @@ First reads (n=93 merged rows, corr(1-similarity, |move|) = 0.12):
   sample. These are exploratory single-factor correlations over
   one regime each: this analysis has NOT established any predictive value of
   language change for market moves.
+- Metric robustness (results/surprise_robustness.json, 2026-11-25): the same
+  groups re-scored with a word-set Jaccard magnitude instead of the
+  SequenceMatcher ratio. The hold-era null replicates (-0.217/-0.216 vs
+  -0.149/-0.088) and the hike-era weak positive replicates (0.32/0.472 vs
+  0.213/0.44); the cut-era negative does NOT (weakens from -0.667 to
+  -0.259 on n=9), so that line is metric-fragile and should not be
+  emphasized. Two correlated metrics over the same small sample - not
+  independent confirmation, same retrospective-association limits.
 
 ## Missing-data handling (verified 2026-11-24)
 
