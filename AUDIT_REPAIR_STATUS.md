@@ -39,7 +39,13 @@ Open limitations to review:
   availability for forecast-based strata has not been verified.
 - F4 hold addendum is a proposal only, no adopted protocol change.
 - New point group update is emitted when market data and historical
-  lexicon analysis exist; source scatter visualization not yet updated.
+  lexicon analysis exist; source scatter visualization RESOLVED
+  2026-11-26: scripts/render_lexicon_scatter.py regenerates the
+  retrospective scatter from results/lexicon_analysis.json (group stats
+  copied verbatim, decision-only era plotted open but excluded, caveat
+  footnote verbatim) and accepts --new-point for the 2026-12-09 overlay
+  (plotted as a marked post-freeze point, never added to group stats);
+  6 tests; SVG raster-inspected.
 
 No email, deployment, GitHub push or external timestamp send occurred.
 Private backup is allowed but should be hash/round-trip checked separately.
