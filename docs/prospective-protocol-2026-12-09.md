@@ -82,3 +82,9 @@ was not prospective. Corrected rule, in force now:
 - Scoring command (after the statement and DGS2 are saved):
   `PYTHONPATH=. python3 -m fedwatch.lexicon` (recomputes from saved
   diffs/decisions; the new rows are added by the existing ingest).
+
+Addendum (2026-11-26, non-substantive - no rule changes): the mechanical
+execution driver is fedwatch/release.py (release_day); the v1 stems are
+dumped with a content hash in lexicon_v1_frozen.json, and the driver
+scores from THAT file and reports drift if the module's live stems
+differ (drift = a v2 edit; the v1 score still uses the frozen file).

@@ -1,0 +1,42 @@
+{
+  "version": "v1",
+  "frozen_utc": "2026-11-26T07:39:56.224371+00:00",
+  "note": "Prospective protocol 2026-12-09: these stems score the December statement. Later lexicon edits are v2 (exploratory) and never rewrite a v1 score.",
+  "hawk_stems": [
+    "inflat",
+    "elevated",
+    "tighten",
+    "restrictive",
+    "overheat",
+    "robust",
+    "strong",
+    "solid",
+    "strengthen",
+    "accelerat",
+    "persistent",
+    "upside risk",
+    "vigilant",
+    "wage pressure",
+    "firming"
+  ],
+  "dove_stems": [
+    "disinflat",
+    "deflat",
+    "slack",
+    "soften",
+    "moderat",
+    "ease",
+    "downside risk",
+    "weak",
+    "slow",
+    "subdued",
+    "transitory",
+    "accommodat",
+    "patient",
+    "gradual",
+    "cooling",
+    "diminish",
+    "below 2 percent"
+  ],
+  "sha256": "9f4f9dd85101a84dbd25e42acf27d7cb445a82dd1190de0782b60116ee700915"
+}
