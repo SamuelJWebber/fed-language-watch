@@ -32,8 +32,8 @@ import hashlib
 import json
 from pathlib import Path
 
-W, H = 980, 640
-ML, MR, MT, MB = 90, 30, 60, 110
+W, H = 1140, 640
+ML, MR, MT, MB = 90, 260, 60, 110  # MR hosts the legend, outside the data region
 DECISION_COLOR = {"hold": "#1f77b4", "hike": "#d62728", "cut": "#2ca02c"}
 
 
@@ -95,9 +95,8 @@ def render(data, new_point=None):
     el.append(f'<text x="{W/2}" y="{H-60}" text-anchor="middle" '
               f'font-size="13">net_hawk (hawkish minus dovish word '
               f'changes)</text>')
-    el.append(f'<text x="25" y="{(MT+H-MB)/2}" text-anchor="middle" '
-              f'font-size="13" transform="rotate(-90 25 '
-              f'{(MT+H-MB)/2})">same-day DGS2 change (bp)</text>')
+    el.append(f'<text x="{ML}" y="{MT-12}" font-size="13">'
+              f'same-day DGS2 change (bp)</text>')
 
     # points: full era filled; decision-only open + flagged
     for r in rows:
@@ -111,19 +110,26 @@ def render(data, new_point=None):
             el.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="4.5" '
                       f'fill="{color}" fill-opacity="0.55"/>')
 
-    # optional post-freeze point
+    # optional post-freeze point. A non-real demo point MUST carry
+    # "synthetic": true in its JSON and is then labeled SYNTHETIC DEMO in
+    # the render; demo output never ships as a real figure.
     if new_point:
         cx, cy = X(new_point["net_hawk"]), Y(new_point["dgs2_change_bp"])
         d = 9
         el.append(f'<polygon points="{cx},{cy-d} {cx+d},{cy} {cx},{cy+d} '
                   f'{cx-d},{cy}" fill="gold" stroke="black" '
                   f'stroke-width="2"/>')
+        if new_point.get("synthetic"):
+            label = (f'SYNTHETIC DEMO {new_point["date"]} - not an '
+                     f'observation')
+        else:
+            label = (f'{new_point["date"]} (post-freeze; descriptive '
+                     f'only, excluded from groups)')
         el.append(f'<text x="{cx+12}" y="{cy-8}" font-size="12" '
-                  f'font-weight="bold">{new_point["date"]} (post-freeze; '
-                  f'descriptive only, excluded from groups)</text>')
+                  f'font-weight="bold">{label}</text>')
 
-    # legend
-    lx, ly = W - MR - 210, MT + 12
+    # legend: in the right margin, outside the data region
+    lx, ly = W - MR + 25, MT + 12
     el.append(f'<rect x="{lx-12}" y="{ly-16}" width="225" height="118" '
               f'fill="white" stroke="#999"/>')
     for i, dec in enumerate(("hike", "hold", "cut")):

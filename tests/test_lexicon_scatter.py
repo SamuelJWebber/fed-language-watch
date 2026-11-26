@@ -37,8 +37,17 @@ def test_new_point_overlay_not_in_groups():
     svg = rls.render(DATA, np)
     assert "<polygon" in svg
     assert "post-freeze" in svg
+    assert "SYNTHETIC" not in svg
     for dec, g in DATA["groups"].items():
         assert f'{dec}: n={g["n"]}, r={g["pearson"]}' in svg
+
+
+def test_synthetic_demo_labeled():
+    np = {"date": "20261209", "decision": "hold", "net_hawk": 1,
+          "dgs2_change_bp": -2.0, "synthetic": True}
+    svg = rls.render(DATA, np)
+    assert "SYNTHETIC DEMO" in svg
+    assert "not an observation" in svg
 
 
 def test_coordinate_extremes_inside_canvas():
@@ -47,4 +56,4 @@ def test_coordinate_extremes_inside_canvas():
     import re
     for m in re.finditer(r'cx="([\d.]+)" cy="([\d.]+)"', svg):
         x, y = float(m.group(1)), float(m.group(2))
-        assert 0 <= x <= 980 and 0 <= y <= 640
+        assert 0 <= x <= rls.W and 0 <= y <= rls.H
