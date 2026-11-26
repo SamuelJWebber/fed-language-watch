@@ -129,6 +129,27 @@ def analyze(diffs: Sequence[Mapping[str, Any]],
     }
 
 
+def groups_with_new_point(analysis: Mapping[str, Any], new_row: Mapping[str, Any],
+                          group: str | None = None) -> dict[str, Any]:
+    """Recompute one decision group's correlations WITH a post-freeze
+    release row added (protocol: 'group correlations updated with the new
+    point, flagged post-freeze'). The v1 groups are unchanged; the updated
+    numbers are returned separately labeled. new_row needs date, decision,
+    dgs2_change_bp, net_hawk. Decision-only-era rows are word-count
+    dominated by near-total replacements, so the update is descriptive
+    only."""
+    grp = (group or new_row["decision"])
+    rows = [r for r in analysis["rows"]
+            if r["era"] == "full" and r["decision"] == grp]
+    xs = [r["net_hawk"] for r in rows] + [new_row["net_hawk"]]
+    ys = [r["dgs2_change_bp"] for r in rows] + [new_row["dgs2_change_bp"]]
+    return {"group": grp, "n_before": len(rows), "n_after": len(xs),
+            "pearson_after": pearson(xs, ys),
+            "spearman_after": spearman(xs, ys),
+            "label": "post-freeze point added; decision-only era; "
+                     "descriptive, does not rewrite v1 group stats"}
+
+
 def run_offline(results_dir: Path | str, output_dir: Path | str) -> dict[str, Any]:
     """Recompute from the saved diff/decision JSONs; no network."""
     results_dir = Path(results_dir)

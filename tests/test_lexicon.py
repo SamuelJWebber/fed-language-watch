@@ -57,3 +57,19 @@ def test_analyze_groups_and_era_exclusion():
     assert hold["pearson"] is None  # n < 3 guard
     hike = out["groups"]["hike"]
     assert hike["n"] == 0  # its only pair falls in the decision-only era
+
+
+def test_groups_with_new_point():
+    from fedwatch.lexicon import groups_with_new_point
+    analysis = {"rows": [
+        {"date": "a", "era": "full", "decision": "hike", "net_hawk": 1,
+         "dgs2_change_bp": 5.0},
+        {"date": "b", "era": "full", "decision": "hike", "net_hawk": 2,
+         "dgs2_change_bp": 10.0},
+        {"date": "c", "era": "full", "decision": "hold", "net_hawk": 0,
+         "dgs2_change_bp": -1.0},
+    ]}
+    out = groups_with_new_point(analysis, {"decision": "hike", "net_hawk": 3,
+                                           "dgs2_change_bp": 15.0})
+    assert out["group"] == "hike" and out["n_before"] == 2 and out["n_after"] == 3
+    assert out["pearson_after"] == 1.0
