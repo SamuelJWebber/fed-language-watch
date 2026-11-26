@@ -110,3 +110,35 @@ All 101 decision rows carry a DGS2 close-to-close move; zero are missing.
 Releases falling on non-trading days are mapped to the next trading day and
 flagged in move_basis rather than dropped. There is no imputation: any row
 without a verifiable move would be listed explicitly here (none exist).
+
+## Directional hawk/dove lexicon (added 2026-11-25, fedwatch/lexicon.py)
+
+The surprise module scores HOW MUCH language changed; this scores WHICH
+DIRECTION. An a priori hawk/dove stem list (fixed 2026-11-25 before any
+correlation was computed, not tuned to the sample; compact first-pass
+list in the Hansen & McMahon net-hawkishness genre) counts changed words
+only: net_hawk = (hawk added - hawk removed) - (dove added - dove
+removed), left-anchored so "disinflation" never matches "inflat" and
+"decrease" never matches "ease". Recomputed offline from the saved
+diffs/decisions: PYTHONPATH=. python3 -m fedwatch.lexicon.
+
+Full-statement era, net lexicon shift vs same-day DGS2 move
+(results/lexicon_analysis.json):
+
+| group | n | pearson | spearman |
+|---|---|---|---|
+| hold | 60 | 0.083 | 0.071 |
+| hike | 20 | 0.435 | 0.482 |
+| cut | 9 | 0.415 | 0.413 |
+
+Reading: the hold-era null replicates under the directional score. The
+hike-era association is stronger with direction than with magnitude
+alone (0.435/0.482 vs 0.213/0.44) - but it carries every caveat already
+recorded: 20 hikes in one regime, the decision itself confounds the
+move, the same pattern did NOT replicate at the 10y tenor for the
+magnitude metric, and lexicon shifts are sparse (largest single
+statement shift is +4 words), so a few points drive the correlation.
+The cut-era 0.415 sits on n=9 and the cut group's magnitude correlation
+was already metric-fragile; do not read it. Largest shifts are listed in
+the results JSON for inspection. Same retrospective-association limits
+as the surprise module: NOT evidence of predictive value.
