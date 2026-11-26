@@ -53,3 +53,33 @@ folder, not the source statement store. Source-store mutation requires
 explicit persist_bodies=True. Temporary-output isolation has a byte-level
 regression test. replay_audit.py now writes and compares inside a copied
 temporary results directory, leaving all committed artifact bytes intact.
+
+---
+2026-11-26 14:45 EST update - two open limitations RESOLVED:
+
+1. Builder identity (was UNVERIFIED): RESOLVED, verdict IDENTICAL.
+   scripts/verify_decisions_identity.py rebuilt all 101 rows of
+   results/decisions_full.json from the in-repo builder over a fresh live
+   FRED DGS2 pull (2964 obs, 2015-01-20..2026-11-24). Exact match on
+   decision/target_range/dgs2_change_bp/release_type; move_basis under
+   documented next-trading-day wording rule. Evidence: commit 730d247,
+   results/verification/decisions_identity_2026-11-26T1944Z.json +
+   preserved raw CSV results/raw/fred/dgs2_fredgraph_2026-11-26T1944Z.csv
+   (sha256 d71fdc31...). build_decisions.py release_type now reads
+   statements.NON_SCHEDULED (verbatim match with committed labels), so
+   the "needs review before use" caveat is resolved. Note: the live pull
+   used curl; urllib reads stall in this sandbox (not a FRED outage).
+2. Weekday predecessor gaps: RESOLVED, verdict ALL_EXPLAINED.
+   scripts/verify_weekday_gaps_calendar.py classified all 127 weekday
+   DGS2 gaps as true market closures (federal holidays + Good Friday +
+   Juneteenth-from-2022 + SIFMA specials). Zero FRED data holes.
+   Independently anchored to SIFMA press releases: 2018-12-05 Bush full
+   close (gap present); 2025-01-09 Carter was an EARLY close only, DGS2
+   published 4.27, correctly not a gap. Evidence: commit d1f67d4,
+   results/verification/weekday_gaps_calendar_2026-11-26T1944Z.json.
+
+Scope note (accepted by Main): these findings are evidence about the
+historical dataset as pulled 2026-11-26, not a rule that every future
+missing FRED observation is a closure. The December run keeps the
+missing-data safeguard: FRED dots stay "pending", never proof of a
+holiday, unless confirmed against a verified closure source at run time.
