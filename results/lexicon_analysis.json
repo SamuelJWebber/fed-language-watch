@@ -38,7 +38,7 @@
     ],
     "provenance": "first-pass list fixed 2026-11-25 before computing any of its own correlations; not tuned to them. NOT a priori preregistration: the sample was observed before the list was written"
   },
-  "caveats": "Retrospective associations by decision type, not isolation of a language effect; decision confounds hikes/cuts; same-day moves include non-FOMC news; one regime, small n; decision-only era (2026-06-17+) excluded from groups (near-total replacements would dominate word counts); NOT evidence of predictive value.",
+  "caveats": "Retrospective associations by decision type, not isolation of a language effect; decision confounds hikes/cuts; same-day moves include non-FOMC news; small decision groups across multiple policy cycles; decision-only era (2026-06-17+) excluded from groups (near-total replacements would dominate word counts); NOT evidence of predictive value.",
   "n_rows": 93,
   "n_decision_only_excluded": 4,
   "groups": {

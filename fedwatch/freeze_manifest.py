@@ -22,7 +22,11 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 FROZEN_PATH = REPO_ROOT / "lexicon_v1_frozen.json"
 MANIFEST_PATH = REPO_ROOT / "freeze_manifest_v1_hardening.json"
 SOURCE_FILES = ("fedwatch/lexicon.py", "fedwatch/statements.py",
-                "fedwatch/decisions.py", "fedwatch/release.py")
+                "fedwatch/decisions.py", "fedwatch/release.py",
+                "fedwatch/frozen_v1/lexicon.py",
+                "fedwatch/frozen_v1/statements.py",
+                "fedwatch/frozen_v1/decisions.py",
+                "fedwatch/frozen_v1/surprise.py", "fedwatch/market.py")
 FREEZE_COMMITS = ("b4db603", "7e7eb3c")
 
 
@@ -73,6 +77,8 @@ def check_manifest(manifest_path: Path = MANIFEST_PATH) -> dict:
     """Re-hash the sources and compare to the manifest: drift report."""
     m = json.loads(manifest_path.read_text())
     current = {f: sha256_file(REPO_ROOT / f) for f in SOURCE_FILES}
+    if sha256_file(FROZEN_PATH) != m["lexicon_v1_frozen_json_sha256"]:
+        return {"matches": False, "drift": {"frozen_stems": "file changed"}}
     drift = {f: {"manifest": m["source_sha256"].get(f), "current": h}
              for f, h in current.items()
              if m["source_sha256"].get(f) != h}

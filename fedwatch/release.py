@@ -3,8 +3,8 @@
 docs/prospective-protocol-2026-12-09.md locks the lexicon and scoring for
 the December statement. This module makes execution mechanical AND
 enforces the freeze: it scores with the stems dumped into
-lexicon_v1_frozen.json (created 2026-11-25, before the statement
-exists), and it reports drift if the module's live stems no longer match
+lexicon_v1_frozen.json (serialized 2026-11-26 from the 2026-11-25
+protocol, before the statement exists), and it reports drift if the module's live stems no longer match
 the frozen file (a later edit is lexicon v2 - exploratory, never
 rewriting the v1 score).
 
@@ -20,6 +20,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from . import lexicon
+from .frozen_v1 import lexicon as frozen_lexicon
 
 FROZEN_PATH = Path(__file__).resolve().parent.parent / "lexicon_v1_frozen.json"
 STATEMENT_URL = ("https://www.federalreserve.gov/newsevents/pressreleases/"
@@ -64,10 +65,10 @@ def score_diff_with_stems(changes, hawk_stems, dove_stems) -> dict:
                      if c.get("op") in ("insert", "replace"))
     removed = " ".join(c.get("old", "") for c in changes
                        if c.get("op") in ("delete", "replace"))
-    hawk_a = lexicon._count_stems(added, hawk_stems)
-    hawk_r = lexicon._count_stems(removed, hawk_stems)
-    dove_a = lexicon._count_stems(added, dove_stems)
-    dove_r = lexicon._count_stems(removed, dove_stems)
+    hawk_a = frozen_lexicon._count_stems(added, hawk_stems)
+    hawk_r = frozen_lexicon._count_stems(removed, hawk_stems)
+    dove_a = frozen_lexicon._count_stems(added, dove_stems)
+    dove_r = frozen_lexicon._count_stems(removed, dove_stems)
     return {"hawk_added": hawk_a, "hawk_removed": hawk_r,
             "dove_added": dove_a, "dove_removed": dove_r,
             "net_hawk": (hawk_a - hawk_r) - (dove_a - dove_r)}
@@ -78,32 +79,42 @@ def evaluate_disconfirming(decision: str, net_hawk: int,
     """Pre-registered disconfirming patterns (protocol, frozen 2026-11-25;
     thresholds below are copied verbatim and must not be retuned)."""
     flags = []
+    if decision not in ("hold", "hike", "cut"):
+        raise ValueError("unknown decision")
+    if decision == "cut" and net_hawk >= 2:
+        flags.append("cut with net_hawk >= +2")
     if move_bp is None:
-        return ["outcome_pending: DGS2 move not yet available"]
+        return flags + ["outcome_pending: DGS2 move not yet available"]
     if decision == "hike" and net_hawk <= 0 and move_bp > 5:
         flags.append("hike with net_hawk <= 0 while DGS2 rose > 5bp")
     if decision == "hold" and net_hawk >= 3 and move_bp < -5:
         flags.append("hold with net_hawk >= +3 while DGS2 fell > 5bp")
-    if decision == "cut" and net_hawk >= 2:
-        flags.append("cut with net_hawk >= +2")
     return flags
 
 
 def release_score(prev_body: str, new_body: str,
                   frozen_path: Path = FROZEN_PATH) -> dict:
     """Pure: diff + frozen-lexicon score + drift report for one release."""
-    from .statements import word_diff
+    from .frozen_v1.statements import word_diff
+    from .freeze_manifest import check_manifest
+    integrity = check_manifest()
+    if not integrity["matches"]:
+        raise RuntimeError("freeze source integrity check failed; inspect source drift")
     frozen = load_frozen(frozen_path)
     diff = word_diff(prev_body, new_body)
     score = score_diff_with_stems(diff["changes"], frozen["hawk_stems"],
                                   frozen["dove_stems"])
     return {"diff": diff, "score": score, "lexicon_version": "v1",
-            "drift": stem_drift(frozen)}
+            "drift": stem_drift(frozen), "source_integrity": integrity}
 
 
 def _norm_date(d: str) -> str:
     """Accept '2026-12-09' or '20261209'; internal keys are undashed."""
-    return d.replace("-", "")
+    raw = d.replace("-", "")
+    datetime.strptime(raw, "%Y%m%d")
+    if len(raw) != 8:
+        raise ValueError("date must be YYYY-MM-DD or YYYYMMDD")
+    return raw
 
 
 def _dashed(d: str) -> str:
@@ -128,9 +139,10 @@ def release_day(prev_date: str, release_date: str,
     the results directory resolve from the repo root (this file's
     location), never from the caller's cwd. fetch_statement/fetch_market
     are injectable for offline tests."""
-    from .decisions import parse_decision
+    from .frozen_v1.decisions import parse_decision
     from .market import business_day_move, fetch_series_full
-    from .statements import extract_body, fetch_text
+    from .frozen_v1.statements import extract_body
+    from .statements import fetch_text
 
     fetch_statement = fetch_statement or fetch_text
     fetch_market = fetch_market or fetch_series_full
@@ -174,6 +186,14 @@ def release_day(prev_date: str, release_date: str,
     out["disconfirming_flags"] = evaluate_disconfirming(
         decision, out["score"]["net_hawk"], move.get("move_bp"))
 
+    if move.get("move_bp") is not None:
+        analysis_path = BODIES_PATH.parent / "lexicon_analysis.json"
+        if analysis_path.exists():
+            out["post_freeze_group_update"] = lexicon.groups_with_new_point(
+                json.loads(analysis_path.read_text()),
+                {"date": rel_key, "decision": decision,
+                 "dgs2_change_bp": move["move_bp"],
+                 "net_hawk": out["score"]["net_hawk"]})
     bodies[rel_key] = new_body
     BODIES_PATH.write_text(json.dumps(bodies))
     out["new_body_saved"] = True

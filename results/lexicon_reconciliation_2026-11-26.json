@@ -3,18 +3,18 @@
   "hikes": {
     "n": 20,
     "signed_2y": {
-      "pearson": 0.435,
-      "pearson_perm_p": 0.0551,
-      "spearman": 0.482,
-      "spearman_perm_p": 0.0331,
+      "pearson": 0.43529664716951083,
+      "pearson_perm_p": 0.055,
+      "spearman": 0.482175582427735,
+      "spearman_perm_p": 0.033,
       "n_perm": 20000,
       "seed": 1
     },
     "signed_10y": {
-      "pearson": 0.517,
-      "pearson_perm_p": 0.0196,
-      "spearman": 0.484,
-      "spearman_perm_p": 0.0307,
+      "pearson": 0.5168978419211379,
+      "pearson_perm_p": 0.0195,
+      "spearman": 0.48445089678397646,
+      "spearman_perm_p": 0.0304,
       "n_perm": 20000,
       "seed": 1
     },

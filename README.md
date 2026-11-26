@@ -91,7 +91,7 @@ First reads (n=93 merged rows, corr(1-similarity, |move|) = 0.12):
   split.)
 - Metric robustness (results/surprise_robustness.json, 2026-11-25): the same
   groups re-scored with a word-set Jaccard magnitude instead of the
-  SequenceMatcher ratio. The hold-era null replicates (-0.217/-0.216 vs
+  SequenceMatcher ratio. The hold-era weak sample association persists (-0.217/-0.216 vs
   -0.149/-0.088) and the hike-era weak positive replicates (0.32/0.472 vs
   0.213/0.44); the cut-era negative does NOT (weakens from -0.667 to
   -0.259 on n=9), so that line is metric-fragile and should not be
@@ -101,7 +101,7 @@ First reads (n=93 merged rows, corr(1-similarity, |move|) = 0.12):
   DGS10 moves added to all 101 decision rows
   (results/decisions_full_dgs10.json; the stored DGS2 moves were first
   validated by exact recomputation from FRED, 0/101 mismatches). The
-  hold-era null replicates at the 10y (pearson=-0.12, spearman=0.022),
+  hold-era weak sample association persists at the 10y (pearson=-0.12, spearman=0.022),
   but the hike-era weak positive does NOT (0.213/0.44 at 2y becomes
   -0.05/0.005 at 10y) - the one pattern worth watching is
   tenor-specific and therefore not robust. Tenors on the same day are
@@ -139,7 +139,7 @@ reconciliation, results/lexicon_reconciliation_2026-11-26.json):
 | hike | 20 | 0.435 | 0.482 | 0.517 | 0.484 |
 | cut | 9 | 0.415 | 0.413 | - | - |
 
-Reading: the hold-era null replicates under the directional score. The
+Reading: the hold-era weak sample association persists under the directional score. The
 hike group spans TWO sub-eras, not one regime (2026-11-26 audit
 correction): 9 hikes in 2015-2018 (signed-2y pearson 0.43) and 11 in
 2022-2023 (0.541) - both positive. Like-for-like tenor check
@@ -149,7 +149,7 @@ to replicate earlier was the MAGNITUDE metric (|move|), a different
 quantity - so "stronger with direction than magnitude" is not a
 like-for-like comparison and is descriptive only. Permutation checks
 (20k shuffles, seed 1): hike signed-2y pearson p=0.055, spearman
-p=0.033; signed-10y pearson p=0.020, spearman p=0.031 - marginal, and
+p=0.033; signed-10y pearson p=0.020, spearman p=0.030 - marginal, and
 20 hikes with the decision itself confounding the move cannot carry a
 significance claim either way. Lexicon shifts are sparse (largest
 single statement shift is +4 words), so a few points drive every number
@@ -164,3 +164,31 @@ Known lexicon limitation (v2 candidate, NOT changed in v1): the
 "inflation rose" both count hawk. Left-anchoring blocks "disinflation"
 matching, but within-sentence negation is unhandled. Any fix is lexicon
 v2, exploratory, and never rewrites a v1 score.
+
+
+## Audit repair execution notes (2026-11-26)
+
+The original protocol commits b4db603/7e7eb3c and serialized stems file
+remain unchanged. The stems file's frozen_utc records its actual later
+serialization time (2026-11-26), not the freeze decision. Source copies
+from commit 7e7eb3c are now in fedwatch/frozen_v1/. release_score uses
+those matching, diff, and decision functions, and checks the separately
+dated freeze_manifest_v1_hardening.json before running. That later
+manifest hashes all scoring source and the stems file. No backdating.
+
+Live execution: python -m fedwatch.release --prev 2026-10-28 --release
+2026-12-09. Writes the result with decision, frozen score, DGS2 outcome
+or outcome_pending, disconfirming flags, and (when available) separately
+labeled post-freeze group update. Scoring is never a causal market claim.
+A weekday FRED dot is missing data, not proof of a holiday. Missing
+release-day or immediately preceding weekday values remain pending,
+even when a later value exists. Unusual holiday cases need an independent
+market calendar before mapping. This conservative handling avoids silently
+substituting a different day's move.
+
+Historical decisions builder: python -m fedwatch.build_decisions.
+Offline synthetic tests pass, but historical 101-row identity validation
+is still UNVERIFIED: repeated live FRED reads timed out. The stored
+historical rows were not overwritten. The builder also requires review
+of non-scheduled release labels before it can replace historical data.
+The F4 addendum in docs/ is a proposal only, not an adopted protocol.

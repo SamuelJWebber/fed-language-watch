@@ -4,6 +4,7 @@ import json
 import pytest
 
 from fedwatch import release, statements
+from fedwatch.frozen_v1 import statements as frozen_statements
 
 PREV_BODY = ("The Committee decided to maintain the target range for the "
              "federal funds rate at 3-1/2 to 3-3/4 percent. Inflation "
@@ -23,7 +24,7 @@ def repo_tmp(tmp_path, monkeypatch):
     monkeypatch.setattr(release, "BODIES_PATH",
                         tmp_path / "statement_bodies_full.json")
     release.BODIES_PATH.write_text(json.dumps(bodies))
-    monkeypatch.setattr(statements, "extract_body", lambda html: NEW_BODY_HOLD)
+    monkeypatch.setattr(frozen_statements, "extract_body", lambda html: NEW_BODY_HOLD)
     return tmp_path
 
 
@@ -67,7 +68,7 @@ def test_release_day_outcome_pending_when_unpublished(repo_tmp):
 
 
 def test_release_day_hike_disconfirming_fires(repo_tmp, monkeypatch):
-    monkeypatch.setattr(statements, "extract_body", lambda html: (
+    monkeypatch.setattr(frozen_statements, "extract_body", lambda html: (
         "The Committee decided to raise the target range for the federal "
         "funds rate to 3-3/4 to 4 percent. Inflation remains elevated."))
 
@@ -88,7 +89,7 @@ def test_release_day_hike_disconfirming_fires(repo_tmp, monkeypatch):
 
 
 def test_unknown_decision_raises(repo_tmp, monkeypatch):
-    monkeypatch.setattr(statements, "extract_body",
+    monkeypatch.setattr(frozen_statements, "extract_body",
                         lambda html: "Minutes-style text with no decision.")
     with pytest.raises(RuntimeError, match="rate decision"):
         release.release_day("2026-10-28", "2026-12-09",

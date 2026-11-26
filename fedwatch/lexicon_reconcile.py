@@ -23,6 +23,16 @@ from pathlib import Path
 
 from .lexicon import STRUCTURAL_BREAK, score_changes
 from .surprise import pearson, spearman
+import math
+
+def raw_pearson(xs, ys):
+    mx, my = sum(xs)/len(xs), sum(ys)/len(ys)
+    a, b = [x-mx for x in xs], [y-my for y in ys]
+    return sum(x*y for x,y in zip(a,b))/math.sqrt(sum(x*x for x in a)*sum(y*y for y in b))
+
+def ranks(xs):
+    return [1 + sum(v < x for v in xs) + (sum(v == x for v in xs)-1)/2 for x in xs]
+
 
 RESULTS = Path(__file__).resolve().parent.parent / "results"
 
@@ -30,19 +40,20 @@ RESULTS = Path(__file__).resolve().parent.parent / "results"
 def permutation_p(xs: list[float], ys: list[float],
                   n_perm: int = 20000, seed: int = 1) -> dict:
     """Two-sided permutation p for |pearson| and |spearman|."""
-    r_obs = pearson(xs, ys)
-    s_obs = spearman(xs, ys)
+    r_obs = raw_pearson(xs, ys)
+    rx, ry = ranks(xs), ranks(ys)
+    s_obs = raw_pearson(rx, ry)
     rng = random.Random(seed)
     cnt_r = cnt_s = 0
     for _ in range(n_perm):
         sh = ys[:]
         rng.shuffle(sh)
-        if abs(pearson(xs, sh)) >= abs(r_obs):
+        if abs(raw_pearson(xs, sh)) >= abs(r_obs):
             cnt_r += 1
-        if abs(spearman(xs, sh)) >= abs(s_obs):
+        if abs(raw_pearson(rx, ranks(sh))) >= abs(s_obs):
             cnt_s += 1
-    return {"pearson": r_obs, "pearson_perm_p": round(cnt_r / n_perm, 4),
-            "spearman": s_obs, "spearman_perm_p": round(cnt_s / n_perm, 4),
+    return {"pearson": r_obs, "pearson_perm_p": round((cnt_r+1) / (n_perm+1), 4),
+            "spearman": s_obs, "spearman_perm_p": round((cnt_s+1) / (n_perm+1), 4),
             "n_perm": n_perm, "seed": seed}
 
 

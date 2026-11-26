@@ -24,7 +24,7 @@ matches "ease".
 Same limits as surprise.py, verbatim in spirit: groups split by decision
 type are RETROSPECTIVE ASSOCIATIONS, not isolation of a language effect;
 the decision itself confounds hikes/cuts; same-day moves include non-FOMC
-news; one regime, small n; NOT evidence of predictive value. Pure
+news; small decision groups across multiple policy cycles; NOT evidence of predictive value. Pure
 functions are offline-tested; file IO is CLI-only.
 """
 
@@ -37,7 +37,7 @@ from typing import Any, Mapping, Sequence
 
 from .surprise import STRUCTURAL_BREAK, pearson, spearman
 
-# A priori lexicon (fixed 2026-11-25; see docstring). Left-anchored
+# Retrospective lexicon (fixed before its correlations; see docstring). Left-anchored
 # prefixes: \bstem matches word-initial occurrences only.
 HAWK_STEMS = (
     "inflat", "elevated", "tighten", "restrictive", "overheat", "robust",
@@ -116,8 +116,8 @@ def analyze(diffs: Sequence[Mapping[str, Any]],
                                   "written"},
         "caveats": "Retrospective associations by decision type, not "
                    "isolation of a language effect; decision confounds "
-                   "hikes/cuts; same-day moves include non-FOMC news; one "
-                   "regime, small n; decision-only era (2026-06-17+) "
+                   "hikes/cuts; same-day moves include non-FOMC news; "
+                   "small decision groups across multiple policy cycles; decision-only era (2026-06-17+) "
                    "excluded from groups (near-total replacements would "
                    "dominate word counts); NOT evidence of predictive "
                    "value.",

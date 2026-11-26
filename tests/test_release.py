@@ -86,3 +86,16 @@ def test_freeze_manifest_roundtrip(tmp_path):
     path.write_text(__import__("json").dumps(m))
     chk = freeze_manifest.check_manifest(path)
     assert chk["matches"] is True and chk["drift"] == {}
+
+
+def test_live_matcher_edits_do_not_change_frozen_score(monkeypatch):
+    from fedwatch import release, lexicon, statements
+    monkeypatch.setattr(lexicon, '_count_stems', lambda *a: 999)
+    monkeypatch.setattr(statements, 'word_diff', lambda *a: {'changes': []})
+    out = release.release_score('The Committee is patient.', 'The Committee is patient and robust.')
+    assert out['score']['net_hawk'] == 1
+
+
+def test_cut_flag_does_not_need_market_outcome():
+    from fedwatch.release import evaluate_disconfirming
+    assert 'cut with net_hawk >= +2' in evaluate_disconfirming('cut', 2, None)

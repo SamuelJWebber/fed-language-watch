@@ -8,7 +8,7 @@ recorded interpretation note.
 
 ## The problem
 
-The December meeting is a December meeting: the base case is a HOLD. The
+If the December decision is a hold, its relevance differs from the
 hike-era association the lexicon tracks (net_hawk vs signed 2y move,
 r=0.435 n=20) was measured almost entirely on statements that RAISED the
 rate. In the full-era hold sample (n=60), net_hawk >= +3 occurred only 3

@@ -1,6 +1,6 @@
 {
   "kind": "freeze hardening manifest (LATER artifact - not the original freeze)",
-  "created_utc": "2026-11-26T07:52:25.620878+00:00",
+  "created_utc": "2026-11-26T08:04:13.398048+00:00",
   "original_freeze": {
     "protocol_commits": [
       {
@@ -18,10 +18,15 @@
     "note": "The protocol was frozen at the commits above on 2026-11-25 (America/New_York). lexicon_v1_frozen.json was serialized later (its own frozen_utc is the serialization time, not the freeze decision time) and carries the stems exactly as frozen. This manifest, created later still, hardens the freeze by hashing the scoring source code as well."
   },
   "source_sha256": {
-    "fedwatch/lexicon.py": "863e806a20bdbd593c5b42904e22edfad08abe43a9acb946a1d774be11fc81b3",
+    "fedwatch/lexicon.py": "d0d94970ee06a3fb210c73b6cee9b82ea1c3abd4225758ca430736f9b68a345e",
     "fedwatch/statements.py": "ba1db1be22a1375e8cf070987d8eba4f8f57842ff7aaf3aaedbd0cf79b7c8d7b",
     "fedwatch/decisions.py": "7cabde3a1a933a905d03c7e4f9b1845c8bd64bfa9d4b2a396e16a2c5bd1e9aae",
-    "fedwatch/release.py": "a3c2586b7fe5866e3d1e7c10fa8f8ac5e52a7742a08728493af6b5571756f42a"
+    "fedwatch/release.py": "2f697ae80ab442cad777a468d9853481731abdcd769234a39953af8895293c5d",
+    "fedwatch/frozen_v1/lexicon.py": "863e806a20bdbd593c5b42904e22edfad08abe43a9acb946a1d774be11fc81b3",
+    "fedwatch/frozen_v1/statements.py": "ba1db1be22a1375e8cf070987d8eba4f8f57842ff7aaf3aaedbd0cf79b7c8d7b",
+    "fedwatch/frozen_v1/decisions.py": "7cabde3a1a933a905d03c7e4f9b1845c8bd64bfa9d4b2a396e16a2c5bd1e9aae",
+    "fedwatch/frozen_v1/surprise.py": "c285f3fecd05272a6c90a286029be12f8d008327ee3073272050776ab2004a0a",
+    "fedwatch/market.py": "d180c481749ac7ce446593a0b82c285ca60ba0137ba6d1880721507875d22b92"
   },
   "lexicon_v1_frozen_json_sha256": "a6c37f89acc1f8fdd2f6714f8d31d586f16f9ee4d8cb8eb2822b2731998c2f41"
 }

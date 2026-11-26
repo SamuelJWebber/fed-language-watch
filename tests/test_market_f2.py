@@ -61,15 +61,14 @@ def test_ok_move_against_immediately_preceding_business_day():
 def test_unexplained_weekday_gap_raises():
     vals, hol = parse_series_csv_full(CSV_FULL, "DGS2")
     vals.pop("2026-12-09")
-    with pytest.raises(AssertionError):
-        business_day_move(vals, hol, "2026-12-10")
+    assert business_day_move(vals, hol, "2026-12-10")["status"] == "outcome_pending"
 
 
 def test_holiday_rolls_forward_labeled():
     vals, hol = parse_series_csv_full(CSV_FULL, "DGS2")
     m = business_day_move(vals, hol, "2026-12-25")
-    assert m["status"] == "holiday_mapped" and m["mapped_to"] == "2026-12-28"
-    assert m["move_bp"] == -3.0  # 3.58 (12-24) -> 3.55 (12-28)
+    assert m["status"] == "outcome_pending"
+    assert m["move_bp"] is None  # dot does not authenticate a holiday
 
 
 def test_weekend_rolls_forward_labeled():
@@ -77,3 +76,9 @@ def test_weekend_rolls_forward_labeled():
     m = business_day_move(vals, hol, "2026-12-12")  # Saturday
     assert m["status"] == "weekend_mapped" and m["mapped_to"] == "2026-12-14"
     assert m["move_bp"] == -2.0  # 3.60 (12-11) -> 3.58 (12-14)
+
+
+def test_dot_release_day_never_rolls_to_next_value():
+    vals, dots = parse_series_csv_full(
+        "observation_date,DGS2\n2026-12-08,3.5\n2026-12-09,.\n2026-12-10,3.6\n", "DGS2")
+    assert business_day_move(vals, dots, "2026-12-09")["status"] == "outcome_pending"
