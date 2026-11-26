@@ -82,7 +82,9 @@ def check_manifest(manifest_path: Path = MANIFEST_PATH) -> dict:
     drift = {f: {"manifest": m["source_sha256"].get(f), "current": h}
              for f, h in current.items()
              if m["source_sha256"].get(f) != h}
-    return {"matches": not drift, "drift": drift,
+    blocking = {f: value for f,value in drift.items() if f.startswith("fedwatch/frozen_v1/")}
+    return {"matches": not blocking, "drift": blocking,
+            "nonfatal_driver_drift": {f:value for f,value in drift.items() if f not in blocking},
             "manifest_created_utc": m["created_utc"]}
 
 

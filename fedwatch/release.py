@@ -129,7 +129,9 @@ BODIES_PATH = REPO_ROOT / "results" / "statement_bodies_full.json"
 def release_day(prev_date: str, release_date: str,
                 output_dir: str | Path | None = None,
                 fetch_statement=None,
-                fetch_market=None) -> dict:
+                fetch_market=None,
+                bodies_path: str | Path | None = None,
+                persist_bodies: bool = False) -> dict:
     """MANUAL ONLY: fetch the new statement, score under the frozen
     protocol, attach the DGS2 outcome (or outcome_pending), evaluate the
     pre-registered disconfirming patterns, and write
@@ -150,7 +152,8 @@ def release_day(prev_date: str, release_date: str,
     out_dir.mkdir(parents=True, exist_ok=True)
 
     prev_key, rel_key = _norm_date(prev_date), _norm_date(release_date)
-    bodies = json.loads(BODIES_PATH.read_text())
+    source_bodies_path = Path(bodies_path) if bodies_path else BODIES_PATH
+    bodies = json.loads(source_bodies_path.read_text())
     if prev_key not in bodies:
         raise KeyError(f"prev statement {prev_key} not in bodies store")
     prev_body = bodies[prev_key]
@@ -187,7 +190,7 @@ def release_day(prev_date: str, release_date: str,
         decision, out["score"]["net_hawk"], move.get("move_bp"))
 
     if move.get("move_bp") is not None:
-        analysis_path = BODIES_PATH.parent / "lexicon_analysis.json"
+        analysis_path = source_bodies_path.parent / "lexicon_analysis.json"
         if analysis_path.exists():
             out["post_freeze_group_update"] = lexicon.groups_with_new_point(
                 json.loads(analysis_path.read_text()),
@@ -195,8 +198,13 @@ def release_day(prev_date: str, release_date: str,
                  "dgs2_change_bp": move["move_bp"],
                  "net_hawk": out["score"]["net_hawk"]})
     bodies[rel_key] = new_body
-    BODIES_PATH.write_text(json.dumps(bodies))
+    body_destination = source_bodies_path if persist_bodies else out_dir / "release_statement_bodies.json"
+    if not persist_bodies and body_destination.resolve() == source_bodies_path.resolve():
+        raise ValueError("isolated output must not overwrite the input bodies store")
+    body_destination.write_text(json.dumps(bodies))
     out["new_body_saved"] = True
+    out["bodies_saved_to"] = str(body_destination)
+    out["input_bodies_modified"] = bool(persist_bodies)
     (out_dir / f"release_{rel_key}.json").write_text(
         json.dumps(out, indent=2))
     return out

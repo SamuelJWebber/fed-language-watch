@@ -99,3 +99,23 @@ def test_live_matcher_edits_do_not_change_frozen_score(monkeypatch):
 def test_cut_flag_does_not_need_market_outcome():
     from fedwatch.release import evaluate_disconfirming
     assert 'cut with net_hawk >= +2' in evaluate_disconfirming('cut', 2, None)
+
+
+def test_driver_drift_is_reported_not_fatal(tmp_path):
+    import json
+    from fedwatch import freeze_manifest as fm
+    m = fm.build_manifest()
+    m['source_sha256']['fedwatch/release.py'] = 'old-driver-hash'
+    path = tmp_path / 'manifest.json'; path.write_text(json.dumps(m))
+    result = fm.check_manifest(path)
+    assert result['matches'] is True
+    assert 'fedwatch/release.py' in result['nonfatal_driver_drift']
+
+
+def test_frozen_scoring_source_drift_blocks(tmp_path):
+    import json
+    from fedwatch import freeze_manifest as fm
+    m = fm.build_manifest()
+    m['source_sha256']['fedwatch/frozen_v1/lexicon.py'] = 'wrong'
+    path = tmp_path / 'manifest.json'; path.write_text(json.dumps(m))
+    assert fm.check_manifest(path)['matches'] is False

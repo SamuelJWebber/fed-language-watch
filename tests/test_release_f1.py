@@ -50,8 +50,9 @@ def test_release_day_end_to_end_hold(repo_tmp):
     saved = json.loads((repo_tmp / "results"
                         / "release_20261209.json").read_text())
     assert saved["score"]["net_hawk"] == out["score"]["net_hawk"]
-    bodies = json.loads(release.BODIES_PATH.read_text())
+    bodies = json.loads((repo_tmp / "results" / "release_statement_bodies.json").read_text())
     assert bodies["20261209"] == NEW_BODY_HOLD
+    assert "20261209" not in json.loads(release.BODIES_PATH.read_text())
 
 
 def test_release_day_outcome_pending_when_unpublished(repo_tmp):
@@ -104,3 +105,12 @@ def test_missing_prev_raises_keyerror(repo_tmp):
                             output_dir=repo_tmp / "results",
                             fetch_statement=fake_fetch_stmt,
                             fetch_market=lambda *a: ({}, set()))
+
+
+def test_temporary_output_leaves_original_bodies_byte_identical(repo_tmp):
+    original = release.BODIES_PATH.read_bytes()
+    out = release.release_day('20261028', '20261209', output_dir=repo_tmp/'isolated',
+        fetch_statement=fake_fetch_stmt, fetch_market=lambda *a: ({}, set()))
+    assert release.BODIES_PATH.read_bytes() == original
+    assert out['input_bodies_modified'] is False
+    assert (repo_tmp/'isolated'/'release_statement_bodies.json').exists()

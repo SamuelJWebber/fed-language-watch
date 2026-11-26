@@ -2,7 +2,7 @@
 
 Not a release-readiness verdict. Independent repair verification requested.
 
-Tests: weather 30, Fed 53. Commands from each root: python3 -m pytest tests -q.
+Tests at original repair review: weather 30, Fed 53. Later R1/R2 tests: Fed 56. Commands from each root: python3 -m pytest tests -q.
 Weather input replay: python3 scripts/replay_audit.py. All four SNOTEL
 paired artifacts reproduce 32 common dates, Stowe 23. Main decomposition
 now has 32 SNOTEL dates and Stowe 24 at short lead because start-1 is
@@ -32,8 +32,9 @@ Open limitations to review:
   two valid instants from a single run. Its definition is labeled.
 - ECMWF all-zero output at Copper/Stowe is established from cached runs,
   but vendor fill versus real model behavior is UNVERIFIED.
-- No smoothed/deadband actual sensitivity, no bootstrap correlation
-  interval, no operational same-lead hourly persistence benchmark yet.
+- A later, separate sensitivity supplement now includes deadband/median
+  targets and descriptive IID-day bootstrap/Spearman correlations.
+  Operational same-lead hourly persistence is still unavailable.
 - Nominal lead is not actual publication-to-valid lead. Prior actual
   availability for forecast-based strata has not been verified.
 - F4 hold addendum is a proposal only, no adopted protocol change.
@@ -42,3 +43,13 @@ Open limitations to review:
 
 No email, deployment, GitHub push or external timestamp send occurred.
 Private backup is allowed but should be hash/round-trip checked separately.
+
+
+03:09 EST final-review fixes: only frozen_v1 source and frozen stem bytes
+gate execution. Mutable driver hash drift is reported nonfatally without
+regenerating the original hardening manifest. release_day now defaults
+to writing an isolated release_statement_bodies.json in its output
+folder, not the source statement store. Source-store mutation requires
+explicit persist_bodies=True. Temporary-output isolation has a byte-level
+regression test. replay_audit.py now writes and compares inside a copied
+temporary results directory, leaving all committed artifact bytes intact.
