@@ -23,7 +23,11 @@ federalreserve.gov/monetarypolicy/fomccalendars.htm (checked 2026-11-25).
 5. **Outcome**: same-day change in the 2-year Treasury constant-maturity
    yield (DGS2), statement day vs prior trading day; if the statement
    lands on a non-trading day, map to the next trading day and flag it,
-   as in the existing pipeline.
+   as in the existing pipeline. This is a DAILY-frequency same-day
+   association: the daily close aggregates the whole session (the 14:00
+   EST announcement window included) and any non-FOMC news that day. It
+   is not an intraday event study and must not be described as the
+   statement's causal market reaction.
 6. **Era handling**: both the 2026-10-28 and 2026-12-09 statements are
    post-format-change (short, decision-only era), so the diff is
    like-for-like; the 2026-06-17 cross-format pair stays excluded from
@@ -57,14 +61,24 @@ against direction consistency, not as a verdict.
 
 ## Lock rules
 
-- No lexicon edits after this commit may apply to the December score.
-  If December's statement uses phrasing the lexicon misses, the edit
-  must be committed before the statement day's market close is
-  observed; otherwise the new phrasing scores as neutral for this
-  release and the edit applies from the next release onward.
-- Any change to matching, scoring, decision or outcome rules after this
-  commit voids this protocol for December; the change and the reason
-  are reported, and scoring falls back to descriptive.
+Correction (2026-11-25, ~40 minutes after the original commit, before
+any outcome data exists): the original draft allowed lexicon edits
+"committed before the statement day's market close". Market close is
+AFTER the 14:00 release and the first price reaction, so that wording
+was not prospective. Corrected rule, in force now:
+
+- **Hard freeze at this commit.** No lexicon, matching, scoring,
+  decision or outcome change made after this correction commit applies
+  to the December score under this protocol. There is no
+  before-market-close allowance: the freeze point is this commit's
+  timestamp, days before release, and it is the audit evidence.
+- If December's statement uses phrasing the lexicon misses, that
+  phrasing scores as neutral for December under this protocol. Any edit
+  becomes lexicon v2, applies from the FOLLOWING release onward, and if
+  a v2 December score is ever computed it is reported separately as
+  exploratory, never replacing or rewriting the v1 score.
+- The original committed wording stays in git history (commit b4db603);
+  this correction is additive, so the audit trail shows both.
 - Scoring command (after the statement and DGS2 are saved):
   `PYTHONPATH=. python3 -m fedwatch.lexicon` (recomputes from saved
   diffs/decisions; the new rows are added by the existing ingest).
