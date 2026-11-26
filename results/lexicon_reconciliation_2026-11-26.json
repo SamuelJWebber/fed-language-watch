@@ -1,0 +1,36 @@
+{
+  "basis": "signed net_hawk vs signed same-day yield change; retrospective, exploratory, small n; NOT evidence of predictive value",
+  "hikes": {
+    "n": 20,
+    "signed_2y": {
+      "pearson": 0.435,
+      "pearson_perm_p": 0.0551,
+      "spearman": 0.482,
+      "spearman_perm_p": 0.0331,
+      "n_perm": 20000,
+      "seed": 1
+    },
+    "signed_10y": {
+      "pearson": 0.517,
+      "pearson_perm_p": 0.0196,
+      "spearman": 0.484,
+      "spearman_perm_p": 0.0307,
+      "n_perm": 20000,
+      "seed": 1
+    },
+    "sub_eras": {
+      "2015-2018": {
+        "n": 9,
+        "signed_2y_pearson": 0.43,
+        "signed_2y_spearman": 0.4,
+        "signed_10y_pearson": 0.445
+      },
+      "2022-2023": {
+        "n": 11,
+        "signed_2y_pearson": 0.541,
+        "signed_2y_spearman": 0.561,
+        "signed_10y_pearson": 0.658
+      }
+    }
+  }
+}

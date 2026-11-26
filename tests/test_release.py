@@ -58,3 +58,31 @@ def test_disconfirming_matrix():
     assert evaluate_disconfirming("cut", 1, 3.0) == []
     assert "outcome_pending" in evaluate_disconfirming("hike", 0, 9.0)[0] or \
         evaluate_disconfirming("hike", 0, None)[0].startswith("outcome_pending")
+
+
+def test_frozen_file_wins_over_live_stem_edits(tmp_path, monkeypatch):
+    """F3 non-circular freeze test: if someone edits the live module
+    stems later, release_score must STILL score with the frozen file."""
+    from fedwatch import lexicon, release
+    prev = "Inflation remains elevated. The Committee is patient."
+    new = "Inflation remains elevated and robust. The Committee is patient."
+    monkeypatch.setattr(lexicon, "HAWK_STEMS", ("totallydifferentstem",))
+    monkeypatch.setattr(lexicon, "DOVE_STEMS", ("anotherbogustem",))
+    out = release.release_score(prev, new)
+    # frozen stems, not the monkeypatched ones: 'robust' is a frozen
+    # hawk stem, so net_hawk must be +1
+    assert out["score"]["net_hawk"] == 1
+    assert out["drift"]["module_matches_frozen"] is False  # drift REPORTED
+    assert out["drift"]["frozen_sha256"] == (
+        "9f4f9dd85101a84dbd25e42acf27d7cb445a82dd1190de0782b60116ee700915")
+
+
+def test_freeze_manifest_roundtrip(tmp_path):
+    from fedwatch import freeze_manifest
+    m = freeze_manifest.build_manifest()
+    assert m["original_freeze"]["protocol_commits"][0]["commit"] == "b4db603"
+    assert set(m["source_sha256"]) == set(freeze_manifest.SOURCE_FILES)
+    path = tmp_path / "manifest.json"
+    path.write_text(__import__("json").dumps(m))
+    chk = freeze_manifest.check_manifest(path)
+    assert chk["matches"] is True and chk["drift"] == {}

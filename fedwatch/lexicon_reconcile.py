@@ -1,0 +1,96 @@
+"""Audit-followup reconciliation of the directional lexicon claims.
+
+Independent audit (2026-11-26) found three wording problems in the v1
+lexicon claims. This module recomputes each from the saved diffs and the
+saved DGS10 decisions file - no network:
+
+1. signed-DGS10 row: the original tenor-robustness check scored |move|
+   at the 10y, but the LEXICON table is signed-move; the like-for-like
+   tenor check is signed net_hawk vs signed DGS10 change.
+2. sub-era split: "20 hikes in one regime" was wrong - the 20 hikes are
+   9 in 2015-2018 and 11 in 2022-2023; report both sub-eras.
+3. permutation p-values for the hike-group correlations (20k shuffles,
+   seed 1), because n=20 correlations need a randomization check.
+
+Retrospective and exploratory, same limits as lexicon.py.
+"""
+
+from __future__ import annotations
+
+import json
+import random
+from pathlib import Path
+
+from .lexicon import STRUCTURAL_BREAK, score_changes
+from .surprise import pearson, spearman
+
+RESULTS = Path(__file__).resolve().parent.parent / "results"
+
+
+def permutation_p(xs: list[float], ys: list[float],
+                  n_perm: int = 20000, seed: int = 1) -> dict:
+    """Two-sided permutation p for |pearson| and |spearman|."""
+    r_obs = pearson(xs, ys)
+    s_obs = spearman(xs, ys)
+    rng = random.Random(seed)
+    cnt_r = cnt_s = 0
+    for _ in range(n_perm):
+        sh = ys[:]
+        rng.shuffle(sh)
+        if abs(pearson(xs, sh)) >= abs(r_obs):
+            cnt_r += 1
+        if abs(spearman(xs, sh)) >= abs(s_obs):
+            cnt_s += 1
+    return {"pearson": r_obs, "pearson_perm_p": round(cnt_r / n_perm, 4),
+            "spearman": s_obs, "spearman_perm_p": round(cnt_s / n_perm, 4),
+            "n_perm": n_perm, "seed": seed}
+
+
+def run_offline(results_dir: Path | str = RESULTS,
+                output_dir: Path | str = RESULTS) -> dict:
+    results_dir = Path(results_dir)
+    diffs = json.loads((results_dir / "statement_diffs_full.json").read_text())
+    dec = json.loads((results_dir / "decisions_full_dgs10.json").read_text())["rows"]
+    by_date = {d["date"]: d for d in dec}
+    rows = []
+    for pair in diffs:
+        d = by_date.get(pair["to"])
+        if d is None or pair["to"] >= STRUCTURAL_BREAK:
+            continue
+        rows.append({"date": pair["to"], "decision": d["decision"],
+                     "dgs2_change_bp": d["dgs2_change_bp"],
+                     "dgs10_change_bp": d["dgs10_change_bp"],
+                     "net_hawk": score_changes(pair.get("changes", []))["net_hawk"]})
+
+    hikes = [r for r in rows if r["decision"] == "hike"]
+    out: dict = {"basis": "signed net_hawk vs signed same-day yield change; "
+                          "retrospective, exploratory, small n; NOT "
+                          "evidence of predictive value",
+                 "hikes": {
+        "n": len(hikes),
+        "signed_2y": permutation_p([r["net_hawk"] for r in hikes],
+                                   [r["dgs2_change_bp"] for r in hikes]),
+        "signed_10y": permutation_p([r["net_hawk"] for r in hikes],
+                                    [r["dgs10_change_bp"] for r in hikes]),
+        "sub_eras": {}}}
+    for label, lo, hi in (("2015-2018", "20150101", "20191231"),
+                          ("2022-2023", "20220101", "20231231")):
+        sub = [r for r in hikes if lo <= r["date"] <= hi]
+        if len(sub) >= 3:
+            out["hikes"]["sub_eras"][label] = {
+                "n": len(sub),
+                "signed_2y_pearson": pearson([r["net_hawk"] for r in sub],
+                                             [r["dgs2_change_bp"] for r in sub]),
+                "signed_2y_spearman": spearman([r["net_hawk"] for r in sub],
+                                               [r["dgs2_change_bp"] for r in sub]),
+                "signed_10y_pearson": pearson([r["net_hawk"] for r in sub],
+                                              [r["dgs10_change_bp"] for r in sub])}
+        else:
+            out["hikes"]["sub_eras"][label] = {"n": len(sub)}
+    path = Path(output_dir) / "lexicon_reconciliation_2026-11-26.json"
+    path.write_text(json.dumps(out, indent=2))
+    return out
+
+
+if __name__ == "__main__":
+    print(json.dumps(run_offline(), indent=2))

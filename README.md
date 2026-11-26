@@ -83,9 +83,12 @@ First reads (n=93 merged rows, corr(1-similarity, |move|) = 0.12):
   can itself surprise, and same-day yields also move on guidance changes,
   press-conference remarks and non-Fed news, none of which this controls for.
   Within holds, larger language changes do NOT track larger moves in this
-  sample. These are exploratory single-factor correlations over
-  one regime each: this analysis has NOT established any predictive value of
-  language change for market moves.
+  sample. These are exploratory single-factor correlations per decision
+  group: this analysis has NOT established any predictive value of
+  language change for market moves. (2026-11-26 audit correction: an
+  earlier wording here said "one regime each" - wrong for hikes, which
+  span 2015-2018 and 2022-2023; see the lexicon section's sub-era
+  split.)
 - Metric robustness (results/surprise_robustness.json, 2026-11-25): the same
   groups re-scored with a word-set Jaccard magnitude instead of the
   SequenceMatcher ratio. The hold-era null replicates (-0.217/-0.216 vs
@@ -114,8 +117,8 @@ without a verifiable move would be listed explicitly here (none exist).
 ## Directional hawk/dove lexicon (added 2026-11-25, fedwatch/lexicon.py)
 
 The surprise module scores HOW MUCH language changed; this scores WHICH
-DIRECTION. An a priori hawk/dove stem list (fixed 2026-11-25 before any
-correlation was computed, not tuned to the sample; compact first-pass
+DIRECTION. A hawk/dove stem list (fixed 2026-11-25 before any of ITS
+correlations were computed, not tuned to them; compact first-pass
 list in the Hansen & McMahon net-hawkishness genre) counts changed words
 only: net_hawk = (hawk added - hawk removed) - (dove added - dove
 removed), left-anchored so "disinflation" never matches "inflat" and
@@ -126,23 +129,38 @@ before its own correlations were computed and was not tuned to them.
 Everything below is retrospective and exploratory. Recomputed offline
 from the saved diffs/decisions: PYTHONPATH=. python3 -m fedwatch.lexicon.
 
-Full-statement era, net lexicon shift vs same-day DGS2 move
-(results/lexicon_analysis.json):
+Full-statement era, net lexicon shift vs signed same-day yield move
+(results/lexicon_analysis.json; signed-10y column from the 2026-11-26
+reconciliation, results/lexicon_reconciliation_2026-11-26.json):
 
-| group | n | pearson | spearman |
-|---|---|---|---|
-| hold | 60 | 0.083 | 0.071 |
-| hike | 20 | 0.435 | 0.482 |
-| cut | 9 | 0.415 | 0.413 |
+| group | n | 2y pearson | 2y spearman | 10y pearson | 10y spearman |
+|---|---|---|---|---|---|
+| hold | 60 | 0.083 | 0.071 | - | - |
+| hike | 20 | 0.435 | 0.482 | 0.517 | 0.484 |
+| cut | 9 | 0.415 | 0.413 | - | - |
 
 Reading: the hold-era null replicates under the directional score. The
-hike-era association is stronger with direction than with magnitude
-alone (0.435/0.482 vs 0.213/0.44) - but it carries every caveat already
-recorded: 20 hikes in one regime, the decision itself confounds the
-move, the same pattern did NOT replicate at the 10y tenor for the
-magnitude metric, and lexicon shifts are sparse (largest single
-statement shift is +4 words), so a few points drive the correlation.
-The cut-era 0.415 sits on n=9 and the cut group's magnitude correlation
-was already metric-fragile; do not read it. Largest shifts are listed in
-the results JSON for inspection. Same retrospective-association limits
-as the surprise module: NOT evidence of predictive value.
+hike group spans TWO sub-eras, not one regime (2026-11-26 audit
+correction): 9 hikes in 2015-2018 (signed-2y pearson 0.43) and 11 in
+2022-2023 (0.541) - both positive. Like-for-like tenor check
+(results/lexicon_reconciliation_2026-11-26.json): the SIGNED 10y
+correlation DOES replicate the signed 2y one (0.517/0.484); what failed
+to replicate earlier was the MAGNITUDE metric (|move|), a different
+quantity - so "stronger with direction than magnitude" is not a
+like-for-like comparison and is descriptive only. Permutation checks
+(20k shuffles, seed 1): hike signed-2y pearson p=0.055, spearman
+p=0.033; signed-10y pearson p=0.020, spearman p=0.031 - marginal, and
+20 hikes with the decision itself confounding the move cannot carry a
+significance claim either way. Lexicon shifts are sparse (largest
+single statement shift is +4 words), so a few points drive every number
+here. The cut-era 0.415 sits on n=9 and the cut group's magnitude
+correlation was already metric-fragile; do not read it. Largest shifts
+are listed in the results JSON for inspection. Same
+retrospective-association limits as the surprise module: NOT evidence
+of predictive value.
+
+Known lexicon limitation (v2 candidate, NOT changed in v1): the
+"inflat" stem has no negation handling - "inflation eased" and
+"inflation rose" both count hawk. Left-anchoring blocks "disinflation"
+matching, but within-sentence negation is unhandled. Any fix is lexicon
+v2, exploratory, and never rewrites a v1 score.

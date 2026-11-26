@@ -5,7 +5,9 @@ change". This module asks the directional question: did the change add
 hawkish or dovish words, and does that direction track the same-day 2y
 Treasury move?
 
-Lexicon provenance (a priori discipline): the lists below are a compact
+Lexicon provenance (freeze-before-compute discipline, NOT
+a priori preregistration - the 2015-2026 sample was fully observed
+before this list was written): the lists below are a compact
 first-pass lexicon in the style of standard central-bank-communication
 net-hawkishness measures (hawk terms minus dove terms; genre references:
 Hansen & McMahon 2016, Apel & Blix Grimaldi). They were FIXED ON
@@ -107,9 +109,11 @@ def analyze(diffs: Sequence[Mapping[str, Any]],
     extremes = sorted(full, key=lambda r: abs(r["net_hawk"]), reverse=True)[:5]
     return {
         "lexicon": {"hawk_stems": list(HAWK_STEMS), "dove_stems": list(DOVE_STEMS),
-                    "provenance": "a priori first-pass list fixed 2026-11-25 "
-                                  "before computing any correlation; not "
-                                  "tuned to this sample"},
+                    "provenance": "first-pass list fixed 2026-11-25 before "
+                                  "computing any of its own correlations; not "
+                                  "tuned to them. NOT a priori preregistration: "
+                                  "the sample was observed before the list was "
+                                  "written"},
         "caveats": "Retrospective associations by decision type, not "
                    "isolation of a language effect; decision confounds "
                    "hikes/cuts; same-day moves include non-FOMC news; one "
