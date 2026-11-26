@@ -119,8 +119,12 @@ correlation was computed, not tuned to the sample; compact first-pass
 list in the Hansen & McMahon net-hawkishness genre) counts changed words
 only: net_hawk = (hawk added - hawk removed) - (dove added - dove
 removed), left-anchored so "disinflation" never matches "inflat" and
-"decrease" never matches "ease". Recomputed offline from the saved
-diffs/decisions: PYTHONPATH=. python3 -m fedwatch.lexicon.
+"decrease" never matches "ease". This is NOT prospective
+preregistration: the 2015-2026 sample was already fully observed when
+the list was fixed, so the discipline is only that the list was frozen
+before its own correlations were computed and was not tuned to them.
+Everything below is retrospective and exploratory. Recomputed offline
+from the saved diffs/decisions: PYTHONPATH=. python3 -m fedwatch.lexicon.
 
 Full-statement era, net lexicon shift vs same-day DGS2 move
 (results/lexicon_analysis.json):
