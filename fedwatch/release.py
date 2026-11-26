@@ -101,31 +101,106 @@ def release_score(prev_body: str, new_body: str,
             "drift": stem_drift(frozen)}
 
 
+def _norm_date(d: str) -> str:
+    """Accept '2026-12-09' or '20261209'; internal keys are undashed."""
+    return d.replace("-", "")
+
+
+def _dashed(d: str) -> str:
+    d = _norm_date(d)
+    return f"{d[:4]}-{d[4:6]}-{d[6:]}"
+
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+BODIES_PATH = REPO_ROOT / "results" / "statement_bodies_full.json"
+
+
 def release_day(prev_date: str, release_date: str,
-                output_dir: str = "results") -> dict:
+                output_dir: str | Path | None = None,
+                fetch_statement=None,
+                fetch_market=None) -> dict:
     """MANUAL ONLY: fetch the new statement, score under the frozen
-    protocol, and write results/release_<date>.json. DGS2 is attached
-    when available (same-day association, not causal); otherwise
-    outcome_pending is flagged for the follow-up wake."""
+    protocol, attach the DGS2 outcome (or outcome_pending), evaluate the
+    pre-registered disconfirming patterns, and write
+    results/release_<date>.json.
+
+    Dates accept dashed or undashed form. The statement bodies store and
+    the results directory resolve from the repo root (this file's
+    location), never from the caller's cwd. fetch_statement/fetch_market
+    are injectable for offline tests."""
     from .decisions import parse_decision
-    from .statements import extract_body, fetch_text, word_diff  # noqa: F401
-    bodies = json.loads((Path(output_dir).parent
-                         / "results" / "statement_bodies_full.json"
-                         ).read_text())
-    prev_body = bodies[prev_date]
-    html = fetch_text(STATEMENT_URL.format(date=release_date))
+    from .market import business_day_move, fetch_series_full
+    from .statements import extract_body, fetch_text
+
+    fetch_statement = fetch_statement or fetch_text
+    fetch_market = fetch_market or fetch_series_full
+    out_dir = Path(output_dir) if output_dir else REPO_ROOT / "results"
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    prev_key, rel_key = _norm_date(prev_date), _norm_date(release_date)
+    bodies = json.loads(BODIES_PATH.read_text())
+    if prev_key not in bodies:
+        raise KeyError(f"prev statement {prev_key} not in bodies store")
+    prev_body = bodies[prev_key]
+
+    html = fetch_statement(STATEMENT_URL.format(date=rel_key))
     new_body = extract_body(html)
     if new_body is None:
-        raise RuntimeError(f"no statement body at {release_date}")
+        raise RuntimeError(f"no statement body at {rel_key}")
+
     out = release_score(prev_body, new_body)
-    out["decision"] = parse_decision(new_body)
-    out["release_date"] = release_date
-    out["prev_date"] = prev_date
-    out["new_body_saved"] = False
-    bodies[release_date] = new_body
-    (Path(output_dir).parent / "results"
-     / "statement_bodies_full.json").write_text(json.dumps(bodies))
+    decision_info = parse_decision(new_body)  # dict, not a bare string
+    decision = decision_info.get("decision")
+    if decision not in ("hike", "hold", "cut"):
+        raise RuntimeError(
+            f"could not parse the rate decision from the {rel_key} "
+            "statement - read it manually before scoring")
+    out["decision"] = decision
+    out["decision_detail"] = decision_info
+    out["release_date"] = rel_key
+    out["prev_date"] = prev_key
+
+    # DGS2 outcome: same-day close-to-close move (association, not
+    # causal). outcome_pending when the observation is not yet
+    # published; holidays/weekends map forward WITH a label.
+    try:
+        series, holidays = fetch_market(
+            "DGS2", _dashed(prev_key), _dashed(rel_key))
+        move = business_day_move(series, holidays, _dashed(rel_key))
+    except Exception as exc:  # network down etc - never blocks scoring
+        move = {"status": "outcome_pending", "move_bp": None,
+                "note": f"market fetch failed: {exc!r}"}
+    out["dgs2_outcome"] = move
+    out["disconfirming_flags"] = evaluate_disconfirming(
+        decision, out["score"]["net_hawk"], move.get("move_bp"))
+
+    bodies[rel_key] = new_body
+    BODIES_PATH.write_text(json.dumps(bodies))
     out["new_body_saved"] = True
-    Path(output_dir, f"release_{release_date}.json").write_text(
+    (out_dir / f"release_{rel_key}.json").write_text(
         json.dumps(out, indent=2))
     return out
+
+
+def main(argv=None) -> int:
+    """CLI: PYTHONPATH=. python -m fedwatch.release --prev 2026-10-28
+    --release 2026-12-09   (MANUAL ONLY - live network)"""
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--prev", required=True,
+                        help="previous statement date (YYYY-MM-DD or YYYYMMDD)")
+    parser.add_argument("--release", required=True,
+                        help="release date (YYYY-MM-DD or YYYYMMDD)")
+    args = parser.parse_args(argv)
+    out = release_day(args.prev, args.release)
+    print(json.dumps({"release": out["release_date"],
+                      "decision": out["decision"],
+                      "net_hawk": out["score"]["net_hawk"],
+                      "dgs2_outcome": out["dgs2_outcome"],
+                      "disconfirming_flags": out["disconfirming_flags"],
+                      "drift": out["drift"]}, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

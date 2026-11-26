@@ -19,14 +19,31 @@ FRED_CSV_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv"
 USER_AGENT = "fed-language-watch/0.2.0 (personal research)"
 
 
-def parse_series_csv(text: str, series_id: str) -> dict[str, float]:
-    """observation_date -> yield from FRED fredgraph CSV output."""
+def parse_series_csv_full(text: str, series_id: str
+                          ) -> tuple[dict[str, float], set[str]]:
+    """FRED fredgraph CSV -> (values, holiday dates).
+
+    FRED emits one row per business day; market holidays appear as a row
+    with value ".". Keeping the "." dates is what lets the release driver
+    distinguish a HOLIDAY (known non-trading day: roll forward, labeled)
+    from data that is NOT YET PUBLISHED (date absent from the file:
+    outcome_pending - never silently score a later day's move as the
+    release-day move). Independent audit finding F2."""
     out: dict[str, float] = {}
+    missing: set[str] = set()
     for row in csv.DictReader(io.StringIO(text)):
         val = (row.get(series_id) or "").strip()
-        if val and val != ".":
-            out[row["observation_date"].strip()] = float(val)
-    return out
+        day = row["observation_date"].strip()
+        if val == ".":
+            missing.add(day)
+        elif val:
+            out[day] = float(val)
+    return out, missing
+
+
+def parse_series_csv(text: str, series_id: str) -> dict[str, float]:
+    """observation_date -> yield from FRED fredgraph CSV output."""
+    return parse_series_csv_full(text, series_id)[0]
 
 
 def parse_dgs2_csv(text: str) -> dict[str, float]:
@@ -34,13 +51,19 @@ def parse_dgs2_csv(text: str) -> dict[str, float]:
     return parse_series_csv(text, "DGS2")
 
 
-def fetch_series(series_id: str, start: str, end: str) -> dict[str, float]:
-    """MANUAL ONLY: pull a FRED series for a date range (YYYY-MM-DD)."""
+def fetch_series_full(series_id: str, start: str, end: str
+                      ) -> tuple[dict[str, float], set[str]]:
+    """MANUAL ONLY: pull a FRED series with its holiday (".") dates."""
     req = Request(f"{FRED_CSV_URL}?id={series_id}&cosd={start}&coed={end}",
                   headers={"User-Agent": USER_AGENT})
     with urlopen(req, timeout=60) as resp:
-        return parse_series_csv(resp.read().decode("utf-8", errors="replace"),
-                                series_id)
+        return parse_series_csv_full(
+            resp.read().decode("utf-8", errors="replace"), series_id)
+
+
+def fetch_series(series_id: str, start: str, end: str) -> dict[str, float]:
+    """MANUAL ONLY: pull a FRED series for a date range (YYYY-MM-DD)."""
+    return fetch_series_full(series_id, start, end)[0]
 
 
 def next_trading_day(series: Mapping[str, float], day: str) -> str | None:
@@ -49,6 +72,68 @@ def next_trading_day(series: Mapping[str, float], day: str) -> str | None:
         if d >= day:
             return d
     return None
+
+
+def business_day_move(series: Mapping[str, float],
+                      holidays: set[str] | frozenset[str],
+                      day: str) -> dict[str, Any]:
+    """Release-day outcome with missing-vs-non-trading distinction (F2).
+
+    Statuses:
+      ok              - day has a value; move vs the immediately
+                        preceding trading day (asserted adjacent in the
+                        valued series, i.e. no valued day between).
+      holiday_mapped  - day is a FRED "." row (known market holiday);
+                        move mapped to the NEXT trading day, labeled.
+      weekend_mapped  - day is a Saturday/Sunday; next trading day.
+      outcome_pending - day is absent from the series and NOT a known
+                        holiday/weekend: the observation has not been
+                        published yet. NEVER substitutes a later day.
+    """
+    import datetime as _dt
+    d0 = _dt.date.fromisoformat(day)
+    days = sorted(series)
+    if day in series:
+        i = days.index(day)
+        if i == 0:
+            return {"status": "insufficient_history", "move_bp": None}
+        prev = days[i - 1]
+        # assert prev really is the immediately preceding TRADING day:
+        # every weekday strictly between prev and day must be a known
+        # holiday ("." row) - an unvalued, unholidayed weekday between
+        # them would mean unpublished data, not adjacency.
+        between = []
+        cur = _dt.date.fromisoformat(prev) + _dt.timedelta(days=1)
+        while cur < d0:
+            if cur.weekday() < 5:
+                between.append(cur.isoformat())
+            cur += _dt.timedelta(days=1)
+        unexplained = [d for d in between if d not in holidays]
+        assert not unexplained, (
+            f"prior_day {prev} is not the immediately preceding trading "
+            f"day of {day}: unexplained weekday gaps {unexplained}")
+        return {"status": "ok", "move_bp": round(
+            (series[day] - series[prev]) * 100.0, 1),
+            "prior_day": prev, "dgs_prior": series[prev],
+            "dgs_day": series[day]}
+    nxt = next((d for d in days if d > day), None)
+    if day in holidays:
+        if nxt is None:
+            return {"status": "outcome_pending", "move_bp": None,
+                    "note": "holiday, next trading day not yet published"}
+        m = business_day_move(series, holidays, nxt)
+        return {**m, "status": "holiday_mapped",
+                "mapped_from": day, "mapped_to": nxt}
+    if d0.weekday() >= 5:
+        if nxt is None:
+            return {"status": "outcome_pending", "move_bp": None,
+                    "note": "weekend, next trading day not yet published"}
+        m = business_day_move(series, holidays, nxt)
+        return {**m, "status": "weekend_mapped",
+                "mapped_from": day, "mapped_to": nxt}
+    return {"status": "outcome_pending", "move_bp": None,
+            "note": f"{day} absent from series and not a known "
+                    "holiday/weekend - observation not yet published"}
 
 
 def close_to_close_move(series: Mapping[str, float], day: str) -> float | None:
