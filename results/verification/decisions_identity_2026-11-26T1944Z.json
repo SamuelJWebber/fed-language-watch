@@ -1,0 +1,23 @@
+{
+  "check": "decisions_full.json live builder identity check",
+  "run_utc": "2026-11-26T19:44:01+00:00",
+  "committed_file": "results/decisions_full.json",
+  "committed_sha256": "b4998ac49056ec8c7823e245deb4abbbc9fd7855ef1e9f5abee2b0efe7ca32b8",
+  "committed_rows": 101,
+  "fred_raw_csv": "results/raw/fred/dgs2_fredgraph_2026-11-26T1944Z.csv",
+  "fred_raw_csv_sha256": "d71fdc31d61ce524415c0a36a34d73caeed232e365d0c84133deeb6f16c5482d",
+  "fred_series_points": 2964,
+  "fred_missing_dates": 0,
+  "bodies_file": "results/statement_bodies_full.json",
+  "bodies_sha256": "a968a7791143ca3496671b86fb2df737d4029efa68d0aa853c1e2d92f9a17a91",
+  "fields_compared_exact": [
+    "decision",
+    "target_range",
+    "dgs2_change_bp",
+    "release_type"
+  ],
+  "move_basis_rule": "exact, or builder next_trading_day_after_* label accepted when the committed label names the actual next trading day in the live series",
+  "mismatches": [],
+  "verdict": "IDENTICAL",
+  "note": "Non-mutating: results/decisions_full.json was read, never written. Rebuilt rows came from the in-repo builder (fedwatch/build_decisions.py) over a fresh live DGS2 pull; move values therefore reflect FRED as of run_utc, and any FRED revision of historical closes would surface as a dgs2_change_bp mismatch."
+}

@@ -15,6 +15,7 @@ from pathlib import Path
 
 from .decisions import parse_decision
 from .market import business_day_move, fetch_series_full
+from .statements import NON_SCHEDULED
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 BODIES_PATH = REPO_ROOT / "results" / "statement_bodies_full.json"
@@ -46,7 +47,7 @@ def build_rows(bodies: dict[str, str], series: dict[str, float],
                  }[move["status"]]
         rows.append({
             "date": date,
-            "release_type": "scheduled_statement",
+            "release_type": NON_SCHEDULED.get(date, "scheduled_statement"),
             "decision": info["decision"],
             "target_range": info.get("target_range_text"),
             "dgs2_change_bp": move["move_bp"],
