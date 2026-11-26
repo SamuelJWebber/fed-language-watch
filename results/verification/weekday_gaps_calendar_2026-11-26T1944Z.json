@@ -1,0 +1,532 @@
+{
+ "check": "weekday DGS2 gaps vs independent market-closure calendar",
+ "run_utc": "2026-11-26T19:44:55+00:00",
+ "input_csv": "results/raw/fred/dgs2_fredgraph_2026-11-26T1944Z.csv",
+ "weekday_gap_dates": 127,
+ "classified": {
+  "2015-02-16": {
+   "closure": "Presidents Day",
+   "class": "recurring_holiday"
+  },
+  "2015-05-25": {
+   "closure": "Memorial Day",
+   "class": "recurring_holiday"
+  },
+  "2015-07-03": {
+   "closure": "Independence Day",
+   "class": "recurring_holiday"
+  },
+  "2015-09-07": {
+   "closure": "Labor Day",
+   "class": "recurring_holiday"
+  },
+  "2015-10-12": {
+   "closure": "Columbus Day",
+   "class": "recurring_holiday"
+  },
+  "2015-11-11": {
+   "closure": "Veterans Day",
+   "class": "recurring_holiday"
+  },
+  "2015-11-26": {
+   "closure": "Thanksgiving",
+   "class": "recurring_holiday"
+  },
+  "2015-12-25": {
+   "closure": "Christmas Day",
+   "class": "recurring_holiday"
+  },
+  "2016-01-01": {
+   "closure": "New Year's Day",
+   "class": "recurring_holiday"
+  },
+  "2016-01-18": {
+   "closure": "MLK Day",
+   "class": "recurring_holiday"
+  },
+  "2016-02-15": {
+   "closure": "Presidents Day",
+   "class": "recurring_holiday"
+  },
+  "2016-03-25": {
+   "closure": "Good Friday (bond market)",
+   "class": "recurring_holiday"
+  },
+  "2016-05-30": {
+   "closure": "Memorial Day",
+   "class": "recurring_holiday"
+  },
+  "2016-07-04": {
+   "closure": "Independence Day",
+   "class": "recurring_holiday"
+  },
+  "2016-09-05": {
+   "closure": "Labor Day",
+   "class": "recurring_holiday"
+  },
+  "2016-10-10": {
+   "closure": "Columbus Day",
+   "class": "recurring_holiday"
+  },
+  "2016-11-11": {
+   "closure": "Veterans Day",
+   "class": "recurring_holiday"
+  },
+  "2016-11-24": {
+   "closure": "Thanksgiving",
+   "class": "recurring_holiday"
+  },
+  "2016-12-26": {
+   "closure": "Christmas Day",
+   "class": "recurring_holiday"
+  },
+  "2017-01-02": {
+   "closure": "New Year's Day",
+   "class": "recurring_holiday"
+  },
+  "2017-01-16": {
+   "closure": "MLK Day",
+   "class": "recurring_holiday"
+  },
+  "2017-02-20": {
+   "closure": "Presidents Day",
+   "class": "recurring_holiday"
+  },
+  "2017-04-14": {
+   "closure": "Good Friday (bond market)",
+   "class": "recurring_holiday"
+  },
+  "2017-05-29": {
+   "closure": "Memorial Day",
+   "class": "recurring_holiday"
+  },
+  "2017-07-04": {
+   "closure": "Independence Day",
+   "class": "recurring_holiday"
+  },
+  "2017-09-04": {
+   "closure": "Labor Day",
+   "class": "recurring_holiday"
+  },
+  "2017-10-09": {
+   "closure": "Columbus Day",
+   "class": "recurring_holiday"
+  },
+  "2017-11-23": {
+   "closure": "Thanksgiving",
+   "class": "recurring_holiday"
+  },
+  "2017-12-25": {
+   "closure": "Christmas Day",
+   "class": "recurring_holiday"
+  },
+  "2018-01-01": {
+   "closure": "New Year's Day",
+   "class": "recurring_holiday"
+  },
+  "2018-01-15": {
+   "closure": "MLK Day",
+   "class": "recurring_holiday"
+  },
+  "2018-02-19": {
+   "closure": "Presidents Day",
+   "class": "recurring_holiday"
+  },
+  "2018-03-30": {
+   "closure": "Good Friday (bond market)",
+   "class": "recurring_holiday"
+  },
+  "2018-05-28": {
+   "closure": "Memorial Day",
+   "class": "recurring_holiday"
+  },
+  "2018-07-04": {
+   "closure": "Independence Day",
+   "class": "recurring_holiday"
+  },
+  "2018-09-03": {
+   "closure": "Labor Day",
+   "class": "recurring_holiday"
+  },
+  "2018-10-08": {
+   "closure": "Columbus Day",
+   "class": "recurring_holiday"
+  },
+  "2018-11-12": {
+   "closure": "Veterans Day",
+   "class": "recurring_holiday"
+  },
+  "2018-11-22": {
+   "closure": "Thanksgiving",
+   "class": "recurring_holiday"
+  },
+  "2018-12-05": {
+   "closure": "National day of mourning (G.H.W. Bush) - SIFMA full close",
+   "class": "special_closure",
+   "source": "https://www.sifma.org/news/press-releases/sifma-recommends-full-market-close-wednesday-december-5-in-honor-of-former-president-george-h-w-bush"
+  },
+  "2018-12-25": {
+   "closure": "Christmas Day",
+   "class": "recurring_holiday"
+  },
+  "2019-01-01": {
+   "closure": "New Year's Day",
+   "class": "recurring_holiday"
+  },
+  "2019-01-21": {
+   "closure": "MLK Day",
+   "class": "recurring_holiday"
+  },
+  "2019-02-18": {
+   "closure": "Presidents Day",
+   "class": "recurring_holiday"
+  },
+  "2019-04-19": {
+   "closure": "Good Friday (bond market)",
+   "class": "recurring_holiday"
+  },
+  "2019-05-27": {
+   "closure": "Memorial Day",
+   "class": "recurring_holiday"
+  },
+  "2019-07-04": {
+   "closure": "Independence Day",
+   "class": "recurring_holiday"
+  },
+  "2019-09-02": {
+   "closure": "Labor Day",
+   "class": "recurring_holiday"
+  },
+  "2019-10-14": {
+   "closure": "Columbus Day",
+   "class": "recurring_holiday"
+  },
+  "2019-11-11": {
+   "closure": "Veterans Day",
+   "class": "recurring_holiday"
+  },
+  "2019-11-28": {
+   "closure": "Thanksgiving",
+   "class": "recurring_holiday"
+  },
+  "2019-12-25": {
+   "closure": "Christmas Day",
+   "class": "recurring_holiday"
+  },
+  "2020-01-01": {
+   "closure": "New Year's Day",
+   "class": "recurring_holiday"
+  },
+  "2020-01-20": {
+   "closure": "MLK Day",
+   "class": "recurring_holiday"
+  },
+  "2020-02-17": {
+   "closure": "Presidents Day",
+   "class": "recurring_holiday"
+  },
+  "2020-04-10": {
+   "closure": "Good Friday (bond market)",
+   "class": "recurring_holiday"
+  },
+  "2020-05-25": {
+   "closure": "Memorial Day",
+   "class": "recurring_holiday"
+  },
+  "2020-07-03": {
+   "closure": "Independence Day",
+   "class": "recurring_holiday"
+  },
+  "2020-09-07": {
+   "closure": "Labor Day",
+   "class": "recurring_holiday"
+  },
+  "2020-10-12": {
+   "closure": "Columbus Day",
+   "class": "recurring_holiday"
+  },
+  "2020-11-11": {
+   "closure": "Veterans Day",
+   "class": "recurring_holiday"
+  },
+  "2020-11-26": {
+   "closure": "Thanksgiving",
+   "class": "recurring_holiday"
+  },
+  "2020-12-25": {
+   "closure": "Christmas Day",
+   "class": "recurring_holiday"
+  },
+  "2021-01-01": {
+   "closure": "New Year's Day",
+   "class": "recurring_holiday"
+  },
+  "2021-01-18": {
+   "closure": "MLK Day",
+   "class": "recurring_holiday"
+  },
+  "2021-02-15": {
+   "closure": "Presidents Day",
+   "class": "recurring_holiday"
+  },
+  "2021-05-31": {
+   "closure": "Memorial Day",
+   "class": "recurring_holiday"
+  },
+  "2021-07-05": {
+   "closure": "Independence Day",
+   "class": "recurring_holiday"
+  },
+  "2021-09-06": {
+   "closure": "Labor Day",
+   "class": "recurring_holiday"
+  },
+  "2021-10-11": {
+   "closure": "Columbus Day",
+   "class": "recurring_holiday"
+  },
+  "2021-11-11": {
+   "closure": "Veterans Day",
+   "class": "recurring_holiday"
+  },
+  "2021-11-25": {
+   "closure": "Thanksgiving",
+   "class": "recurring_holiday"
+  },
+  "2021-12-24": {
+   "closure": "Christmas Day",
+   "class": "recurring_holiday"
+  },
+  "2022-01-17": {
+   "closure": "MLK Day",
+   "class": "recurring_holiday"
+  },
+  "2022-02-21": {
+   "closure": "Presidents Day",
+   "class": "recurring_holiday"
+  },
+  "2022-04-15": {
+   "closure": "Good Friday (bond market)",
+   "class": "recurring_holiday"
+  },
+  "2022-05-30": {
+   "closure": "Memorial Day",
+   "class": "recurring_holiday"
+  },
+  "2022-06-20": {
+   "closure": "Juneteenth",
+   "class": "recurring_holiday"
+  },
+  "2022-07-04": {
+   "closure": "Independence Day",
+   "class": "recurring_holiday"
+  },
+  "2022-09-05": {
+   "closure": "Labor Day",
+   "class": "recurring_holiday"
+  },
+  "2022-10-10": {
+   "closure": "Columbus Day",
+   "class": "recurring_holiday"
+  },
+  "2022-11-11": {
+   "closure": "Veterans Day",
+   "class": "recurring_holiday"
+  },
+  "2022-11-24": {
+   "closure": "Thanksgiving",
+   "class": "recurring_holiday"
+  },
+  "2022-12-26": {
+   "closure": "Christmas Day",
+   "class": "recurring_holiday"
+  },
+  "2023-01-02": {
+   "closure": "New Year's Day",
+   "class": "recurring_holiday"
+  },
+  "2023-01-16": {
+   "closure": "MLK Day",
+   "class": "recurring_holiday"
+  },
+  "2023-02-20": {
+   "closure": "Presidents Day",
+   "class": "recurring_holiday"
+  },
+  "2023-05-29": {
+   "closure": "Memorial Day",
+   "class": "recurring_holiday"
+  },
+  "2023-06-19": {
+   "closure": "Juneteenth",
+   "class": "recurring_holiday"
+  },
+  "2023-07-04": {
+   "closure": "Independence Day",
+   "class": "recurring_holiday"
+  },
+  "2023-09-04": {
+   "closure": "Labor Day",
+   "class": "recurring_holiday"
+  },
+  "2023-10-09": {
+   "closure": "Columbus Day",
+   "class": "recurring_holiday"
+  },
+  "2023-11-23": {
+   "closure": "Thanksgiving",
+   "class": "recurring_holiday"
+  },
+  "2023-12-25": {
+   "closure": "Christmas Day",
+   "class": "recurring_holiday"
+  },
+  "2024-01-01": {
+   "closure": "New Year's Day",
+   "class": "recurring_holiday"
+  },
+  "2024-01-15": {
+   "closure": "MLK Day",
+   "class": "recurring_holiday"
+  },
+  "2024-02-19": {
+   "closure": "Presidents Day",
+   "class": "recurring_holiday"
+  },
+  "2024-03-29": {
+   "closure": "Good Friday (bond market)",
+   "class": "recurring_holiday"
+  },
+  "2024-05-27": {
+   "closure": "Memorial Day",
+   "class": "recurring_holiday"
+  },
+  "2024-06-19": {
+   "closure": "Juneteenth",
+   "class": "recurring_holiday"
+  },
+  "2024-07-04": {
+   "closure": "Independence Day",
+   "class": "recurring_holiday"
+  },
+  "2024-09-02": {
+   "closure": "Labor Day",
+   "class": "recurring_holiday"
+  },
+  "2024-10-14": {
+   "closure": "Columbus Day",
+   "class": "recurring_holiday"
+  },
+  "2024-11-11": {
+   "closure": "Veterans Day",
+   "class": "recurring_holiday"
+  },
+  "2024-11-28": {
+   "closure": "Thanksgiving",
+   "class": "recurring_holiday"
+  },
+  "2024-12-25": {
+   "closure": "Christmas Day",
+   "class": "recurring_holiday"
+  },
+  "2025-01-01": {
+   "closure": "New Year's Day",
+   "class": "recurring_holiday"
+  },
+  "2025-01-20": {
+   "closure": "MLK Day",
+   "class": "recurring_holiday"
+  },
+  "2025-02-17": {
+   "closure": "Presidents Day",
+   "class": "recurring_holiday"
+  },
+  "2025-04-18": {
+   "closure": "Good Friday (bond market)",
+   "class": "recurring_holiday"
+  },
+  "2025-05-26": {
+   "closure": "Memorial Day",
+   "class": "recurring_holiday"
+  },
+  "2025-06-19": {
+   "closure": "Juneteenth",
+   "class": "recurring_holiday"
+  },
+  "2025-07-04": {
+   "closure": "Independence Day",
+   "class": "recurring_holiday"
+  },
+  "2025-09-01": {
+   "closure": "Labor Day",
+   "class": "recurring_holiday"
+  },
+  "2025-10-13": {
+   "closure": "Columbus Day",
+   "class": "recurring_holiday"
+  },
+  "2025-11-11": {
+   "closure": "Veterans Day",
+   "class": "recurring_holiday"
+  },
+  "2025-11-27": {
+   "closure": "Thanksgiving",
+   "class": "recurring_holiday"
+  },
+  "2025-12-25": {
+   "closure": "Christmas Day",
+   "class": "recurring_holiday"
+  },
+  "2026-01-01": {
+   "closure": "New Year's Day",
+   "class": "recurring_holiday"
+  },
+  "2026-01-19": {
+   "closure": "MLK Day",
+   "class": "recurring_holiday"
+  },
+  "2026-02-16": {
+   "closure": "Presidents Day",
+   "class": "recurring_holiday"
+  },
+  "2026-05-25": {
+   "closure": "Memorial Day",
+   "class": "recurring_holiday"
+  },
+  "2026-06-19": {
+   "closure": "Juneteenth",
+   "class": "recurring_holiday"
+  },
+  "2026-07-03": {
+   "closure": "Independence Day",
+   "class": "recurring_holiday"
+  },
+  "2026-09-07": {
+   "closure": "Labor Day",
+   "class": "recurring_holiday"
+  },
+  "2026-10-12": {
+   "closure": "Columbus Day",
+   "class": "recurring_holiday"
+  },
+  "2026-11-11": {
+   "closure": "Veterans Day",
+   "class": "recurring_holiday"
+  }
+ },
+ "unexplained": [],
+ "verdict": "ALL_EXPLAINED",
+ "sources": [
+  "SIFMA US holiday schedule: https://www.sifma.org/resources/guides-playbooks/holiday-schedule",
+  "SIFMA 2025-2026 full & early close recommendations (press release 2024-12-12): https://www.sifma.org/news/press-releases/sifma-issues-2025-and-2026-fixed-income-recommendations-for-full-amp-early-holiday-closes-in-the-u-s-u-k-and-japan",
+  "SIFMA full close 2018-12-05 (Bush): https://www.sifma.org/news/press-releases/sifma-recommends-full-market-close-wednesday-december-5-in-honor-of-former-president-george-h-w-bush",
+  "SIFMA early close only 2025-01-09 (Carter): https://www.sifma.org/news/press-releases/sifma-recommends-early-market-close-on-january-9-2025-for-the-national-day-of-mourning-in-honor-of-former-president-carter",
+  "Federal Reserve holidays observed (K.8): https://www.federalreserve.gov/aboutthefed/k8.htm"
+ ],
+ "notes": [
+  "2025-01-09 (Carter mourning) was a SIFMA EARLY close only; DGS2 published a value (4.27) that day, so it is not a gap. Correctly absent from the gap list.",
+  "Juneteenth included from 2022 per SIFMA bond-market practice; 2021-06-18 (observed date under federal rules) was NOT a bond close and DGS2 published a value, correctly absent.",
+  "Good Friday is a bond-market close (SIFMA), not a federal holiday; it appears in DGS2 as a weekday gap every year 2015-2026 except when Easter falls such that it coincides with another closure (none in range).",
+  "All 127 gaps are US market closures; none are FRED data holes, so the builder's business-day predecessor logic operates on true closures."
+ ]
+}
