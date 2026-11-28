@@ -7,7 +7,10 @@ compares against the committed artifact. NEVER writes
 results/decisions_full.json. Evidence (raw FRED CSV + verdict JSON) is
 saved under results/ so the verdict is re-checkable offline.
 
-MANUAL ONLY (network for FRED):
+Replay the archived pull offline without writing any files:
+    PYTHONPATH=. python3 scripts/verify_decisions_identity.py --replay
+
+Fetch a new FRED vintage and save a new receipt:
     PYTHONPATH=. python3 scripts/verify_decisions_identity.py
 """
 
@@ -28,6 +31,7 @@ COMMITTED = REPO_ROOT / "results" / "decisions_full.json"
 BODIES_PATH = REPO_ROOT / "results" / "statement_bodies_full.json"
 RAW_DIR = REPO_ROOT / "results" / "raw" / "fred"
 VERDICT_DIR = REPO_ROOT / "results" / "verification"
+SAVED_RECEIPT = VERDICT_DIR / "decisions_identity_2026-11-26T1944Z.json"
 
 # Builder basis labels that are wording-only variants of the committed
 # vocabulary; the mapped trading day must still agree (checked below).
@@ -121,14 +125,37 @@ def compare(committed: list[dict], rebuilt: list[dict],
     return mismatches
 
 
+def replay(receipt_path: Path = SAVED_RECEIPT, root: Path = REPO_ROOT) -> int:
+    """Check the archived source bytes and rebuild the historical decision fields."""
+    receipt = json.loads(receipt_path.read_bytes())
+    for filename, digest in (("committed_file", "committed_sha256"),
+                             ("bodies_file", "bodies_sha256"),
+                             ("fred_raw_csv", "fred_raw_csv_sha256")):
+        if sha256_file(root / receipt[filename]) != receipt[digest]:
+            print(f"SHA-256 mismatch: {receipt[filename]}")
+            return 1
+    rows = json.loads((root / receipt["committed_file"]).read_bytes())["rows"]
+    bodies = json.loads((root / receipt["bodies_file"]).read_bytes())
+    series, missing = parse_series_csv_full((root / receipt["fred_raw_csv"]).read_text(), "DGS2")
+    rebuilt = build_rows(bodies, series, missing)
+    errors = compare(rows, rebuilt, series)
+    count = receipt["committed_rows"]
+    ok = not errors and len(rebuilt) == len(rows) == len({r["date"] for r in rows}) == count
+    print(json.dumps({"verdict": "IDENTICAL" if ok else "MISMATCH", "decisions": len(rows),
+                      "rebuilt": len(rebuilt), "yield_observations": len(series), "mismatches": errors}))
+    return 0 if ok else 1
+
+
 def main() -> int:
+    import sys
+    if sys.argv[1:] == ["--replay"]:
+        return replay()
     now = datetime.now(timezone.utc)
     stamp = now.strftime("%Y-%m-%dT%H%MZ")
     committed_bytes = COMMITTED.read_bytes()
     committed = json.loads(committed_bytes)
     bodies = json.loads(BODIES_PATH.read_text())
 
-    import sys
     argv = sys.argv[1:]
     if argv[:1] == ["--csv"] and len(argv) >= 2:
         # Use a raw FRED pull made outside the script (sandbox network
