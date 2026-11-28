@@ -186,9 +186,11 @@ even when a later value exists. Unusual holiday cases need an independent
 market calendar before mapping. This conservative handling avoids silently
 substituting a different day's move.
 
-Historical decisions builder: python -m fedwatch.build_decisions.
-Offline synthetic tests pass, but historical 101-row identity validation
-is still UNVERIFIED: repeated live FRED reads timed out. The stored
-historical rows were not overwritten. The builder also requires review
-of non-scheduled release labels before it can replace historical data.
+Historical decisions builder: `python -m fedwatch.build_decisions`. To
+reproduce the November 26 audit without a network connection, run
+`PYTHONPATH=. python3 scripts/verify_decisions_identity.py --replay`.
+It verifies the archived FRED CSV, statement bodies and decisions file
+against the saved SHA-256 hashes, then rebuilds and compares all 101
+decisions using 2,964 DGS2 observations. The receipt lists the fields
+checked and the wording rule for next-trading-day labels.
 The F4 addendum in docs/ is a proposal only, not an adopted protocol.
