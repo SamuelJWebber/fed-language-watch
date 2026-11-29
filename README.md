@@ -151,7 +151,13 @@ like-for-like comparison and is descriptive only. Permutation checks
 (20k shuffles, seed 1): hike signed-2y pearson p=0.055, spearman
 p=0.033; signed-10y pearson p=0.020, spearman p=0.030 - marginal, and
 20 hikes with the decision itself confounding the move cannot carry a
-significance claim either way. Lexicon shifts are sparse (largest
+significance claim either way. (Correction 2026-11-28: the stored
+p-values were 0.0550 and 0.0195, and they depended on the Python
+version. Shuffles that tie the observed |r| exactly were dropped or
+kept by float rounding, and Python 3.12 changed how sum() rounds. Ties
+now count as at least as extreme. The counts are the same on Python
+3.11, 3.12 and 3.13: 2y pearson p=0.0551, 10y pearson p=0.0196. The
+three-decimal figures above are unchanged.) Lexicon shifts are sparse (largest
 single statement shift is +4 words), so a few points drive every number
 here. The cut-era 0.415 sits on n=9 and the cut group's magnitude
 correlation was already metric-fragile; do not read it. Largest shifts
