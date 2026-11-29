@@ -192,9 +192,56 @@ even when a later value exists. Unusual holiday cases need an independent
 market calendar before mapping. This conservative handling avoids silently
 substituting a different day's move.
 
-Historical decisions builder: python -m fedwatch.build_decisions.
-Offline synthetic tests pass, but historical 101-row identity validation
-is still UNVERIFIED: repeated live FRED reads timed out. The stored
-historical rows were not overwritten. The builder also requires review
-of non-scheduled release labels before it can replace historical data.
-The F4 addendum in docs/ is a proposal only, not an adopted protocol.
+Historical decisions builder: python -m fedwatch.build_decisions. The
+101-row identity check was RESOLVED on 2026-11-26 (verdict IDENTICAL:
+scripts/verify_decisions_identity.py,
+results/verification/decisions_identity_2026-11-26T1944Z.json), and
+release_type now reads statements.NON_SCHEDULED (see
+AUDIT_REPAIR_STATUS.md). The stored historical rows were never
+overwritten. The F4 addendum in docs/ is a proposal only, not an adopted
+protocol.
+
+## Release-day runbook for 2026-12-09 (added 2026-11-28)
+
+`fedwatch/release_ops.py` wraps the frozen driver. It changes nothing
+about scoring: `release_day`, the freeze gate, the outcome rule and the
+pre-registered flags run exactly as committed. From the repo root:
+
+1. Any day before: `PYTHONPATH=. python3 -m fedwatch.release_ops preflight --live`.
+   This is read-only and must print READY. It checks the freeze gate, LF
+   line endings, that `fedwatch/frozen_v1/` equals commit 7e7eb3c, and
+   that the stored bodies reproduce the committed decisions, diffs and v1
+   scores. It also checks that the frozen extractor gives back the stored
+   bodies from the saved Fed pages and from the live 2026-10-28 page, and
+   that FRED answers by urllib or by curl. Needs full git history: a
+   shallow clone reports two checks UNVERIFIED.
+2. Dec 9, after 2:00 p.m. ET:
+   `PYTHONPATH=. python3 -m fedwatch.release_ops capture --prev 2026-10-28 --release 2026-12-09`.
+   This scores the statement once through `release_day` and writes
+   `results/release_20261209.json`. It also saves the raw page and the
+   FRED CSV under `results/raw/`, with hashes and fetch times in
+   `results/release_20261209_capture.json`. It will not overwrite an
+   earlier capture. Commit these files the same day.
+3. FRED posts a day's DGS2 close a business day or more later (on
+   2026-11-28 the series still ended at 11-25), so step 2 normally ends
+   `outcome_pending`. From Dec 10:
+   `PYTHONPATH=. python3 -m fedwatch.release_ops attach-outcome --release 2026-12-09`
+   (add `--dgs2-csv FILE` to use a CSV fetched another way). It reads the
+   decision and net_hawk from the saved capture and never fetches or
+   scores the statement again. It writes
+   `results/release_20261209_outcome.json`, which carries the capture's
+   SHA-256, plus `results/new_point_20261209.json`. Exit code 2 means
+   still pending.
+4. `python3 scripts/render_lexicon_scatter.py --new-point results/new_point_20261209.json`
+   places the point on the retrospective scatter.
+
+Replayed live on 2026-11-28 with the 2026-10-28 release into a scratch
+folder: hold, net_hawk 1, DGS2 -3.0 bp, the same as the committed rows.
+The capture reports `fedwatch/release.py` as non-fatal driver drift. That
+was already true: release.py was revised at 03:08 ET on 2026-11-26, four
+minutes after the hardening manifest was written.
+
+Windows: `.gitattributes` keeps LF on checkout. A Git for Windows clone
+with the default `core.autocrlf=true` used to get CRLF, and the freeze
+gate (which hashes bytes) then refused to score. A Windows clone made
+before that commit needs a fresh clone.
