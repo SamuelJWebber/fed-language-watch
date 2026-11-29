@@ -1,4 +1,5 @@
 import json
+import subprocess
 
 import pytest
 
@@ -77,7 +78,18 @@ def test_frozen_file_wins_over_live_stem_edits(tmp_path, monkeypatch):
         "9f4f9dd85101a84dbd25e42acf27d7cb445a82dd1190de0782b60116ee700915")
 
 
-def test_freeze_manifest_roundtrip(tmp_path):
+@pytest.fixture()
+def no_git_history(monkeypatch):
+    """build_manifest() reads the freeze commits' times with `git log`. A
+    shallow clone or a bundle restore has no such commits, and the drift
+    logic tested here does not use the times, so the lookup is stubbed.
+    The real times are checked by test_manifest_commit_times_match_git."""
+    from fedwatch import freeze_manifest
+    monkeypatch.setattr(freeze_manifest, "commit_time",
+                        lambda commit: f"stub-time-{commit}")
+
+
+def test_freeze_manifest_roundtrip(tmp_path, no_git_history):
     from fedwatch import freeze_manifest
     m = freeze_manifest.build_manifest()
     assert m["original_freeze"]["protocol_commits"][0]["commit"] == "b4db603"
@@ -101,7 +113,7 @@ def test_cut_flag_does_not_need_market_outcome():
     assert 'cut with net_hawk >= +2' in evaluate_disconfirming('cut', 2, None)
 
 
-def test_driver_drift_is_reported_not_fatal(tmp_path):
+def test_driver_drift_is_reported_not_fatal(tmp_path, no_git_history):
     import json
     from fedwatch import freeze_manifest as fm
     m = fm.build_manifest()
@@ -112,10 +124,44 @@ def test_driver_drift_is_reported_not_fatal(tmp_path):
     assert 'fedwatch/release.py' in result['nonfatal_driver_drift']
 
 
-def test_frozen_scoring_source_drift_blocks(tmp_path):
+def test_frozen_scoring_source_drift_blocks(tmp_path, no_git_history):
     import json
     from fedwatch import freeze_manifest as fm
     m = fm.build_manifest()
     m['source_sha256']['fedwatch/frozen_v1/lexicon.py'] = 'wrong'
     path = tmp_path / 'manifest.json'; path.write_text(json.dumps(m))
     assert fm.check_manifest(path)['matches'] is False
+
+
+def _freeze_commits_or_skip():
+    from fedwatch import freeze_manifest as fm
+    try:
+        return {c: fm.commit_time(c) for c in fm.FREEZE_COMMITS}
+    except (subprocess.CalledProcessError, OSError):
+        pytest.skip("freeze commits b4db603/7e7eb3c are not in local git "
+                    "history (shallow clone or bundle restore); run "
+                    "`git fetch --depth=1000 origin main` to check them")
+
+
+def test_manifest_commit_times_match_git():
+    """The hardening manifest records when the two protocol commits were
+    made; those times must be the commits' own times in git."""
+    from fedwatch import freeze_manifest as fm
+    manifest = json.loads(fm.MANIFEST_PATH.read_text())
+    recorded = {c["commit"]: c["committed"]
+                for c in manifest["original_freeze"]["protocol_commits"]}
+    assert set(recorded) == set(fm.FREEZE_COMMITS)
+    assert _freeze_commits_or_skip() == recorded
+
+
+def test_frozen_copies_equal_freeze_commit_source():
+    """fedwatch/frozen_v1/ claims to be the scoring source of protocol
+    commit 7e7eb3c. Compare it byte for byte with git's copy."""
+    from fedwatch import freeze_manifest as fm
+    _freeze_commits_or_skip()
+    for name in ("lexicon", "statements", "decisions", "surprise"):
+        at_commit = subprocess.run(
+            ["git", "show", f"7e7eb3c:fedwatch/{name}.py"], cwd=fm.REPO_ROOT,
+            capture_output=True, check=True).stdout
+        copy = (fm.REPO_ROOT / "fedwatch" / "frozen_v1" / f"{name}.py").read_bytes()
+        assert copy == at_commit, f"frozen_v1/{name}.py differs from 7e7eb3c"

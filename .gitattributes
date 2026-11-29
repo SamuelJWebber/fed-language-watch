@@ -1,0 +1,15 @@
+# The freeze gate (fedwatch/freeze_manifest.py) hashes source files and
+# lexicon_v1_frozen.json byte for byte. Git for Windows checks text out with
+# CRLF by default (core.autocrlf=true), which changes those bytes and makes
+# release_score refuse to run. Keep LF on every platform.
+*.py   text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.csv  text eol=lf
+*.svg  text eol=lf
+*.txt  text eol=lf
+
+# Saved source pages and raw pulls are evidence with recorded hashes: keep
+# their bytes exactly as fetched (the Fed pages arrive with CRLF).
+results/page_evidence/** -text
+results/raw/**           -text
